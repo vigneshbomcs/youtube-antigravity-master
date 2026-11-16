@@ -1,0 +1,268 @@
+{
+  "channel_profile": {
+    "selected_name": "Dopamine & Digital",
+    "handle": "@DopamineAndDigital",
+    "niche": "Human Hormones (Older Days vs. Today) & Real-World Psychological Terms",
+    "audience_rule": "Zero-knowledge friendly (plain English + relatable analogies) while staying scientifically accurate and actionable for knowledgeable viewers.",
+    "default_voice": "en-US-ChristopherNeural",
+    "alternate_voice": "en-US-AriaNeural",
+    "default_rate": "+2%",
+    "primary_lead_magnet_url": "https://gumroad.com/l/zero-friction-brain-stack",
+    "primary_affiliate_url": "https://affiliate.notion.so/cognitive-stack-free",
+    "affiliate_disclosure": "Disclosure: Educational content only. Some links below may be affiliate links at zero extra cost to you."
+  },
+  "production_queue": [
+    {
+      "id": "item_001",
+      "mode": "manual",
+      "format": "short",
+      "status": "completed",
+      "completed_at": "2026-11-13T10:18:00+05:30",
+      "output_dir": "output/2026-11-13_older_lifter_vs_today_hormones",
+      "slug": "older_lifter_vs_today_hormones",
+      "topic": "Why Older Lifters Had Higher Testosterone & Grit Than Today's Generation (3 Hormone Traps)",
+      "psych_principle": "Dopamine & Cortisol Imbalance",
+      "audience_level": "Beginner-friendly plain English + real hormone science",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+2%",
+      "title_variants": [
+        "Why Older Lifters Were Stronger (3 Hormone Truths)",
+        "The Hormone Gap: Why We Feel Weaker Than Older Lifters",
+        "3 Modern Traps Silently Crushing Your Testosterone"
+      ],
+      "thumbnail_text": "OLDER LIFTERS",
+      "thumbnail_subtext": "3 HORMONE SECRETS",
+      "thumbnail_badge": "HORMONE TRUTH",
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "THE HORMONE GAP",
+          "narration": "Why did lifters forty years ago build dense muscle and endless drive with zero supplements, while guys today feel exhausted at twenty-five?",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fact_1",
+          "phase": "01 // TESTOSTERONE & SLEEP",
+          "narration": "First, studies show average male testosterone has dropped roughly one percent every year since the nineteen-eighties, mostly from broken sleep and sitting all day.",
+          "highlight_color": "#CCFF00"
+        },
+        {
+          "id": "fact_2",
+          "phase": "02 // CHEAP DOPAMINE",
+          "narration": "Second, older lifters got their dopamine from heavy iron and real-world wins. Today, scrolling a phone for two hours fries those same brain receptors before you even touch a weight.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "fact_3",
+          "phase": "03 // CHRONIC CORTISOL",
+          "narration": "Third, constant notifications keep your stress hormone, cortisol, elevated all night. High cortisol directly blocks muscle recovery and deep fat loss.",
+          "highlight_color": "#CCFF00"
+        },
+        {
+          "id": "fix",
+          "phase": "THE SIMPLE FIX",
+          "narration": "The fix is basic: morning sunlight before your phone, heavy compound lifts, and eight hours in a dark room. Your hormones respond fast when you stop fighting your biology.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Follow for daily hormone truths and psychology facts explained simply.",
+          "highlight_color": "#CCFF00"
+        }
+      ]
+    },
+    {
+      "id": "item_002",
+      "mode": "manual",
+      "format": "short",
+      "status": "completed",
+      "completed_at": "2026-11-13T18:09:10+05:30",
+      "output_dir": "output/2026-11-13_hedonic_treadmill_real_world_example",
+      "slug": "hedonic_treadmill_real_world_example",
+      "topic": "The 'Hedonic Treadmill': Why New Goals Never Satisfy You For Long (Real-World Brain Behavior)",
+      "psych_principle": "Hedonic Adaptation (The Hedonic Treadmill)",
+      "audience_level": "Beginner-friendly plain English + real neurobiology",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+2%",
+      "title_variants": [
+        "The 'Hedonic Treadmill': Why Reaching Your Goal Still Feels Empty",
+        "How Your Brain Tricks You After Every Win (Psychology Term Explained)",
+        "Why You Lose Drive Right After Getting What You Wanted"
+      ],
+      "thumbnail_text": "NEVER SATISFIED?",
+      "thumbnail_subtext": "HEDONIC TREADMILL",
+      "thumbnail_badge": "PSYCHOLOGY TERM",
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "THE EMPTY WIN TRAP",
+          "narration": "Have you ever grinded six months for a promotion, new car, or fitness milestone, only to feel completely normal three days later?",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "bias",
+          "phase": "THE HEDONIC TREADMILL",
+          "narration": "Psychologists call this the Hedonic Treadmill. Your brain is wired to reset to a neutral emotional baseline no matter how big your accomplishment is.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "neuro",
+          "phase": "DOPAMINE'S SECRET",
+          "narration": "Dopamine is not the molecule of celebration; it is the chemical of pursuit. Once you capture the reward, dopamine plummets immediately.",
+          "highlight_color": "#CCFF00"
+        },
+        {
+          "id": "trap",
+          "phase": "THE REAL-WORLD TRAP",
+          "narration": "This is why buying things or hitting numbers never brings permanent happiness—your brain expects the next chase to survive.",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fix",
+          "phase": "THE PRACTICAL FIX",
+          "narration": "The antidote is attaching dopamine to the daily effort itself, not the finish line. When you fall in love with the friction, you stop burning out.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Subscribe to Dopamine & Digital for daily psychology terms explained simply.",
+          "highlight_color": "#CCFF00"
+        }
+      ]
+    },
+    {
+      "id": "item_003",
+      "mode": "manual",
+      "format": "short",
+      "status": "completed",
+      "completed_at": "2026-11-16T15:22:52+05:30",
+      "output_dir": "output/2026-11-16_melatonin_growth_hormone_ancestral_vs_today",
+      "slug": "melatonin_growth_hormone_ancestral_vs_today",
+      "topic": "Melatonin & Growth Hormone: Why Older Generations Healed Faster in Their Sleep (The 10 PM Spike)",
+      "psych_principle": "Circadian Hormone Secretion & Nighttime Recovery",
+      "audience_level": "Beginner-friendly plain English + endocrinology basics",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+2%",
+      "title_variants": [
+        "Why Older Generations Healed Faster In Their Sleep (The 10 PM Spike)",
+        "The Growth Hormone Trap: Why Modern Sleep Leaves You Tired",
+        "How Late-Night Light Crushes Your Natural Repair Hormones"
+      ],
+      "thumbnail_text": "HEAL WHILE SLEEPING",
+      "thumbnail_subtext": "THE 10 PM SPIKE",
+      "thumbnail_badge": "HORMONE SCIENCE",
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "THE SLEEP SECRET",
+          "narration": "Why did older generations wake up refreshed after just seven hours, while you feel completely drained even after sleeping nine?",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fact_1",
+          "phase": "01 // THE 10 PM SPIKE",
+          "narration": "Between ten PM and two AM, your body releases over seventy percent of its daily human growth hormone, repairing muscle tissue and burning visceral fat.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "fact_2",
+          "phase": "02 // BLUE LIGHT SUPPRESSION",
+          "narration": "Older generations slept in pitch black darkness. Today, screen blue light delays your melatonin release by up to three hours, completely missing that growth hormone window.",
+          "highlight_color": "#CCFF00"
+        },
+        {
+          "id": "fact_3",
+          "phase": "03 // HIGH CORTISOL WAKEUPS",
+          "narration": "When your sleep window shifts past midnight, cortisol spikes prematurely, leaving you groggy and craving sugar all morning.",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fix",
+          "phase": "THE ANCESTRAL FIX",
+          "narration": "Dim household lights after eight PM, keep your phone out of the bedroom, and sleep in a cold room. Your recovery will double within forty-eight hours.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Follow Dopamine & Digital for daily hormone truths and psychology facts explained simply.",
+          "highlight_color": "#CCFF00"
+        }
+      ]
+    },
+    {
+      "id": "item_004",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "queued",
+      "slug": "auto_discover_hormones_and_psych_terms",
+      "discovery_parameters": {
+        "topic_pillars": [
+          "Human Hormones (Older Days / Older Lifters vs. Today's Life): How it worked then vs. how modern habits break it now",
+          "Named Psychological Terms (e.g. Loss Aversion, Zeigarnik Effect, Pavlovian Conditioning, Cognitive Load): How the brain works + real-world everyday examples"
+        ],
+        "selection_rule": "Explain in simple plain English for zero-knowledge viewers while keeping the mechanism and real-world example sharp for knowledgeable viewers."
+      }
+    },
+    {
+      "id": "item_005",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "queued",
+      "slug": "loss_aversion_real_world_bias",
+      "topic": "Loss Aversion: Why Losing $50 Hurts Twice As Much As Winning $50 (Real-World Brain Bias)",
+      "psych_principle": "Loss Aversion & Prospect Theory",
+      "audience_level": "Beginner-friendly plain English + behavioral psychology",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+2%",
+      "title_variants": [
+        "Why Your Brain Fears Losing More Than It Loves Winning (Psychology Fact)",
+        "The 'Loss Aversion' Trap: Why You Stay in Bad Situations",
+        "How Your Brain's Pain Center Tricks You Every Single Day"
+      ],
+      "thumbnail_text": "FEAR OF LOSS",
+      "thumbnail_subtext": "LOSS AVERSION",
+      "thumbnail_badge": "PSYCHOLOGY TRAP",
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "THE BRAIN BIAS",
+          "narration": "Why does losing twenty dollars feel twice as painful as the joy of finding twenty dollars on the sidewalk?",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "bias",
+          "phase": "LOSS AVERSION",
+          "narration": "Psychologists call this Loss Aversion. In evolutionary survival, losing food meant starvation, while gaining extra food was merely a bonus.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "trap",
+          "phase": "THE MODERN TRAP",
+          "narration": "In the modern world, this ancient wiring misfires. It makes you stay in unfulfilling jobs, hold onto losing investments, and avoid speaking up because you fear rejection.",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "neuro",
+          "phase": "AMYGDALA HIJACK",
+          "narration": "Your brain treats potential embarrassment or minor loss with the same fight-or-flight panic as a physical predator.",
+          "highlight_color": "#CCFF00"
+        },
+        {
+          "id": "fix",
+          "phase": "THE MENTAL FLIP",
+          "narration": "The fix is reframing the cost of inaction. In modern life, staying still is usually the biggest risk you can take.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Subscribe to Dopamine & Digital for daily psychology terms explained simply.",
+          "highlight_color": "#CCFF00"
+        }
+      ]
+    }
+  ]
+}
