@@ -115,7 +115,7 @@
         {
           "id": "trap",
           "phase": "THE REAL-WORLD TRAP",
-          "narration": "This is why buying things or hitting numbers never brings permanent happiness—your brain expects the next chase to survive.",
+          "narration": "This is why buying things or hitting numbers never brings permanent happiness\u2014your brain expects the next chase to survive.",
           "highlight_color": "#FF3366"
         },
         {
@@ -196,15 +196,65 @@
       "id": "item_004",
       "mode": "auto_discover",
       "format": "short",
-      "status": "queued",
-      "slug": "auto_discover_hormones_and_psych_terms",
+      "status": "completed",
+      "slug": "zeigarnik_cortisol_trap",
       "discovery_parameters": {
         "topic_pillars": [
           "Human Hormones (Older Days / Older Lifters vs. Today's Life): How it worked then vs. how modern habits break it now",
           "Named Psychological Terms (e.g. Loss Aversion, Zeigarnik Effect, Pavlovian Conditioning, Cognitive Load): How the brain works + real-world everyday examples"
         ],
         "selection_rule": "Explain in simple plain English for zero-knowledge viewers while keeping the mechanism and real-world example sharp for knowledgeable viewers."
-      }
+      },
+      "topic": "How Unfinished Digital Loops Break Ancient Stress Hormones",
+      "psych_principle": "The Zeigarnik Effect",
+      "title_variants": [
+        "Why Old-School Lifters Recovered Faster Than You",
+        "The Zeigarnik Effect: Why Your Brain Won't Shut Off",
+        "How Open Tabs Secretly Wreck Your Stress Hormones"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "THE HIDDEN DRAIN",
+          "narration": "Old-school lifters trained brutally hard, yet recovered fast. Today, you sit at a desk and wake up drained\u2014because your phone traps you in open loops.",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fact_1",
+          "phase": "THEN VS NOW",
+          "narration": "Back then, stress was physical and finite\u2014you lifted the heavy iron, walked away, and cortisol dropped so recovery hormones could rebuild you.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "fact_2",
+          "phase": "ZEIGARNIK EFFECT",
+          "narration": "Psychologists call our modern trap the Zeigarnik Effect: your brain clings to unfinished tasks way longer than finished ones, like background apps draining a battery.",
+          "highlight_color": "#CCFF00"
+        },
+        {
+          "id": "fact_3",
+          "phase": "HORMONE COLLISION",
+          "narration": "Every unread message and open browser tab keeps that loop running, tricking your nervous system into leaking cortisol late into the night.",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fix",
+          "phase": "CLOSE THE LOOP",
+          "narration": "Before bed, write tomorrow's top three tasks on paper. This offloads your working memory, drops cortisol, and lets deep sleep repair your body.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Follow Dopamine & Digital for daily psychology facts.",
+          "highlight_color": "#CCFF00"
+        }
+      ],
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+2%",
+      "completed_at": "2026-11-16T12:04:54.585068+00:00",
+      "output_dir": "output/2026-11-16_zeigarnik_cortisol_trap",
+      "youtube_url": "https://youtube.com/shorts/OEqokdtacIo"
     },
     {
       "id": "item_005",
