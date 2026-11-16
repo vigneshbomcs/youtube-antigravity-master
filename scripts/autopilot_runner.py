@@ -13,6 +13,7 @@ End-to-end cloud runner for GitHub Actions (and local runs):
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -21,6 +22,14 @@ from pathlib import Path
 from typing import Any, Dict, Optional
 
 from dotenv import load_dotenv
+
+from sheets_sync import (
+    DEFAULT_SHEET_ID,
+    TOKEN_PATH as SHEETS_TOKEN_PATH,
+    append_generated_topic,
+    fetch_next_row,
+    mark_row_completed,
+)
 
 
 def generate_auto_script(item: Dict[str, Any], channel_profile: Dict[str, Any]) -> Dict[str, Any]:
@@ -134,17 +143,57 @@ def run_autopilot(privacy: str = "public", skip_upload: bool = False) -> Optiona
     channel_profile = data.get("channel_profile", {})
     queue = data.get("production_queue", [])
 
-    target_idx = next(
-        (i for i, item in enumerate(queue) if item.get("status") in ("ready", "queued")),
-        None,
-    )
-    if target_idx is None:
-        print("[INFO] No 'ready' or 'queued' items left in data/inputs.json.")
-        return None
+    sheet_id = os.environ.get("GOOGLE_SHEET_ID", DEFAULT_SHEET_ID)
+    use_sheets = SHEETS_TOKEN_PATH.exists()
+    sheet_row_num: Optional[int] = None
+    target_idx: Optional[int] = None
+    item: Optional[Dict[str, Any]] = None
 
-    item = queue[target_idx]
+    if use_sheets:
+        found = fetch_next_row(sheet_id)
+        if found:
+            sheet_row_num, row_dict = found
+            item_id = row_dict["ID"]
+            slug = row_dict["Slug"]
+            topic = row_dict["Topic"]
+            # Reuse pre-written scenes from inputs.json if matching ID/slug exists
+            match_idx = next(
+                (i for i, q in enumerate(queue) if q.get("id") == item_id or q.get("slug") == slug),
+                None,
+            )
+            if match_idx is not None:
+                target_idx = match_idx
+                item = dict(queue[match_idx])
+            else:
+                item = {
+                    "id": item_id,
+                    "mode": row_dict.get("Mode") or "manual",
+                    "format": "short",
+                    "status": "ready",
+                    "slug": slug,
+                    "topic": topic,
+                }
+        else:
+            print("[INFO] No pending rows in Google Sheet; auto-generating a new topic...")
+            auto_item = generate_auto_script(
+                {"id": f"item_{len(queue) + 1:03d}", "mode": "auto_discover", "format": "short"},
+                channel_profile,
+            )
+            sheet_row_num = append_generated_topic(sheet_id, auto_item["id"], auto_item["topic"], auto_item["slug"])
+            item = auto_item
+
+    if item is None:
+        target_idx = next(
+            (i for i, q in enumerate(queue) if q.get("status") in ("ready", "queued")),
+            None,
+        )
+        if target_idx is None:
+            print("[INFO] No 'ready' or 'queued' items left in data/inputs.json.")
+            return None
+        item = queue[target_idx]
+
     if not item.get("scenes"):
-        print(f"[INFO] Auto-generating script for {item['id']}...")
+        print(f"[INFO] Generating 6-scene script for {item['id']} ({item.get('topic', '')})...")
         item = generate_auto_script(item, channel_profile)
 
     date_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -162,14 +211,35 @@ def run_autopilot(privacy: str = "public", skip_upload: bool = False) -> Optiona
     write_metadata_txt(item, outdir, channel_profile)
     subprocess.run([py, "scripts/video_assembler.py", "--mode", "short", "--script", str(script_path), "--outdir", str(outdir)], check=True)
 
+    youtube_url = ""
     if not skip_upload:
-        subprocess.run([py, "scripts/youtube_uploader.py", "--dir", str(outdir), "--privacy", privacy], check=True)
+        up = subprocess.run(
+            [py, "scripts/youtube_uploader.py", "--dir", str(outdir), "--privacy", privacy],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        print(up.stdout)
+        m = re.search(r"https://youtube\.com/shorts/[A-Za-z0-9_-]+", up.stdout)
+        if m:
+            youtube_url = m.group(0)
 
+    completed_at = datetime.now(timezone.utc).isoformat()
     item["status"] = "completed"
-    item["completed_at"] = datetime.now(timezone.utc).isoformat()
+    item["completed_at"] = completed_at
     item["output_dir"] = str(outdir).replace("\\", "/")
-    queue[target_idx] = item
+    if youtube_url:
+        item["youtube_url"] = youtube_url
+
+    if target_idx is not None:
+        queue[target_idx] = item
+    else:
+        queue.append(item)
     inputs_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
+
+    if use_sheets and sheet_row_num is not None:
+        mark_row_completed(sheet_id, sheet_row_num, item["id"], slug, youtube_url, completed_at)
+
     print(f"[OK] Autopilot finished for {item['id']} -> {outdir}")
     return outdir
 
