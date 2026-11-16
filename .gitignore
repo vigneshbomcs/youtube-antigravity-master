@@ -9,3 +9,4 @@ output/
 *.mp3
 *.wav
 !assets/*.wav
+data/sheets_token.json
