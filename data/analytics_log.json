@@ -1,0 +1,52 @@
+{
+  "channel_benchmarks": {
+    "shorts_viewed_vs_swiped_target_pct": 70.0,
+    "shorts_average_percentage_viewed_target_pct": 85.0,
+    "longform_impressions_ctr_target_pct": 6.5,
+    "longform_average_percentage_viewed_target_pct": 42.0,
+    "related_video_bridge_ctr_target_pct": 1.8,
+    "pinned_comment_link_ctr_target_pct": 2.2
+  },
+  "ypp_progress_tracker": {
+    "current_subscribers": 0,
+    "valid_public_watch_hours_365d": 0.0,
+    "valid_public_shorts_views_90d": 0,
+    "tier_1_fan_funding_targets": {
+      "subscribers": 500,
+      "watch_hours_or": 3000,
+      "shorts_views_or": 3000000
+    },
+    "tier_2_full_adsense_targets": {
+      "subscribers": 1000,
+      "watch_hours_or": 4000,
+      "shorts_views_or": 10000000
+    }
+  },
+  "weekly_logs": [
+    {
+      "week_number": 0,
+      "date_range": "2026-11-12 to 2026-11-18",
+      "phase": "Baseline Initialization (Pre-Launch Test)",
+      "shorts_published": 1,
+      "longform_published": 0,
+      "metrics": {
+        "total_views": 0,
+        "watch_hours_gained": 0.0,
+        "net_subscribers_gained": 0,
+        "shorts_viewed_pct": null,
+        "shorts_apv_pct": null,
+        "longform_ctr_pct": null,
+        "longform_apv_pct": null,
+        "pinned_comment_clicks": 0,
+        "lead_magnet_downloads": 0,
+        "affiliate_revenue_usd": 0.0
+      },
+      "ai_coach_diagnosis": "System initialized. First test Short ('zeigarnik_tab_overload') queued for production verification.",
+      "next_week_script_adjustments": [
+        "Enforce 12-word maximum in 0-3s pattern interrupt hooks.",
+        "Keep psychological explanation between seconds 4 and 12 concise and visual.",
+        "Verify Tier 3 YouTube Studio eligibility so Pinned Comment links are clickable on mobile."
+      ]
+    }
+  ]
+}
