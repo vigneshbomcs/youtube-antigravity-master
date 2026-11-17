@@ -260,7 +260,7 @@
       "id": "item_005",
       "mode": "auto_discover",
       "format": "short",
-      "status": "queued",
+      "status": "completed",
       "slug": "loss_aversion_real_world_bias",
       "topic": "Loss Aversion: Why Losing $50 Hurts Twice As Much As Winning $50 (Real-World Brain Bias)",
       "psych_principle": "Loss Aversion & Prospect Theory",
@@ -312,7 +312,10 @@
           "narration": "Subscribe to Dopamine & Digital for daily psychology terms explained simply.",
           "highlight_color": "#CCFF00"
         }
-      ]
+      ],
+      "completed_at": "2026-11-17T07:12:23.280899+00:00",
+      "output_dir": "output/2026-11-17_loss_aversion_real_world_bias",
+      "youtube_url": "https://youtube.com/shorts/4SpclW6ajfE"
     }
   ]
 }
