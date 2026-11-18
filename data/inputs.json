@@ -316,6 +316,63 @@
       "completed_at": "2026-11-17T07:12:23.280899+00:00",
       "output_dir": "output/2026-11-17_loss_aversion_real_world_bias",
       "youtube_url": "https://youtube.com/shorts/4SpclW6ajfE"
+    },
+    {
+      "id": "item_006",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "cortisol_allostatic_load",
+      "topic": "Cortisol: Ancient Predators vs. Modern Notifications",
+      "psych_principle": "Allostatic Load",
+      "title_variants": [
+        "Why Sitting at a Desk Exhausts You",
+        "Your Ancient Brain Hates Modern Emails",
+        "The Hidden Hormone Behind Digital Burnout"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "THE MODERN TRAP",
+          "narration": "Why do you feel completely exhausted after sitting at a desk all day? Your ancient survival hormone is trapped.",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fact_1",
+          "phase": "OLDER DAYS",
+          "narration": "Thousands of years ago, cortisol spiked for minutes to help you outrun a predator, then dropped once you escaped.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TODAY",
+          "narration": "Today, every urgent email and phone ping triggers that exact same alarm\u2014except there is no lion to run from.",
+          "highlight_color": "#CCFF00"
+        },
+        {
+          "id": "fact_3",
+          "phase": "ALLOSTATIC LOAD",
+          "narration": "Scientists call this chronic wear-and-tear allostatic load. It is like revving your car engine in park until it overheats.",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fix",
+          "phase": "THE FIX",
+          "narration": "Complete the stress cycle physically: take a brisk ten-minute walk to burn that mobilized energy and calm your nervous system.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Follow Dopamine & Digital for daily psychology facts.",
+          "highlight_color": "#CCFF00"
+        }
+      ],
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+2%",
+      "completed_at": "2026-11-18T11:45:58.674943+00:00",
+      "output_dir": "output/2026-11-18_cortisol_allostatic_load",
+      "youtube_url": "https://youtube.com/shorts/v7v6wCh1Haw"
     }
   ]
 }
