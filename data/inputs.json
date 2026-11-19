@@ -373,6 +373,63 @@
       "completed_at": "2026-11-18T11:45:58.674943+00:00",
       "output_dir": "output/2026-11-18_cortisol_allostatic_load",
       "youtube_url": "https://youtube.com/shorts/v7v6wCh1Haw"
+    },
+    {
+      "id": "item_007",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "cortisol_ancient_vs_modern",
+      "topic": "Cortisol: Caveman Stress vs. Digital Notifications",
+      "psych_principle": "Allostatic Load",
+      "title_variants": [
+        "Why Your Phone Triggers Caveman Stress",
+        "The Hormone Trap Keeping You Exhausted",
+        "How Tiny Notifications Hijack Your Brain"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "THE HIDDEN TRIGGER",
+          "narration": "Why does one tiny red notification make your chest tighten like you are in real danger?",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fact_1",
+          "phase": "ANCIENT CORTISOL",
+          "narration": "In ancient times, your stress hormone cortisol spiked briefly to help you outrun a predator, then dropped right back to normal.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "fact_2",
+          "phase": "DIGITAL DRIP",
+          "narration": "Today, your brain cannot tell an urgent text from a physical threat. Every buzz keeps cortisol dripping steadily into your bloodstream all day.",
+          "highlight_color": "#CCFF00"
+        },
+        {
+          "id": "fact_3",
+          "phase": "ALLOSTATIC LOAD",
+          "narration": "Psychologists call this chronic wear and tear 'allostatic load.' It leaves you wired yet exhausted, like revving a car engine in park.",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fix",
+          "phase": "THE 90-SECOND FIX",
+          "narration": "Clear the overload with a physiological sigh: take two quick inhales through your nose, then one long exhale to signal safety.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Follow Dopamine & Digital for daily psychology facts.",
+          "highlight_color": "#CCFF00"
+        }
+      ],
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+2%",
+      "status": "completed",
+      "completed_at": "2026-11-19T11:50:38.883379+00:00",
+      "output_dir": "output/2026-11-19_cortisol_ancient_vs_modern",
+      "youtube_url": "https://youtube.com/shorts/Ah1xg0041RU"
     }
   ]
 }
