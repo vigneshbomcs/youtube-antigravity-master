@@ -63,6 +63,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           GOOGLE_SHEET_ID: "1oltOYEh7NPMifIADTigMFNkZTSC-ZfVUqa7s1KDdic4"
           GOOGLE_SHEET_TAB: "dopamine and digital "
         run: |
