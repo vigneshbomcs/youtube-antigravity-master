@@ -20,11 +20,11 @@ SCOPES = ["https://www.googleapis.com/auth/spreadsheets"]
 TOKEN_PATH = Path("data/sheets_token.json")
 SECRETS_PATH = Path("data/client_secrets.json")
 DEFAULT_SHEET_ID = "1oltOYEh7NPMifIADTigMFNkZTSC-ZfVUqa7s1KDdic4"
-DEFAULT_TAB = os.environ.get("GOOGLE_SHEET_TAB", "dopamine and digital")
+DEFAULT_TAB = os.environ.get("GOOGLE_SHEET_TAB", "dopamine and digital ")
 
 
 def _tab_prefix(tab: Optional[str] = None) -> str:
-    t = (tab or os.environ.get("GOOGLE_SHEET_TAB", DEFAULT_TAB)).strip()
+    t = tab or os.environ.get("GOOGLE_SHEET_TAB") or DEFAULT_TAB
     return f"'{t}'"
 
 
