@@ -213,6 +213,17 @@ def run_autopilot(privacy: str = "public", skip_upload: bool = False) -> Optiona
     copy_inbox_media(slug, outdir)
 
     py = sys.executable
+    has_custom_media = (
+        any((outdir / "scene_videos").glob("*")) if (outdir / "scene_videos").exists() else False
+    ) or (
+        any((outdir / "scene_images_3d").glob("*")) if (outdir / "scene_images_3d").exists() else False
+    )
+    if not has_custom_media and os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN"):
+        subprocess.run(
+            [py, "scripts/cf_storyboard_generator.py", "--script", str(script_path), "--outdir", str(outdir), "--count", "12"],
+            check=True,
+        )
+
     subprocess.run([py, "scripts/tts_generator.py", "--script", str(script_path), "--outdir", str(outdir)], check=True)
     write_metadata_txt(item, outdir, channel_profile)
     subprocess.run([py, "scripts/video_assembler.py", "--mode", "short", "--script", str(script_path), "--outdir", str(outdir)], check=True)
