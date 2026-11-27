@@ -227,9 +227,9 @@ def render_fact_frame(
         draw.text(((WIDTH - (lb[2] - lb[0])) // 2, 295), lbl, font=font_small, fill=(180, 190, 210))
         tb = draw.textbbox((0, 0), def_title, font=font_badge)
         draw.text(((WIDTH - (tb[2] - tb[0])) // 2, 342), def_title, font=font_badge, fill=(255, 214, 70))
-        def_lines = textwrap.wrap(def_text, width=30)
+        def_lines = textwrap.wrap(def_text, width=36)
         dy = 415
-        for dl in def_lines[:3]:
+        for dl in def_lines[:4]:
             db = draw.textbbox((0, 0), dl, font=font_badge)
             draw.text(((WIDTH - (db[2] - db[0])) // 2, dy), dl, font=font_badge, fill=COLOR_WHITE)
             dy += 48
