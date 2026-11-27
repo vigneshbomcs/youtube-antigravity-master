@@ -220,7 +220,7 @@ def run_autopilot(privacy: str = "public", skip_upload: bool = False) -> Optiona
     )
     if not has_custom_media and os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN"):
         subprocess.run(
-            [py, "scripts/cf_storyboard_generator.py", "--script", str(script_path), "--outdir", str(outdir), "--count", "12"],
+            [py, "scripts/cf_storyboard_generator.py", "--script", str(script_path), "--outdir", str(outdir), "--count", "10"],
             check=True,
         )
 
