@@ -10,6 +10,7 @@ import argparse
 import base64
 import json
 import os
+import urllib.error
 import urllib.request
 from pathlib import Path
 from typing import Any, Dict, List
@@ -62,24 +63,33 @@ def craft_storyboard_prompts(script_data: Dict[str, Any], count: int = 12) -> Li
 
 def generate_cf_image(account_id: str, api_token: str, prompt: str, model: str = "@cf/black-forest-labs/flux-1-schnell") -> bytes:
     url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model}"
-    payload = json.dumps({
-        "prompt": prompt,
-    }).encode("utf-8")
-    req = urllib.request.Request(
-        url,
-        data=payload,
-        method="POST",
-        headers={
-            "Authorization": f"Bearer {api_token}",
-            "Content-Type": "application/json",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=90) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    b64_img = (data.get("result") or {}).get("image")
-    if not b64_img:
-        raise RuntimeError(f"Cloudflare AI did not return an image: {data}")
-    return base64.b64decode(b64_img)
+    safe_fallbacks = [
+        prompt[:220],
+        "Pixar-style 3D animated movie still, 9:16 vertical, thoughtful character in warm golden cinematic lighting, shallow depth of field, no text",
+    ]
+    last_err: Exception = RuntimeError("Unknown Cloudflare AI error")
+    for candidate in safe_fallbacks:
+        payload = json.dumps({"prompt": candidate}).encode("utf-8")
+        req = urllib.request.Request(
+            url,
+            data=payload,
+            method="POST",
+            headers={
+                "Authorization": f"Bearer {api_token}",
+                "Content-Type": "application/json",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            b64_img = (data.get("result") or {}).get("image")
+            if b64_img:
+                return base64.b64decode(b64_img)
+        except urllib.error.HTTPError as exc:
+            err_body = exc.read().decode("utf-8", errors="ignore")[:200]
+            print(f"[WARN] CF image 400/err ({exc.code}): {err_body}")
+            last_err = exc
+    raise last_err
 
 
 def generate_storyboard(script_path: Path, outdir: Path, count: int = 12, overwrite: bool = False) -> List[Path]:
