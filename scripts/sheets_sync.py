@@ -19,7 +19,13 @@ from googleapiclient.discovery import build
 SCOPES = ["https://www.googleapis.com/auth/spreadsheets"]
 TOKEN_PATH = Path("data/sheets_token.json")
 SECRETS_PATH = Path("data/client_secrets.json")
-DEFAULT_SHEET_ID = "1bL8CypZemJzJh_5IjFkw83emD6Dg8bqwgITHaWRkTbo"
+DEFAULT_SHEET_ID = "1oltOYEh7NPMifIADTigMFNkZTSC-ZfVUqa7s1KDdic4"
+DEFAULT_TAB = os.environ.get("GOOGLE_SHEET_TAB", "dopamine and digital")
+
+
+def _tab_prefix(tab: Optional[str] = None) -> str:
+    t = (tab or os.environ.get("GOOGLE_SHEET_TAB", DEFAULT_TAB)).strip()
+    return f"'{t}'"
 
 
 def get_sheets_credentials() -> Credentials:
@@ -55,7 +61,7 @@ def fetch_next_row(spreadsheet_id: str) -> Optional[Tuple[int, Dict[str, str]]]:
     res = (
         service.spreadsheets()
         .values()
-        .get(spreadsheetId=spreadsheet_id, range="Sheet1!A1:H200")
+        .get(spreadsheetId=spreadsheet_id, range=f"{_tab_prefix()}!A1:H200")
         .execute()
     )
     values: List[List[str]] = res.get("values", [])
@@ -87,13 +93,13 @@ def append_generated_topic(spreadsheet_id: str, item_id: str, topic: str, slug: 
         .values()
         .append(
             spreadsheetId=spreadsheet_id,
-            range="Sheet1!A:H",
+            range=f"{_tab_prefix()}!A:H",
             valueInputOption="USER_ENTERED",
             body=body,
         )
         .execute()
     )
-    updated_range = res.get("updates", {}).get("updatedRange", "Sheet1!A2")
+    updated_range = res.get("updates", {}).get("updatedRange", f"{_tab_prefix()}!A2")
     m = re.search(r"(\d+)$", updated_range)
     return int(m.group(1)) if m else 2
 
@@ -111,15 +117,16 @@ def mark_row_completed(
     creds = get_sheets_credentials()
     service = build("sheets", "v4", credentials=creds)
     # Update A (ID), C..H (Slug, Status, Mode, YouTube URL, Completed At, Notes)
+    tab = _tab_prefix()
     service.spreadsheets().values().update(
         spreadsheetId=spreadsheet_id,
-        range=f"Sheet1!A{row_num}",
+        range=f"{tab}!A{row_num}",
         valueInputOption="USER_ENTERED",
         body={"values": [[item_id]]},
     ).execute()
     service.spreadsheets().values().update(
         spreadsheetId=spreadsheet_id,
-        range=f"Sheet1!C{row_num}:H{row_num}",
+        range=f"{tab}!C{row_num}:H{row_num}",
         valueInputOption="USER_ENTERED",
         body={"values": [[slug, "completed", "autopilot", youtube_url, completed_at, notes]]},
     ).execute()
