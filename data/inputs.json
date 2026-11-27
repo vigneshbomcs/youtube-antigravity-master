@@ -4,9 +4,9 @@
     "handle": "@DopamineAndDigital",
     "niche": "Human Hormones (Older Days vs. Today) & Real-World Psychological Terms",
     "audience_rule": "Zero-knowledge friendly (plain English + relatable analogies) while staying scientifically accurate and actionable for knowledgeable viewers.",
-    "default_voice": "en-US-ChristopherNeural",
+    "default_voice": "en-US-AndrewNeural",
     "alternate_voice": "en-US-AriaNeural",
-    "default_rate": "+2%",
+    "default_rate": "+6%",
     "primary_lead_magnet_url": "https://gumroad.com/l/zero-friction-brain-stack",
     "primary_affiliate_url": "https://affiliate.notion.so/cognitive-stack-free",
     "affiliate_disclosure": "Disclosure: Educational content only. Some links below may be affiliate links at zero extra cost to you."
@@ -115,7 +115,7 @@
         {
           "id": "trap",
           "phase": "THE REAL-WORLD TRAP",
-          "narration": "This is why buying things or hitting numbers never brings permanent happiness\u2014your brain expects the next chase to survive.",
+          "narration": "This is why buying things or hitting numbers never brings permanent happiness—your brain expects the next chase to survive.",
           "highlight_color": "#FF3366"
         },
         {
@@ -197,78 +197,76 @@
       "mode": "auto_discover",
       "format": "short",
       "status": "completed",
-      "slug": "zeigarnik_cortisol_trap",
-      "discovery_parameters": {
-        "topic_pillars": [
-          "Human Hormones (Older Days / Older Lifters vs. Today's Life): How it worked then vs. how modern habits break it now",
-          "Named Psychological Terms (e.g. Loss Aversion, Zeigarnik Effect, Pavlovian Conditioning, Cognitive Load): How the brain works + real-world everyday examples"
-        ],
-        "selection_rule": "Explain in simple plain English for zero-knowledge viewers while keeping the mechanism and real-world example sharp for knowledgeable viewers."
-      },
-      "topic": "How Unfinished Digital Loops Break Ancient Stress Hormones",
-      "psych_principle": "The Zeigarnik Effect",
+      "completed_at": "2026-11-17T18:52:22+05:30",
+      "output_dir": "output/2026-11-17_spotlight_effect_everyday_life",
+      "slug": "spotlight_effect_everyday_life",
+      "topic": "The Spotlight Effect: Why You Feel Like Everyone Is Watching You (Real-World Brain Bias)",
+      "psych_principle": "The Spotlight Effect (Egocentric Bias)",
+      "audience_level": "Beginner-friendly plain English + behavioral psychology",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+2%",
       "title_variants": [
-        "Why Old-School Lifters Recovered Faster Than You",
-        "The Zeigarnik Effect: Why Your Brain Won't Shut Off",
-        "How Open Tabs Secretly Wreck Your Stress Hormones"
+        "Why Nobody Is Actually Watching You at the Gym",
+        "The 'Spotlight Effect': Why Your Brain Fakes Judgment",
+        "Stop Overthinking What Strangers Think (Brain Trick)"
       ],
+      "thumbnail_text": "NOBODY IS WATCHING",
+      "thumbnail_subtext": "THE SPOTLIGHT EFFECT",
+      "thumbnail_badge": "PSYCHOLOGY TERM",
       "scenes": [
         {
           "id": "hook",
-          "phase": "THE HIDDEN DRAIN",
-          "narration": "Old-school lifters trained brutally hard, yet recovered fast. Today, you sit at a desk and wake up drained\u2014because your phone traps you in open loops.",
+          "phase": "THE GYM ILLUSION",
+          "narration": "Ever walk into a gym or a crowded room and feel like every single pair of eyes is secretly judging you?",
           "highlight_color": "#FF3366"
         },
         {
-          "id": "fact_1",
-          "phase": "THEN VS NOW",
-          "narration": "Back then, stress was physical and finite\u2014you lifted the heavy iron, walked away, and cortisol dropped so recovery hormones could rebuild you.",
+          "id": "bias",
+          "phase": "THE SPOTLIGHT EFFECT",
+          "narration": "Psychologists call this the Spotlight Effect. Your brain assumes you are standing under a bright stage light, when in reality, almost nobody notices you.",
           "highlight_color": "#00F5D4"
         },
         {
-          "id": "fact_2",
-          "phase": "ZEIGARNIK EFFECT",
-          "narration": "Psychologists call our modern trap the Zeigarnik Effect: your brain clings to unfinished tasks way longer than finished ones, like background apps draining a battery.",
+          "id": "study",
+          "phase": "01 // THE T-SHIRT TEST",
+          "narration": "In a famous Cornell study, students wore an embarrassing shirt into a room and guessed half the crowd noticed. In reality, fewer than one in four even looked.",
           "highlight_color": "#CCFF00"
         },
         {
-          "id": "fact_3",
-          "phase": "HORMONE COLLISION",
-          "narration": "Every unread message and open browser tab keeps that loop running, tricking your nervous system into leaking cortisol late into the night.",
+          "id": "neuro",
+          "phase": "02 // EGOCENTRIC BIAS",
+          "narration": "Why does this happen? You live inside your own head twenty-four seven, so your brain mistakes your own intense self-awareness for everyone else's attention.",
           "highlight_color": "#FF3366"
         },
         {
           "id": "fix",
-          "phase": "CLOSE THE LOOP",
-          "narration": "Before bed, write tomorrow's top three tasks on paper. This offloads your working memory, drops cortisol, and lets deep sleep repair your body.",
+          "phase": "THE REAL-WORLD FIX",
+          "narration": "Next time you hesitate to lift, speak up, or start something new, remember: everyone else is too busy staring at their own imaginary spotlight to watch yours.",
           "highlight_color": "#00F5D4"
         },
         {
           "id": "cta",
           "phase": "DOPAMINE & DIGITAL",
-          "narration": "Follow Dopamine & Digital for daily psychology facts.",
+          "narration": "Subscribe to Dopamine & Digital for daily psychology terms explained simply.",
           "highlight_color": "#CCFF00"
         }
-      ],
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+2%",
-      "completed_at": "2026-11-16T12:04:54.585068+00:00",
-      "output_dir": "output/2026-11-16_zeigarnik_cortisol_trap",
-      "youtube_url": "https://youtube.com/shorts/OEqokdtacIo"
+      ]
     },
     {
       "id": "item_005",
       "mode": "auto_discover",
       "format": "short",
       "status": "completed",
+      "completed_at": "2026-11-19T18:42:00+05:30",
+      "output_dir": "output/2026-11-19_loss_aversion_real_world_bias",
       "slug": "loss_aversion_real_world_bias",
-      "topic": "Loss Aversion: Why Losing $50 Hurts Twice As Much As Winning $50 (Real-World Brain Bias)",
+      "topic": "Loss Aversion: Why Losing $20 Hurts Twice As Much As Winning $20 (Real-World Brain Bias)",
       "psych_principle": "Loss Aversion & Prospect Theory",
       "audience_level": "Beginner-friendly plain English + behavioral psychology",
       "voice": "en-US-ChristopherNeural",
       "rate": "+2%",
       "title_variants": [
-        "Why Your Brain Fears Losing More Than It Loves Winning (Psychology Fact)",
+        "Why Losing $20 Hurts Twice As Much As Winning $20",
         "The 'Loss Aversion' Trap: Why You Stay in Bad Situations",
         "How Your Brain's Pain Center Tricks You Every Single Day"
       ],
@@ -312,124 +310,323 @@
           "narration": "Subscribe to Dopamine & Digital for daily psychology terms explained simply.",
           "highlight_color": "#CCFF00"
         }
-      ],
-      "completed_at": "2026-11-17T07:12:23.280899+00:00",
-      "output_dir": "output/2026-11-17_loss_aversion_real_world_bias",
-      "youtube_url": "https://youtube.com/shorts/4SpclW6ajfE"
+      ]
     },
     {
       "id": "item_006",
       "mode": "auto_discover",
       "format": "short",
       "status": "completed",
-      "slug": "cortisol_allostatic_load",
-      "topic": "Cortisol: Ancient Predators vs. Modern Notifications",
-      "psych_principle": "Allostatic Load",
+      "completed_at": "2026-11-22T18:05:30+05:30",
+      "output_dir": "output/2026-11-22_dopamine_baseline_older_days_vs_today",
+      "slug": "dopamine_baseline_older_days_vs_today",
+      "topic": "Dopamine Baseline: Why Older Generations Enjoyed Hard Work While Screens Kill Drive Today",
+      "psych_principle": "Tonic vs. Phasic Dopamine & Receptor Sensitivity",
+      "audience_level": "Beginner-friendly plain English + real neurobiology",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+2%",
       "title_variants": [
-        "Why Sitting at a Desk Exhausts You",
-        "Your Ancient Brain Hates Modern Emails",
-        "The Hidden Hormone Behind Digital Burnout"
+        "Why Older Generations Had More Drive (Dopamine Baseline Truth)",
+        "How 10 Minutes of Morning Scrolling Kills Your Motivation All Day",
+        "The Dopamine Crash: Why Hard Work Feels Harder Today"
       ],
+      "thumbnail_text": "ZERO MOTIVATION?",
+      "thumbnail_subtext": "DOPAMINE BASELINE",
+      "thumbnail_badge": "HORMONE & BRAIN",
       "scenes": [
         {
           "id": "hook",
-          "phase": "THE MODERN TRAP",
-          "narration": "Why do you feel completely exhausted after sitting at a desk all day? Your ancient survival hormone is trapped.",
+          "phase": "THE DRIVE GAP",
+          "narration": "Why did people fifty years ago wake up ready to build things for hours, while today even starting a ten-minute task feels exhausting?",
           "highlight_color": "#FF3366"
         },
         {
           "id": "fact_1",
-          "phase": "OLDER DAYS",
-          "narration": "Thousands of years ago, cortisol spiked for minutes to help you outrun a predator, then dropped once you escaped.",
+          "phase": "01 // BASELINE VS SPIKES",
+          "narration": "Think of dopamine like fuel in a tank. Older generations kept a steady baseline tank because rewards came slowly after real physical effort.",
           "highlight_color": "#00F5D4"
         },
         {
           "id": "fact_2",
-          "phase": "TODAY",
-          "narration": "Today, every urgent email and phone ping triggers that exact same alarm\u2014except there is no lion to run from.",
+          "phase": "02 // THE MORNING CRASH",
+          "narration": "Today, checking short videos in bed floods your brain with artificial spikes before your feet even hit the floor, dropping your baseline below normal.",
           "highlight_color": "#CCFF00"
         },
         {
           "id": "fact_3",
-          "phase": "ALLOSTATIC LOAD",
-          "narration": "Scientists call this chronic wear-and-tear allostatic load. It is like revving your car engine in park until it overheats.",
+          "phase": "03 // RECEPTOR FATIGUE",
+          "narration": "When your brain expects instant novelty every three seconds, normal life—like reading, training, or working—literally registers as painful boredom.",
           "highlight_color": "#FF3366"
         },
         {
           "id": "fix",
-          "phase": "THE FIX",
-          "narration": "Complete the stress cycle physically: take a brisk ten-minute walk to burn that mobilized energy and calm your nervous system.",
+          "phase": "THE BASELINE RESET",
+          "narration": "The fix is simple: keep your phone untouched for the first thirty minutes, get outdoor daylight, and finish one small hard task before any screen.",
           "highlight_color": "#00F5D4"
         },
         {
           "id": "cta",
           "phase": "DOPAMINE & DIGITAL",
-          "narration": "Follow Dopamine & Digital for daily psychology facts.",
+          "narration": "Follow Dopamine & Digital for daily hormone truths and psychology facts explained simply.",
           "highlight_color": "#CCFF00"
         }
-      ],
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+2%",
-      "completed_at": "2026-11-18T11:45:58.674943+00:00",
-      "output_dir": "output/2026-11-18_cortisol_allostatic_load",
-      "youtube_url": "https://youtube.com/shorts/v7v6wCh1Haw"
+      ]
     },
     {
       "id": "item_007",
       "mode": "auto_discover",
       "format": "short",
-      "slug": "cortisol_ancient_vs_modern",
-      "topic": "Cortisol: Caveman Stress vs. Digital Notifications",
-      "psych_principle": "Allostatic Load",
+      "status": "completed",
+      "completed_at": "2026-11-25T09:13:17+05:30",
+      "output_dir": "output/2026-11-25_cognitive_dissonance_everyday_excuses",
+      "slug": "cognitive_dissonance_everyday_excuses",
+      "topic": "Cognitive Dissonance: Why Your Brain Invents Excuses When You Break Your Own Promises",
+      "psych_principle": "Cognitive Dissonance (Festinger's Mental Tension Theory)",
+      "audience_level": "Beginner-friendly plain English + behavioral psychology",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+2%",
       "title_variants": [
-        "Why Your Phone Triggers Caveman Stress",
-        "The Hormone Trap Keeping You Exhausted",
-        "How Tiny Notifications Hijack Your Brain"
+        "Why Your Brain Invents Excuses Right After You Mess Up",
+        "The 'Cognitive Dissonance' Trap: Why We Defend Bad Habits",
+        "How Your Mind Lies to You to Protect Your Ego"
       ],
+      "thumbnail_text": "WHY YOU MAKE EXCUSES",
+      "thumbnail_subtext": "COGNITIVE DISSONANCE",
+      "thumbnail_badge": "PSYCHOLOGY TERM",
       "scenes": [
         {
           "id": "hook",
-          "phase": "THE HIDDEN TRIGGER",
-          "narration": "Why does one tiny red notification make your chest tighten like you are in real danger?",
+          "phase": "THE EXCUSE LOOP",
+          "narration": "Ever swear you would skip junk food or stay off your phone, break that promise ten minutes later, and instantly tell yourself you deserved a break?",
           "highlight_color": "#FF3366"
         },
         {
-          "id": "fact_1",
-          "phase": "ANCIENT CORTISOL",
-          "narration": "In ancient times, your stress hormone cortisol spiked briefly to help you outrun a predator, then dropped right back to normal.",
+          "id": "bias",
+          "phase": "COGNITIVE DISSONANCE",
+          "narration": "Psychologists call this Cognitive Dissonance. Think of it as an uncomfortable clash inside your head when your actions do not match your beliefs.",
           "highlight_color": "#00F5D4"
         },
         {
-          "id": "fact_2",
-          "phase": "DIGITAL DRIP",
-          "narration": "Today, your brain cannot tell an urgent text from a physical threat. Every buzz keeps cortisol dripping steadily into your bloodstream all day.",
+          "id": "mechanism",
+          "phase": "01 // EGO PROTECTION",
+          "narration": "Admitting you lacked discipline feels painful. To stop that mental itch fast, your brain rewrites the story so your bad habit suddenly looks logical.",
           "highlight_color": "#CCFF00"
         },
         {
-          "id": "fact_3",
-          "phase": "ALLOSTATIC LOAD",
-          "narration": "Psychologists call this chronic wear and tear 'allostatic load.' It leaves you wired yet exhausted, like revving a car engine in park.",
+          "id": "example",
+          "phase": "02 // REAL-WORLD TRAP",
+          "narration": "That is why someone who overspends on a bad purchase defends it loudly, or why skipping one workout turns into quitting for a whole week.",
           "highlight_color": "#FF3366"
         },
         {
           "id": "fix",
-          "phase": "THE 90-SECOND FIX",
-          "narration": "Clear the overload with a physiological sigh: take two quick inhales through your nose, then one long exhale to signal safety.",
+          "phase": "THE HONEST RESET",
+          "narration": "The fix is dropping the excuse on the spot. Say out loud, I slipped, it does not fit my goals, and return to the habit on your very next choice.",
           "highlight_color": "#00F5D4"
         },
         {
           "id": "cta",
           "phase": "DOPAMINE & DIGITAL",
-          "narration": "Follow Dopamine & Digital for daily psychology facts.",
+          "narration": "Subscribe to Dopamine & Digital for daily psychology terms explained simply.",
           "highlight_color": "#CCFF00"
         }
-      ],
+      ]
+    },
+    {
+      "id": "item_008",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "completed_at": "2026-11-25T18:52:00+05:30",
+      "output_dir": "output/2026-11-25_cortisol_recovery_older_days_vs_today",
+      "slug": "cortisol_recovery_older_days_vs_today",
+      "topic": "Cortisol & Stress Recovery: Why Earlier Generations Worked Harder Without Constant Burnout",
+      "psych_principle": "Acute vs. Chronic Cortisol Curve & Nervous System Recovery",
+      "audience_level": "Beginner-friendly plain English + endocrinology basics",
       "voice": "en-US-ChristopherNeural",
       "rate": "+2%",
+      "title_variants": [
+        "Why Earlier Generations Worked Harder Without Burnout",
+        "The 'All-Day Alarm' Trap: Why Modern Stress Never Turns Off",
+        "How 100 Tiny Notifications Keep Your Stress Hormone High"
+      ],
+      "thumbnail_text": "ALWAYS EXHAUSTED?",
+      "thumbnail_subtext": "THE CORTISOL TRAP",
+      "thumbnail_badge": "HORMONE SCIENCE",
+      "card_left_title": "CHRONIC MICRO-STRESS",
+      "card_left_metric": "ALARM STUCK ON",
+      "card_left_desc": "Late Screens & Zero Recovery",
+      "card_right_title": "ANCESTRAL RESET",
+      "card_right_metric": "CALM RESET",
+      "card_right_desc": "Walk + Boundaries + Deep Rest",
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "THE BURNOUT PUZZLE",
+          "narration": "Why did people seventy years ago do exhausting physical work all day and still sleep deeply, while sitting at a desk today leaves you wired and burned out?",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fact_1",
+          "phase": "01 // BODY ALARM BELL",
+          "narration": "Think of cortisol as your body's emergency alarm bell. In the older days, hard physical labor triggered a sharp morning spike, and once the job ended, the alarm turned off.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "fact_2",
+          "phase": "02 // DIGITAL DRIP",
+          "narration": "Today, your body sits still while emails, bad news, and red notification badges drip tiny stress signals into your brain from morning until midnight.",
+          "highlight_color": "#CCFF00"
+        },
+        {
+          "id": "fact_3",
+          "phase": "03 // STUCK CORTISOL",
+          "narration": "Because your stress never shuts off, nighttime cortisol stays elevated—blocking deep sleep, spiking evening cravings, and storing stubborn fat around your waist.",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fix",
+          "phase": "THE CLEAN DOWNSHIFT",
+          "narration": "The fix is signaling safety to your nervous system: take a brisk ten-minute walk after work without your phone, and cut all screens forty-five minutes before bed.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Follow Dopamine & Digital for daily hormone truths and psychology facts explained simply.",
+          "highlight_color": "#CCFF00"
+        }
+      ]
+    },
+    {
+      "id": "item_009",
+      "mode": "auto_discover",
+      "format": "short",
       "status": "completed",
-      "completed_at": "2026-11-19T11:50:38.883379+00:00",
-      "output_dir": "output/2026-11-19_cortisol_ancient_vs_modern",
-      "youtube_url": "https://youtube.com/shorts/Ah1xg0041RU"
+      "completed_at": "2026-11-27T10:25:00+05:30",
+      "output_dir": "output/2026-11-27_sunk_cost_fallacy_real_world_trap",
+      "slug": "sunk_cost_fallacy_real_world_trap",
+      "topic": "The Sunk Cost Fallacy: Why You Keep Suffering Just Because You Already Paid (Real-World Brain Trap)",
+      "psych_principle": "Sunk Cost Fallacy & Escalation of Commitment",
+      "audience_level": "Beginner-friendly plain English + behavioral psychology",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+2%",
+      "title_variants": [
+        "Why You Keep Doing Things You Hate (Sunk Cost Trap)",
+        "The 'Sunk Cost Fallacy': Why Your Brain Refuses to Quit",
+        "Stop Wasting Tomorrow Paying for Yesterday's Mistake"
+      ],
+      "thumbnail_text": "AFRAID TO QUIT?",
+      "thumbnail_subtext": "SUNK COST FALLACY",
+      "thumbnail_badge": "PSYCHOLOGY TRAP",
+      "card_left_title": "PAST COST TRAP",
+      "card_left_metric": "WASTED EFFORT",
+      "card_left_desc": "Chasing Dead Habits & Time",
+      "card_right_title": "FUTURE VALUE RULE",
+      "card_right_metric": "CLEAN CUTOFF",
+      "card_right_desc": "Judge Only What Comes Next",
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "THE BAD TICKET TRAP",
+          "narration": "Have you ever sat through a terrible two-hour movie or kept scrolling a boring app just because you already spent your money or time on it?",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "bias",
+          "phase": "SUNK COST FALLACY",
+          "narration": "Psychologists call this the Sunk Cost Fallacy. Your brain hates admitting a past loss, so it tricks you into pouring even more hours into a losing choice.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "study",
+          "phase": "01 // THE THEATER TEST",
+          "narration": "In a classic study, people who paid full price for season theater tickets forced themselves to attend far more bad shows than people given a discount—just to avoid feeling wasteful.",
+          "highlight_color": "#CCFF00"
+        },
+        {
+          "id": "example",
+          "phase": "02 // EVERYDAY EXAMPLE",
+          "narration": "In daily life, this keeps you finishing junk food you are already full from, forcing dead projects, or staying in draining routines out of pride.",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fix",
+          "phase": "THE FUTURE VALUE FIX",
+          "narration": "The fix is asking one sharp question: if I were starting fresh today with zero invested, would I still choose this? If the answer is no, walk away now.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Subscribe to Dopamine & Digital for daily psychology terms explained simply.",
+          "highlight_color": "#CCFF00"
+        }
+      ]
+    },
+    {
+      "id": "item_010",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "queued",
+      "slug": "serotonin_sunlight_older_days_vs_today",
+      "topic": "Serotonin & Morning Light: Why Earlier Generations Felt Naturally Calmer Than Today's Indoor Era",
+      "psych_principle": "Photic Serotonin Synthesis & Circadian Mood Regulation",
+      "audience_level": "Beginner-friendly plain English + endocrinology & neuroscience basics",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+2%",
+      "title_variants": [
+        "Why Earlier Generations Felt Calmer (The Morning Light Hormone)",
+        "The 'Indoor Brain' Trap: Why Staying Inside Kills Your Mood",
+        "How 15 Minutes of Morning Sun Rebuilds Your Calm & Sleep"
+      ],
+      "thumbnail_text": "ALWAYS INDOORS?",
+      "thumbnail_subtext": "THE SEROTONIN GAP",
+      "thumbnail_badge": "HORMONE SCIENCE",
+      "card_left_title": "DIM INDOOR SCREENS",
+      "card_left_metric": "LOW SEROTONIN",
+      "card_left_desc": "Flat Mood & Restless Nights",
+      "card_right_title": "OUTDOOR DAYLIGHT",
+      "card_right_metric": "STEADY CALM",
+      "card_right_desc": "Morning Sun + Daily Walk",
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "THE MOOD SHIFT",
+          "narration": "Why did older generations feel steadier and calmer every day without wellness apps, while staying indoors today leaves millions feeling flat and anxious?",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fact_1",
+          "phase": "01 // CALM CHEMICAL",
+          "narration": "Think of serotonin as your brain's steady mood stabilizer. Earlier generations spent hours in bright outdoor sunlight, which directly triggers brain serotonin production.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "fact_2",
+          "phase": "02 // INDOOR LIGHT TRAP",
+          "narration": "Today, indoor office bulbs are fifty times dimmer than outdoor morning light. Staring at a phone in a dim room starves your eye sensors of the signal to build serotonin.",
+          "highlight_color": "#CCFF00"
+        },
+        {
+          "id": "fact_3",
+          "phase": "03 // SLEEP CONNECTION",
+          "narration": "Low daytime serotonin also hurts your sleep, because your brain literally converts that daytime serotonin into nighttime melatonin after sunset.",
+          "highlight_color": "#FF3366"
+        },
+        {
+          "id": "fix",
+          "phase": "THE SUNLIGHT RESET",
+          "narration": "The fix is simple: step outside for ten to fifteen minutes of natural morning light within thirty minutes of waking, plus a short midday walk without sunglasses.",
+          "highlight_color": "#00F5D4"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Follow Dopamine & Digital for daily hormone truths and psychology facts explained simply.",
+          "highlight_color": "#CCFF00"
+        }
+      ]
     }
   ]
 }
