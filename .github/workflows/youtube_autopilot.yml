@@ -2,8 +2,10 @@ name: YouTube Shorts Autopilot
 
 on:
   schedule:
-    # Runs daily at 03:17 UTC (08:47 AM IST) - off-peak minute for reliable GitHub cron scheduling
+    # Runs 3x daily (IST): 08:47 AM, 02:17 PM, 07:47 PM
     - cron: "17 3 * * *"
+    - cron: "47 8 * * *"
+    - cron: "17 14 * * *"
   workflow_dispatch:
     inputs:
       privacy:
