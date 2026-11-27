@@ -48,15 +48,17 @@ def craft_storyboard_prompts(script_data: Dict[str, Any], count: int = 12) -> Li
         except Exception as exc:
             print(f"[WARN] Storyboard prompt fallback used: {exc}")
 
-    # Deterministic fallback: 2 variations per scene
+    # Deterministic fallback: 2 visual-only variations per scene (avoid quoting narration so Flux never renders text)
     out: List[str] = []
-    angles = ["wide establishing shot", "close-up expressive reaction shot"]
+    angles = ["wide establishing shot", "close-up expressive character reaction shot"]
+    topic_clean = script_data.get("topic", "human psychology").split(":")[0]
     for idx in range(count):
-        sc = scenes[min(len(scenes) - 1, idx // 2)] if scenes else {"narration": script_data.get("topic", "psychology")}
+        sc = scenes[min(len(scenes) - 1, idx // 2)] if scenes else {"phase": topic_clean}
+        phase = sc.get("phase", topic_clean).replace("/", " ")
         angle = angles[idx % 2]
         out.append(
-            f"Pixar-style 3D animated movie still, 9:16 vertical, {angle} illustrating: {sc['narration']}. "
-            "Warm cinematic lighting, shallow depth of field, no text."
+            f"Pixar-style 3D animated movie frame, 9:16 vertical, {angle} showing {topic_clean}, {phase} mood, "
+            "warm cinematic lighting, shallow depth of field, pure artwork without any subtitles or letters"
         )
     return out
 
