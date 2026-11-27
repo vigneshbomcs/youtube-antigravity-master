@@ -115,7 +115,7 @@
         {
           "id": "trap",
           "phase": "THE REAL-WORLD TRAP",
-          "narration": "This is why buying things or hitting numbers never brings permanent happiness—your brain expects the next chase to survive.",
+          "narration": "This is why buying things or hitting numbers never brings permanent happiness\u2014your brain expects the next chase to survive.",
           "highlight_color": "#FF3366"
         },
         {
@@ -355,7 +355,7 @@
         {
           "id": "fact_3",
           "phase": "03 // RECEPTOR FATIGUE",
-          "narration": "When your brain expects instant novelty every three seconds, normal life—like reading, training, or working—literally registers as painful boredom.",
+          "narration": "When your brain expects instant novelty every three seconds, normal life\u2014like reading, training, or working\u2014literally registers as painful boredom.",
           "highlight_color": "#FF3366"
         },
         {
@@ -437,8 +437,8 @@
       "mode": "auto_discover",
       "format": "short",
       "status": "completed",
-      "completed_at": "2026-11-25T18:52:00+05:30",
-      "output_dir": "output/2026-11-25_cortisol_recovery_older_days_vs_today",
+      "completed_at": "2026-11-27T09:59:19.866422+00:00",
+      "output_dir": "output/2026-11-27_cortisol_recovery_older_days_vs_today",
       "slug": "cortisol_recovery_older_days_vs_today",
       "topic": "Cortisol & Stress Recovery: Why Earlier Generations Worked Harder Without Constant Burnout",
       "psych_principle": "Acute vs. Chronic Cortisol Curve & Nervous System Recovery",
@@ -481,7 +481,7 @@
         {
           "id": "fact_3",
           "phase": "03 // STUCK CORTISOL",
-          "narration": "Because your stress never shuts off, nighttime cortisol stays elevated—blocking deep sleep, spiking evening cravings, and storing stubborn fat around your waist.",
+          "narration": "Because your stress never shuts off, nighttime cortisol stays elevated\u2014blocking deep sleep, spiking evening cravings, and storing stubborn fat around your waist.",
           "highlight_color": "#FF3366"
         },
         {
@@ -496,7 +496,8 @@
           "narration": "Follow Dopamine & Digital for daily hormone truths and psychology facts explained simply.",
           "highlight_color": "#CCFF00"
         }
-      ]
+      ],
+      "youtube_url": "https://youtube.com/shorts/gwzOeryapY0"
     },
     {
       "id": "item_009",
@@ -541,7 +542,7 @@
         {
           "id": "study",
           "phase": "01 // THE THEATER TEST",
-          "narration": "In a classic study, people who paid full price for season theater tickets forced themselves to attend far more bad shows than people given a discount—just to avoid feeling wasteful.",
+          "narration": "In a classic study, people who paid full price for season theater tickets forced themselves to attend far more bad shows than people given a discount\u2014just to avoid feeling wasteful.",
           "highlight_color": "#CCFF00"
         },
         {
