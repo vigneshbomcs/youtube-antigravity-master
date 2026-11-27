@@ -44,8 +44,14 @@ def generate_auto_script(item: Dict[str, Any], channel_profile: Dict[str, Any]) 
     pillars = item.get("discovery_parameters", {}).get("topic_pillars", [channel_profile.get("niche", "Psychology")])
     prompt = (
         f"You are writing a 45-50 second YouTube Short for the channel '{channel_profile.get('selected_name', 'Dopamine & Digital')}'.\n"
+        f"Topic: {item.get('topic', '')}\n"
         f"Topic pillars: {pillars}\n"
         f"Audience rule: {channel_profile.get('audience_rule', 'Plain English + real science.')}\n\n"
+        "TONE & FLOW (Mr. Tamilan Shorts storytelling style, in English):\n"
+        "- Scene 1 (hook, 0-3s): Jump straight into a gripping 'Imagine this...' or shocking mystery question. No slow intro.\n"
+        "- Scenes 2-4 (build-up & twist): Conversational 'sharp friend revealing a hidden secret' vibe (e.g. 'Here is the crazy part nobody tells you...', 'And that is where the trap kicks in...'). Zero textbook jargon, suspenseful escalation.\n"
+        "- Scene 5 (the fix): Crisp, surprising practical fix.\n"
+        "- Scene 6 (cta): Punchy cliffhanger/follow CTA.\n\n"
         "Return ONLY valid JSON with keys:\n"
         '{"slug": "short_snake_case_slug", "topic": "...", "psych_principle": "...", '
         '"title_variants": ["Title A", "Title B", "Title C"], '
@@ -55,7 +61,7 @@ def generate_auto_script(item: Dict[str, Any], channel_profile: Dict[str, Any]) 
         '{"id": "fact_2", "phase": "...", "narration": "...", "highlight_color": "#CCFF00"}, '
         '{"id": "fact_3", "phase": "...", "narration": "...", "highlight_color": "#FF3366"}, '
         '{"id": "fix", "phase": "...", "narration": "...", "highlight_color": "#00F5D4"}, '
-        '{"id": "cta", "phase": "DOPAMINE & DIGITAL", "narration": "Follow Dopamine & Digital for daily psychology facts.", "highlight_color": "#CCFF00"}'
+        '{"id": "cta", "phase": "DOPAMINE & DIGITAL", "narration": "Follow Dopamine & Digital so you do not miss tomorrow\'s brain secret.", "highlight_color": "#CCFF00"}'
         "]}"
     )
     res = client.interactions.create(model="gemini-4-hydrogen", input=prompt)
