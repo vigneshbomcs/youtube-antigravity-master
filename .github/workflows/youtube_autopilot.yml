@@ -63,7 +63,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
-          GOOGLE_SHEET_ID: "1bL8CypZemJzJh_5IjFkw83emD6Dg8bqwgITHaWRkTbo"
+          GOOGLE_SHEET_ID: "1oltOYEh7NPMifIADTigMFNkZTSC-ZfVUqa7s1KDdic4"
+          GOOGLE_SHEET_TAB: "dopamine and digital"
         run: |
           PRIVACY="${{ github.event.inputs.privacy || 'public' }}"
           python scripts/autopilot_runner.py --privacy "$PRIVACY"
