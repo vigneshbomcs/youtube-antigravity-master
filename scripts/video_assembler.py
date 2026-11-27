@@ -191,52 +191,14 @@ def render_fact_frame(
         alpha = ease_out_cubic(s_elapsed / trans_dur)
         frame_pil = Image.blend(prev_frame, frame_pil, alpha=alpha)
 
-    # Keep 3D Pixar artwork bright and vibrant (subtle vignette only at outer edges)
+    # Keep 3D Pixar artwork bright, clean, and full-screen (subtle edge vignette only)
     vignette_layer = Image.new("RGB", (WIDTH, HEIGHT), (0, 0, 0))
-    vignette_soft = vignette_mask.point(lambda p: int(p * 0.45))
+    vignette_soft = vignette_mask.point(lambda p: int(p * 0.30))
     frame_pil.paste(vignette_layer, (0, 0), vignette_soft)
 
     draw = ImageDraw.Draw(frame_pil, "RGBA")
 
-    # 3. Subtle luminous floating micro-particles
-    for p_i in range(14):
-        seed_x = ((p_i * 197 + 53) % 960) + 60
-        speed = 55 + (p_i % 5) * 18
-        px = int(seed_x + 24 * math.sin(t * 1.4 + p_i * 0.9))
-        py = int((HEIGHT - ((t * speed + p_i * 115) % HEIGHT)))
-        radius = 2 + (p_i % 3)
-        p_col = scene_color if p_i % 2 == 0 else COLOR_CYAN
-        alpha_p = int(75 + 55 * math.sin(t * 2.5 + p_i))
-        draw.ellipse(
-            [(px - radius, py - radius), (px + radius, py + radius)],
-            fill=(p_col[0], p_col[1], p_col[2], max(20, min(140, alpha_p))),
-        )
-
-    # 4. Top Brand Watermark & Animated Scene Phase Badge (compact, unobtrusive)
-    brand_title = "DOPAMINE & DIGITAL"
-    bt_box = draw.textbbox((0, 0), brand_title, font=font_small)
-    bt_w = bt_box[2] - bt_box[0]
-    draw.text(((WIDTH - bt_w) // 2 + 2, 112), brand_title, font=font_small, fill=(0, 0, 0, 180))
-    draw.text(((WIDTH - bt_w) // 2, 110), brand_title, font=font_small, fill=(235, 240, 250, 220))
-
-    badge_text = active_scene.get("phase", "PSYCHOLOGY FACT").upper()
-    b_box = draw.textbbox((0, 0), badge_text, font=font_badge)
-    b_w = (b_box[2] - b_box[0]) + 52
-    b_h = 54
-    b_x1 = (WIDTH - b_w) // 2
-    slide_offset = int((1.0 - ease_out_cubic(min(1.0, s_elapsed / 0.25))) * -24)
-    b_y1 = 158 + slide_offset
-
-    draw.rounded_rectangle(
-        [(b_x1, b_y1), (b_x1 + b_w, b_y1 + b_h)],
-        radius=16,
-        fill=(12, 14, 20, 195),
-        outline=scene_color,
-        width=3,
-    )
-    draw.text((b_x1 + 26, b_y1 + 11), badge_text, font=font_badge, fill=scene_color)
-
-    # 5. Clean Reel-Style Animated Captions (lower-center, crisp outline, no heavy box)
+    # 3. Clean, minimal Shorts captions (lower-third, crisp black outline, warm gold active word, no boxes/clutter)
     active_cap = None
     for seg in caption_segments:
         if seg["start"] <= t <= seg["end"]:
@@ -251,14 +213,14 @@ def render_fact_frame(
         p_time = min(p_dur, max(0.0, t - active_cap["start"]))
         active_w_idx = min(len(words) - 1, int((p_time / p_dur) * len(words)))
 
-        # Pop-in vertical bounce over first 0.14s of phrase
-        pop_offset = int((1.0 - ease_out_cubic(min(1.0, p_time / 0.14))) * 16)
+        pop_offset = int((1.0 - ease_out_cubic(min(1.0, p_time / 0.12))) * 10)
 
-        lines = textwrap.wrap(text_str, width=20)
-        line_height = 88
+        lines = textwrap.wrap(text_str, width=22)
+        line_height = 76
         total_text_h = len(lines) * line_height
-        y_cursor = 1280 - (total_text_h // 2) + pop_offset
+        y_cursor = 1420 - (total_text_h // 2) + pop_offset
 
+        gold_color = (255, 214, 70)
         w_counter = 0
         for line in lines:
             line_words = line.split()
@@ -268,38 +230,23 @@ def render_fact_frame(
                 wb = draw.textbbox((0, 0), w, font=font_main)
                 ww = wb[2] - wb[0]
                 word_spacings.append(ww)
-                line_w += ww + 20
-            line_w -= 20
+                line_w += ww + 18
+            line_w -= 18
 
             x_cursor = (WIDTH - line_w) // 2
             for idx_w, w in enumerate(line_words):
                 is_active = (w_counter == active_w_idx)
                 ww = word_spacings[idx_w]
+                fill_col = gold_color if is_active else COLOR_WHITE
 
-                if is_active:
-                    draw.rounded_rectangle(
-                        [(x_cursor - 12, y_cursor - 4), (x_cursor + ww + 12, y_cursor + 74)],
-                        radius=14,
-                        fill=(scene_color[0], scene_color[1], scene_color[2], 240),
-                    )
-                    draw.text((x_cursor, y_cursor), w, font=font_main, fill=(10, 12, 16))
-                else:
-                    # Crisp 3px dark outline + drop shadow for high legibility over bright 3D scenes
-                    for ox, oy in [(-3, -3), (3, -3), (-3, 3), (3, 3), (0, 5)]:
-                        draw.text((x_cursor + ox, y_cursor + oy), w, font=font_main, fill=(0, 0, 0, 235))
-                    draw.text((x_cursor, y_cursor), w, font=font_main, fill=COLOR_WHITE)
+                for ox, oy in [(-3, -3), (3, -3), (-3, 3), (3, 3), (0, 4)]:
+                    draw.text((x_cursor + ox, y_cursor + oy), w, font=font_main, fill=(0, 0, 0, 235))
+                draw.text((x_cursor, y_cursor), w, font=font_main, fill=fill_col)
 
-                x_cursor += ww + 20
+                x_cursor += ww + 18
                 w_counter += 1
 
             y_cursor += line_height
-
-    # 6. Sleek Bottom Progress Line
-    prog_ratio = min(1.0, max(0.0, t / max(0.1, total_duration)))
-    draw.rounded_rectangle([(80, HEIGHT - 150), (WIDTH - 80, HEIGHT - 142)], radius=4, fill=(255, 255, 255, 65))
-    fill_x = int(80 + (WIDTH - 160) * prog_ratio)
-    draw.rounded_rectangle([(80, HEIGHT - 150), (fill_x, HEIGHT - 142)], radius=4, fill=scene_color)
-    draw.ellipse([(fill_x - 7, HEIGHT - 153), (fill_x + 7, HEIGHT - 139)], fill=COLOR_WHITE)
 
     return np.array(frame_pil.convert("RGB"))
 
@@ -365,7 +312,7 @@ def assemble_video(mode: str, script_path: Path, outdir: Path) -> Path:
     vignette = get_vignette_mask(WIDTH, HEIGHT)
 
     font_badge = load_font(28, bold=True)
-    font_main = load_font(66, bold=True)
+    font_main = load_font(56, bold=True)
     font_small = load_font(24, bold=True)
 
     voice_clip = AudioFileClip(str(voiceover_path))
