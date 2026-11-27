@@ -171,6 +171,7 @@ def render_fact_frame(
     font_main: ImageFont.FreeTypeFont,
     font_small: ImageFont.FreeTypeFont,
     bg_videos: Optional[List[Optional[VideoFileClip]]] = None,
+    script_scenes: Optional[List[Dict[str, Any]]] = None,
 ) -> np.ndarray:
     # 1. Determine active scene
     active_idx = 0
@@ -209,8 +210,9 @@ def render_fact_frame(
     draw = ImageDraw.Draw(frame_pil, "RGBA")
 
     # Optional clean Definition Card on the final reveal scene
-    def_title = active_scene.get("definition_title", "").strip()
-    def_text = active_scene.get("definition_text", "").strip()
+    src_scene = script_scenes[active_idx] if (script_scenes and active_idx < len(script_scenes)) else {}
+    def_title = (active_scene.get("definition_title") or src_scene.get("definition_title") or "").strip()
+    def_text = (active_scene.get("definition_text") or src_scene.get("definition_text") or "").strip()
     if def_title and def_text:
         card_alpha = int(215 * ease_out_cubic(min(1.0, s_elapsed / 0.30)))
         draw.rounded_rectangle(
@@ -376,6 +378,8 @@ def assemble_video(mode: str, script_path: Path, outdir: Path) -> Path:
     else:
         final_audio = voice_clip
 
+    script_scenes = script_data.get("scenes", [])
+
     def make_frame(t: float) -> np.ndarray:
         return render_fact_frame(
             t=t,
@@ -388,6 +392,7 @@ def assemble_video(mode: str, script_path: Path, outdir: Path) -> Path:
             font_main=font_main,
             font_small=font_small,
             bg_videos=bg_videos,
+            script_scenes=script_scenes,
         )
 
     video_clip = VideoClip(make_frame, duration=total_duration)
