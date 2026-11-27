@@ -121,14 +121,16 @@ def get_scene_frame(
     s_elapsed: float,
     s_prog: float,
     t: float,
+    total_duration: float,
     bg_images: List[Image.Image],
     bg_videos: Optional[List[Optional[VideoFileClip]]],
 ) -> Image.Image:
-    """Returns a 1080x1920 PIL frame from a scene's .mp4 clip if available, else Ken Burns over its image."""
+    """Returns a 1080x1920 PIL frame from a scene's .mp4 (smoothly stretched, never looped) or fast-cut storyboard image."""
     if bg_videos and scene_idx < len(bg_videos) and bg_videos[scene_idx] is not None:
         clip = bg_videos[scene_idx]
         vid_dur = max(0.1, float(clip.duration or 5.0))
-        sample_t = min(vid_dur - 0.04, s_elapsed % vid_dur)
+        # Stretch playback smoothly across the scene duration so it never jumps back & repeats
+        sample_t = min(vid_dur - 0.04, max(0.0, s_prog * (vid_dur - 0.04)))
         arr = clip.get_frame(sample_t)
         img = Image.fromarray(arr).convert("RGB")
         # Crop out bottom/corner watermarks (~10% bottom, ~4% top, ~7% sides) before scaling to 1080x1920
@@ -146,7 +148,15 @@ def get_scene_frame(
             img = img.crop((left, top, left + WIDTH, top + HEIGHT))
         return img
 
-    bg_curr = bg_images[scene_idx % len(bg_images)]
+    # Fast-cut storyboard mode: if more images than scenes (e.g. 12-15 images), switch every ~2.5-3s
+    num_imgs = len(bg_images)
+    if num_imgs > 6 and total_duration > 0:
+        slot_dur = total_duration / num_imgs
+        img_idx = min(num_imgs - 1, int(t / slot_dur))
+        img_prog = (t - img_idx * slot_dur) / max(0.1, slot_dur)
+        return apply_ken_burns(bg_images[img_idx], img_idx, img_prog, t=t)
+
+    bg_curr = bg_images[scene_idx % num_imgs]
     return apply_ken_burns(bg_curr, scene_idx, s_prog, t=t)
 
 
@@ -181,13 +191,13 @@ def render_fact_frame(
     s_elapsed = max(0.0, t - active_scene["start"])
     s_prog = min(1.0, s_elapsed / s_dur)
 
-    frame_pil = get_scene_frame(active_idx, s_elapsed, s_prog, t, bg_images, bg_videos)
+    frame_pil = get_scene_frame(active_idx, s_elapsed, s_prog, t, total_duration, bg_images, bg_videos)
 
-    trans_dur = 0.35
+    trans_dur = 0.25
     if active_idx > 0 and s_elapsed < trans_dur:
         prev_idx = active_idx - 1
         prev_dur = max(0.1, scene_timings[prev_idx]["end"] - scene_timings[prev_idx]["start"])
-        prev_frame = get_scene_frame(prev_idx, prev_dur, 1.0, t, bg_images, bg_videos)
+        prev_frame = get_scene_frame(prev_idx, prev_dur, 1.0, t, total_duration, bg_images, bg_videos)
         alpha = ease_out_cubic(s_elapsed / trans_dur)
         frame_pil = Image.blend(prev_frame, frame_pil, alpha=alpha)
 
