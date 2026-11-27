@@ -64,7 +64,6 @@ def generate_cf_image(account_id: str, api_token: str, prompt: str, model: str =
     url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model}"
     payload = json.dumps({
         "prompt": prompt,
-        "num_steps": 4,
     }).encode("utf-8")
     req = urllib.request.Request(
         url,
