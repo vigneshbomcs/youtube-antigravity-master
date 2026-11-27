@@ -48,20 +48,20 @@ def generate_auto_script(item: Dict[str, Any], channel_profile: Dict[str, Any]) 
         f"Topic pillars: {pillars}\n"
         f"Audience rule: {channel_profile.get('audience_rule', 'Plain English + real science.')}\n\n"
         "TONE & FLOW (Mr. Tamilan Stories conversational storytelling style, in English):\n"
-        "- Scene 1 (hook, 0-3s): Open straight into a vivid everyday story moment—no intro, no jargon.\n"
-        "- Scenes 2-4 (story build-up & twist): Calm, natural 'friend telling a story over tea' vibe with natural pauses (...). Explain the psychology/hormone twist simply.\n"
-        "- Scene 5 (takeaway): Warm, memorable real-life realization.\n"
-        "- Scene 6 (cta): Short, natural sign-off.\n\n"
+        "- Scene 1 (hook, 0-3s): Open straight into a vivid real-life story moment—no intro, no jargon.\n"
+        "- Scenes 2-4 (story build-up & twist): Calm, natural 'friend telling a story' vibe with natural pauses (...), leading to the real-world twist or study.\n"
+        "- Scene 5 (named reveal + definition): Explicitly say 'This is called [Term Name]...' and explain its 1-sentence definition clearly. Include 'definition_title' and 'definition_text' on this scene so it displays visually on screen.\n"
+        "- Scene 6 (cta): Warm, complete closing takeaway + follow CTA.\n\n"
         "Return ONLY valid JSON with keys:\n"
         '{"slug": "short_snake_case_slug", "topic": "...", "psych_principle": "...", '
         '"title_variants": ["Title A", "Title B", "Title C"], '
         '"scenes": ['
-        '{"id": "hook", "phase": "SHORT UPPERCASE BADGE", "narration": "1-2 punchy sentences", "highlight_color": "#FF3366"}, '
-        '{"id": "fact_1", "phase": "...", "narration": "...", "highlight_color": "#00F5D4"}, '
-        '{"id": "fact_2", "phase": "...", "narration": "...", "highlight_color": "#CCFF00"}, '
-        '{"id": "fact_3", "phase": "...", "narration": "...", "highlight_color": "#FF3366"}, '
-        '{"id": "fix", "phase": "...", "narration": "...", "highlight_color": "#00F5D4"}, '
-        '{"id": "cta", "phase": "DOPAMINE & DIGITAL", "narration": "Follow Dopamine & Digital so you do not miss tomorrow\'s brain secret.", "highlight_color": "#CCFF00"}'
+        '{"id": "hook", "phase": "STORY", "narration": "...", "highlight_color": "#FFD646"}, '
+        '{"id": "fact_1", "phase": "BUILDUP", "narration": "...", "highlight_color": "#FFD646"}, '
+        '{"id": "fact_2", "phase": "TWIST", "narration": "...", "highlight_color": "#FFD646"}, '
+        '{"id": "fact_3", "phase": "INSIGHT", "narration": "...", "highlight_color": "#FFD646"}, '
+        '{"id": "fix", "phase": "DEFINITION", "narration": "This is called...", "definition_title": "TERM NAME", "definition_text": "Short 1-line plain-English definition.", "highlight_color": "#FFD646"}, '
+        '{"id": "cta", "phase": "DOPAMINE & DIGITAL", "narration": "Follow Dopamine and Digital for tomorrow\'s brain secret.", "highlight_color": "#FFD646"}'
         "]}"
     )
     res = client.interactions.create(model="gemini-4-hydrogen", input=prompt)
