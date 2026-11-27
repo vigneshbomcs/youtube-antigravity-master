@@ -47,11 +47,11 @@ def generate_auto_script(item: Dict[str, Any], channel_profile: Dict[str, Any]) 
         f"Topic: {item.get('topic', '')}\n"
         f"Topic pillars: {pillars}\n"
         f"Audience rule: {channel_profile.get('audience_rule', 'Plain English + real science.')}\n\n"
-        "TONE & FLOW (Mr. Tamilan Shorts storytelling style, in English):\n"
-        "- Scene 1 (hook, 0-3s): Jump straight into a gripping 'Imagine this...' or shocking mystery question. No slow intro.\n"
-        "- Scenes 2-4 (build-up & twist): Conversational 'sharp friend revealing a hidden secret' vibe (e.g. 'Here is the crazy part nobody tells you...', 'And that is where the trap kicks in...'). Zero textbook jargon, suspenseful escalation.\n"
-        "- Scene 5 (the fix): Crisp, surprising practical fix.\n"
-        "- Scene 6 (cta): Punchy cliffhanger/follow CTA.\n\n"
+        "TONE & FLOW (Mr. Tamilan Stories conversational storytelling style, in English):\n"
+        "- Scene 1 (hook, 0-3s): Open straight into a vivid everyday story moment—no intro, no jargon.\n"
+        "- Scenes 2-4 (story build-up & twist): Calm, natural 'friend telling a story over tea' vibe with natural pauses (...). Explain the psychology/hormone twist simply.\n"
+        "- Scene 5 (takeaway): Warm, memorable real-life realization.\n"
+        "- Scene 6 (cta): Short, natural sign-off.\n\n"
         "Return ONLY valid JSON with keys:\n"
         '{"slug": "short_snake_case_slug", "topic": "...", "psych_principle": "...", '
         '"title_variants": ["Title A", "Title B", "Title C"], '
