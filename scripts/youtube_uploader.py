@@ -14,7 +14,7 @@ import argparse
 import os
 import re
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Any, Dict, List, Optional
 
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
@@ -124,6 +124,46 @@ def get_credentials(secrets_path: Optional[Path] = None) -> Credentials:
     return creds
 
 
+DEFAULT_PLAYLIST_TITLE = "Psychological Facts and Theories"
+
+
+def get_or_create_playlist(youtube: Any, title: str) -> str:
+    """Finds a playlist by title on the authenticated channel, or creates it."""
+    req = youtube.playlists().list(part="snippet", mine=True, maxResults=50)
+    res = req.execute()
+    for item in res.get("items", []):
+        if item.get("snippet", {}).get("title", "").strip().lower() == title.strip().lower():
+            return item["id"]
+
+    created = youtube.playlists().insert(
+        part="snippet,status",
+        body={
+            "snippet": {
+                "title": title,
+                "description": "Psychological facts, brain biases, and hormone theories explained simply.",
+            },
+            "status": {"privacyStatus": "public"},
+        },
+    ).execute()
+    print(f"[OK] Created YouTube playlist '{title}' ({created['id']})")
+    return created["id"]
+
+
+def add_video_to_playlist(youtube: Any, video_id: str, playlist_title: str) -> None:
+    """Adds the uploaded video to the named playlist."""
+    playlist_id = get_or_create_playlist(youtube, playlist_title)
+    youtube.playlistItems().insert(
+        part="snippet",
+        body={
+            "snippet": {
+                "playlistId": playlist_id,
+                "resourceId": {"kind": "youtube#video", "videoId": video_id},
+            }
+        },
+    ).execute()
+    print(f"[OK] Added {video_id} to playlist '{playlist_title}'")
+
+
 def upload_video(
     outdir: Path,
     privacy: str = "public",
@@ -131,6 +171,7 @@ def upload_video(
     set_thumbnail: bool = False,
     post_comment: bool = True,
     secrets_path: Optional[Path] = None,
+    playlist_title: Optional[str] = DEFAULT_PLAYLIST_TITLE,
 ) -> str:
     """Uploads final_video.mp4 with metadata and optional comment to YouTube."""
     video_path = outdir / "final_video.mp4"
@@ -203,6 +244,12 @@ def upload_video(
         except HttpError as exc:
             print(f"[WARN] Comment post failed: {exc}")
 
+    if playlist_title:
+        try:
+            add_video_to_playlist(youtube, video_id, playlist_title)
+        except HttpError as exc:
+            print(f"[WARN] Playlist add failed: {exc}")
+
     return video_id
 
 
@@ -214,6 +261,7 @@ def main() -> None:
     parser.add_argument("--thumbnail", action="store_true", help="Also upload thumbnail.png (for long-form)")
     parser.add_argument("--no-comment", action="store_true", help="Skip posting the first comment")
     parser.add_argument("--secrets", default=None, help="Path to OAuth client_secrets.json")
+    parser.add_argument("--playlist", default=DEFAULT_PLAYLIST_TITLE, help="Playlist title to add uploaded video into")
     parser.add_argument("--auth-only", action="store_true", help="Only run OAuth login and cache token")
     args = parser.parse_args()
 
@@ -231,6 +279,7 @@ def main() -> None:
         set_thumbnail=args.thumbnail,
         post_comment=not args.no_comment,
         secrets_path=secrets_path,
+        playlist_title=args.playlist,
     )
 
 
