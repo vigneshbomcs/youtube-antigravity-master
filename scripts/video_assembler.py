@@ -208,6 +208,30 @@ def render_fact_frame(
 
     draw = ImageDraw.Draw(frame_pil, "RGBA")
 
+    # Optional clean Definition Card on the final reveal scene
+    def_title = active_scene.get("definition_title", "").strip()
+    def_text = active_scene.get("definition_text", "").strip()
+    if def_title and def_text:
+        card_alpha = int(215 * ease_out_cubic(min(1.0, s_elapsed / 0.30)))
+        draw.rounded_rectangle(
+            [(72, 260), (WIDTH - 72, 620)],
+            radius=24,
+            fill=(12, 14, 22, card_alpha),
+            outline=(255, 214, 70, 230),
+            width=3,
+        )
+        lbl = "THIS IS CALLED"
+        lb = draw.textbbox((0, 0), lbl, font=font_small)
+        draw.text(((WIDTH - (lb[2] - lb[0])) // 2, 295), lbl, font=font_small, fill=(180, 190, 210))
+        tb = draw.textbbox((0, 0), def_title, font=font_badge)
+        draw.text(((WIDTH - (tb[2] - tb[0])) // 2, 342), def_title, font=font_badge, fill=(255, 214, 70))
+        def_lines = textwrap.wrap(def_text, width=30)
+        dy = 415
+        for dl in def_lines[:3]:
+            db = draw.textbbox((0, 0), dl, font=font_badge)
+            draw.text(((WIDTH - (db[2] - db[0])) // 2, dy), dl, font=font_badge, fill=COLOR_WHITE)
+            dy += 48
+
     # 3. Clean, minimal Shorts captions (lower-third, crisp black outline, warm gold active word, no boxes/clutter)
     active_cap = None
     for seg in caption_segments:
