@@ -115,7 +115,7 @@
         {
           "id": "trap",
           "phase": "THE REAL-WORLD TRAP",
-          "narration": "This is why buying things or hitting numbers never brings permanent happiness—your brain expects the next chase to survive.",
+          "narration": "This is why buying things or hitting numbers never brings permanent happiness\u2014your brain expects the next chase to survive.",
           "highlight_color": "#FF3366"
         },
         {
@@ -355,7 +355,7 @@
         {
           "id": "fact_3",
           "phase": "03 // RECEPTOR FATIGUE",
-          "narration": "When your brain expects instant novelty every three seconds, normal life—like reading, training, or working—literally registers as painful boredom.",
+          "narration": "When your brain expects instant novelty every three seconds, normal life\u2014like reading, training, or working\u2014literally registers as painful boredom.",
           "highlight_color": "#FF3366"
         },
         {
@@ -481,7 +481,7 @@
         {
           "id": "fact_3",
           "phase": "03 // STUCK CORTISOL",
-          "narration": "Because your stress never shuts off, nighttime cortisol stays elevated—blocking deep sleep, spiking evening cravings, and storing stubborn fat around your waist.",
+          "narration": "Because your stress never shuts off, nighttime cortisol stays elevated\u2014blocking deep sleep, spiking evening cravings, and storing stubborn fat around your waist.",
           "highlight_color": "#FF3366"
         },
         {
@@ -541,7 +541,7 @@
         {
           "id": "study",
           "phase": "01 // THE THEATER TEST",
-          "narration": "In a classic study, people who paid full price for season theater tickets forced themselves to attend far more bad shows than people given a discount—just to avoid feeling wasteful.",
+          "narration": "In a classic study, people who paid full price for season theater tickets forced themselves to attend far more bad shows than people given a discount\u2014just to avoid feeling wasteful.",
           "highlight_color": "#CCFF00"
         },
         {
@@ -627,6 +627,65 @@
           "highlight_color": "#CCFF00"
         }
       ]
+    },
+    {
+      "id": "item_011",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "cognitive_load_choice_paralysis",
+      "topic": "Cognitive Load: Why Too Many Choices Paralyze Your Daily Decisions",
+      "psych_principle": "Cognitive Load & Choice Overload",
+      "title_variants": [
+        "Why 5,000 Netflix Shows Make You Watch Nothing",
+        "The Hidden Reason Too Many Choices Freeze Your Brain",
+        "Why You Feel Exhausted Before Choosing Dinner (Cognitive Load)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Last night, I scrolled Netflix for twenty minutes... and watched nothing.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "You sit down to relax... and suddenly thousands of options stare right back. Instead of excitement, your brain just feels weirdly heavy.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In older days, your grandparents picked between two channels and slept peacefully. Today, our phones throw hundreds of tiny decisions at us before noon.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In a famous study, shoppers shown twenty-four jams bought ten times less than those shown six. Too many options drain your dopamine and quietly spike stress.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Cognitive Load... when your working memory gets overwhelmed by too many choices, freezing your decision-making. Try limiting yourself to three options.",
+          "definition_title": "COGNITIVE LOAD",
+          "definition_text": "Mental strain caused when your working memory is flooded with too much information at once.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Free up your mind by choosing less today. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-11-28T17:17:46.505444+00:00",
+      "output_dir": "output/2026-11-28_cognitive_load_choice_paralysis",
+      "youtube_url": "https://youtube.com/shorts/9ridE-zjp4Y"
     }
   ]
 }
