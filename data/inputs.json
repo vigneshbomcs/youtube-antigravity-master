@@ -745,6 +745,65 @@
       "completed_at": "2026-11-30T10:40:32.016232+00:00",
       "output_dir": "output/2026-11-30_oxytocin_digital_loneliness",
       "youtube_url": "https://youtube.com/shorts/Y9fNAtRgbeY"
+    },
+    {
+      "id": "item_013",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "dunning_kruger_effect_confidence",
+      "topic": "The Dunning-Kruger Effect: Why Beginners Feel Confident and Experts Doubt",
+      "psych_principle": "The Dunning-Kruger Effect",
+      "title_variants": [
+        "Why Beginners Feel Like Geniuses (And Experts Doubt)",
+        "The Lemon Juice Bank Robber & The Confidence Trap",
+        "Why Knowing a Little Makes You Too Confident"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "A man rubbed lemon juice on his face... and smiled straight at the bank's security camera.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "He thought lemon juice worked like invisible ink... so the cameras couldn't see him. When police caught him hours later, he was genuinely shocked.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Psychologists tested this in a lab... and found the lowest-scoring students guessed they beat most of the room, while top performers underestimated themselves.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Why? Because knowing a tiny bit hides your blind spots. True experts see how big the mountain really is... and start doubting themselves.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Dunning-Kruger Effect... where beginners overestimate their ability, while real experts often underestimate theirs.",
+          "definition_title": "THE DUNNING-KRUGER EFFECT",
+          "definition_text": "Beginners overestimate their skill because they cannot see their blind spots, while experts underestimate theirs.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time you feel completely sure, pause and ask what you might be missing. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-11-30T13:47:14.508324+00:00",
+      "output_dir": "output/2026-11-30_dunning_kruger_effect_confidence",
+      "youtube_url": "https://youtube.com/shorts/dOtB0M5tKVM"
     }
   ]
 }
