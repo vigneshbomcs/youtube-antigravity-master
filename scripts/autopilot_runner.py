@@ -32,8 +32,41 @@ from sheets_sync import (
 )
 
 
+GEMINI_FALLBACK_MODELS = (
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+)
+
+
+def _call_gemini_with_fallback(client: Any, prompt: str) -> str:
+    """Calls Gemini across a prioritized backup model chain so 503/429 spikes never break publishing."""
+    import time
+
+    last_err: Optional[Exception] = None
+    for model_name in GEMINI_FALLBACK_MODELS:
+        for attempt in range(2):
+            try:
+                res = client.models.generate_content(model=model_name, contents=prompt)
+                raw = (getattr(res, "text", None) or "").strip()
+                if raw:
+                    print(f"[INFO] Script generated using model: {model_name}")
+                    return raw
+            except Exception as exc:
+                last_err = exc
+                print(f"[WARN] Model {model_name} (attempt {attempt + 1}) unavailable: {str(exc)[:140]}")
+                if attempt == 0 and any(tok in str(exc) for tok in ("503", "429", "UNAVAILABLE", "high demand")):
+                    time.sleep(2)
+                    continue
+                break
+    raise RuntimeError(f"All Gemini backup models failed. Last error: {last_err}")
+
+
 def generate_auto_script(item: Dict[str, Any], channel_profile: Dict[str, Any]) -> Dict[str, Any]:
-    """Uses gemini-4-hydrogen to generate a 6-scene Short script when an item has no scenes."""
+    """Uses Gemini (with automatic multi-model fallback) to generate a 6-scene Short script when an item has no scenes."""
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY is required for auto_discover items without pre-written scenes.")
@@ -64,11 +97,11 @@ def generate_auto_script(item: Dict[str, Any], channel_profile: Dict[str, Any]) 
         '{"id": "cta", "phase": "DOPAMINE & DIGITAL", "narration": "Follow Dopamine and Digital for tomorrow\'s brain secret.", "highlight_color": "#FFD646"}'
         "]}"
     )
-    res = client.interactions.create(model="gemini-4-hydrogen", input=prompt)
-    raw = (res.output_text or "").strip()
+    raw = _call_gemini_with_fallback(client, prompt)
     if raw.startswith("```"):
         raw = raw.strip("`").lstrip("json").strip()
-    generated = json.loads(raw)
+    m_json = re.search(r"\{.*\}", raw, flags=re.DOTALL)
+    generated = json.loads(m_json.group(0) if m_json else raw)
 
     merged = dict(item)
     merged["slug"] = generated.get("slug", item.get("slug", "auto_short"))
