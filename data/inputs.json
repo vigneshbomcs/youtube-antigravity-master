@@ -804,6 +804,65 @@
       "completed_at": "2026-11-30T13:47:14.508324+00:00",
       "output_dir": "output/2026-11-30_dunning_kruger_effect_confidence",
       "youtube_url": "https://youtube.com/shorts/dOtB0M5tKVM"
+    },
+    {
+      "id": "item_014",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "adrenaline_alerts_nervous_system",
+      "topic": "Adrenaline & Deep Focus: How Constant Alerts Hijack Your Nervous System",
+      "psych_principle": "Sympathetic Overdrive (Chronic Fight-or-Flight Activation)",
+      "title_variants": [
+        "Why Your Brain Can't Focus Anymore",
+        "How Phone Notifications Hijack Your Hormones",
+        "The Ancient Secret Behind Your Daily Burnout"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "A wild tiger leaps out of the bushes... your heart hammers, adrenaline surges, and you run for your life.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Thousands of years ago... that emergency blast of stress hormones only happened once in a while... and then your body quickly returned to total rest.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "But today? There are no tigers... just your phone buzzing with texts, work emails, and news alerts... over a hundred times a day.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your ancient brain cannot tell the difference between a hungry predator and a Slack ping... so it keeps pumping tiny doses of adrenaline into your blood all day long.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Sympathetic Overdrive... a state where constant micro-alerts trap your nervous system in fight-or-flight, destroying your deep focus.",
+          "definition_title": "SYMPATHETIC OVERDRIVE",
+          "definition_text": "A state where constant micro-stressors keep your nervous system trapped in fight-or-flight mode.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Turn off non-essential notifications today to let your nervous system reset. Follow Dopamine & Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-11-30T21:49:51.196299+00:00",
+      "output_dir": "output/2026-11-30_adrenaline_alerts_nervous_system",
+      "youtube_url": "https://youtube.com/shorts/bSd6HZq7Y8w"
     }
   ]
 }
