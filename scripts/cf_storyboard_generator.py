@@ -38,13 +38,26 @@ def craft_storyboard_prompts(script_data: Dict[str, Any], count: int = 12) -> Li
                 "- Max 28 words per prompt. No on-screen text, no watermarks.\n"
                 f"Return ONLY a JSON array of {count} strings."
             )
-            res = client.interactions.create(model="gemini-4-hydrogen", input=prompt)
-            raw = (res.output_text or "").strip()
-            if raw.startswith("```"):
-                raw = raw.strip("`").lstrip("json").strip()
-            prompts = json.loads(raw)
-            if isinstance(prompts, list) and len(prompts) >= count:
-                return [str(p) for p in prompts[:count]]
+            for model_name in (
+                "gemini-4-hydrogen",
+                "gemini-3.8-flash",
+                "gemini-3.7-flash",
+                "gemini-3.5-flash",
+                "gemini-3.5-flash-lite",
+                "gemini-3.1-flash-lite",
+            ):
+                try:
+                    res = client.models.generate_content(model=model_name, contents=prompt)
+                    raw = (getattr(res, "text", None) or "").strip()
+                    if raw.startswith("```"):
+                        raw = raw.strip("`").lstrip("json").strip()
+                    prompts = json.loads(raw)
+                    if isinstance(prompts, list) and len(prompts) >= count:
+                        print(f"[INFO] Storyboard prompts crafted via {model_name}")
+                        return [str(p) for p in prompts[:count]]
+                except Exception as model_exc:
+                    print(f"[WARN] Storyboard model {model_name} unavailable: {str(model_exc)[:120]}")
+                    continue
         except Exception as exc:
             print(f"[WARN] Storyboard prompt fallback used: {exc}")
 
