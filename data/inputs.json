@@ -686,6 +686,65 @@
       "completed_at": "2026-11-28T17:17:46.505444+00:00",
       "output_dir": "output/2026-11-28_cognitive_load_choice_paralysis",
       "youtube_url": "https://youtube.com/shorts/9ridE-zjp4Y"
+    },
+    {
+      "id": "item_012",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "oxytocin_digital_loneliness",
+      "topic": "Oxytocin & Real Connection: Why Digital Chats Leave You Feeling Lonely",
+      "psych_principle": "Social Thermoregulation and Oxytocin Starvation",
+      "title_variants": [
+        "Why Texting Leaves You Empty",
+        "The Biology of Digital Loneliness",
+        "Why Your Brain Craves Eye Contact"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You spent three hours sending funny reels and chatting with your best friend online... but you still close the app feeling weirdly empty inside.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "For hundreds of thousands of years, our human ancestors didn't have screens. Connection meant sitting by a warm fire, sharing food, and hearing actual breathing.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Your ancient brain evolved to release oxytocin\u2014the bonding hormone\u2014only when physical, sensory cues were present, like a warm hug or prolonged eye contact.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "When you text instead of meeting, your brain gets the illusion of social contact without the chemical reward. It\u2019s like eating pure sugar when your body is starving for protein.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Oxytocin Starvation... a modern condition where digital interactions trick your mind but leave your primal bonding circuits completely empty.",
+          "definition_title": "OXYTOCIN STARVATION",
+          "definition_text": "The feeling of isolation caused by digital communication failing to trigger real bonding hormones.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Put the phone down and call a friend face-to-face today. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-11-30T10:40:32.016232+00:00",
+      "output_dir": "output/2026-11-30_oxytocin_digital_loneliness",
+      "youtube_url": "https://youtube.com/shorts/Y9fNAtRgbeY"
     }
   ]
 }
