@@ -863,6 +863,65 @@
       "completed_at": "2026-11-30T21:49:51.196299+00:00",
       "output_dir": "output/2026-11-30_adrenaline_alerts_nervous_system",
       "youtube_url": "https://youtube.com/shorts/bSd6HZq7Y8w"
+    },
+    {
+      "id": "item_015",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "why_scrolling_makes_real_life_boring",
+      "topic": "Why scrolling makes real life feel boring (Dopamine: Older Days vs. Today)",
+      "psych_principle": "Dopamine Downregulation",
+      "title_variants": [
+        "Why Real Life Feels So Boring Now",
+        "How Scrolling Broke Your Dopamine",
+        "Ancient Brain vs. Modern Screen"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You close your phone after an hour of scrolling... look around your room, and suddenly... reading a book or talking to family feels painfully boring.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Centuries ago, our ancestors only got dopamine when they tracked prey, built shelter, or celebrated with their tribe. Dopamine was rare... earned... and quiet.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Today, in sixty seconds of swiping, you consume the laughs, surprises, and drama an ancient hunter didn't experience in an entire month.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your brain panics from this flood. To survive the overload, it turns its volume down, muting ordinary real-world rewards.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Dopamine Downregulation. Your brain reduces its dopamine receptors after intense digital spikes, making everyday reality feel completely flat.",
+          "definition_title": "DOPAMINE DOWNREGULATION",
+          "definition_text": "When your brain shuts off dopamine receptors due to sensory overload, leaving normal life feeling dull.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Try thirty minutes of silence today, and let your receptors recover. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-01T09:00:01.082266+00:00",
+      "output_dir": "output/2026-12-01_why_scrolling_makes_real_life_boring",
+      "youtube_url": "https://youtube.com/shorts/Bj4nJW4pCp0"
     }
   ]
 }
