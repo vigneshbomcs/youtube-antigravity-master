@@ -76,19 +76,98 @@ def craft_storyboard_prompts(script_data: Dict[str, Any], count: int = 12) -> Li
     return out
 
 
-def generate_pollinations_image(prompt: str, seed: int = 42) -> bytes:
-    """Zero-quota free backup image generator when Cloudflare 10,000 neurons/day limit is reached."""
-    import urllib.parse
+def _clean_search_query(prompt: str) -> str:
+    """Extracts 3-5 clean visual keywords from a storyboard prompt for stock fallback."""
+    import re
 
-    clean = prompt[:240].strip()
-    q = urllib.parse.quote(clean, safe="")
-    url = f"https://image.pollinations.ai/prompt/{q}?width=768&height=1344&nologo=true&seed={seed}"
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        data = resp.read()
-        if len(data) < 5000:
-            raise RuntimeError(f"Pollinations returned tiny image ({len(data)} bytes)")
-        return data
+    stop = {
+        "pixar", "style", "animated", "movie", "frame", "vertical", "wide", "establishing",
+        "shot", "close", "up", "expressive", "character", "reaction", "warm", "cinematic",
+        "lighting", "shallow", "depth", "field", "pure", "artwork", "without", "any",
+        "subtitles", "letters", "text", "watermarks", "showing", "mood", "still", "golden",
+        "with", "from", "that", "this", "into", "over", "under", "about", "your", "their",
+        "they", "them", "what", "when", "where", "which", "while", "more", "most", "very",
+    }
+    words = [w for w in re.findall(r"[a-zA-Z]{3,}", prompt.lower()) if w not in stop]
+    return " ".join(words[:4]) or "human mind lifestyle calm"
+
+
+def generate_aihorde_image(prompt: str, max_wait_sec: int = 90) -> bytes:
+    """Free community AI image generator (AI Horde) when Cloudflare daily quota is exhausted."""
+    import time
+
+    headers = {
+        "apikey": os.environ.get("AI_HORDE_API_KEY", "0000000000"),
+        "Client-Agent": "antigravity-yt-pipeline:1.0:vignesh",
+        "Content-Type": "application/json",
+    }
+    payload = json.dumps({
+        "prompt": prompt[:240],
+        "params": {"width": 512, "height": 896, "steps": 18, "n": 1, "karras": True},
+        "nsfw": False,
+        "censor_nsfw": True,
+        "r2": True,
+    }).encode("utf-8")
+    req = urllib.request.Request("https://aihorde.net/api/v2/generate/async", data=payload, method="POST", headers=headers)
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        job_id = json.loads(resp.read().decode("utf-8"))["id"]
+
+    deadline = time.time() + max_wait_sec
+    while time.time() < deadline:
+        time.sleep(5)
+        creq = urllib.request.Request(f"https://aihorde.net/api/v2/generate/check/{job_id}", headers=headers)
+        with urllib.request.urlopen(creq, timeout=15) as cresp:
+            status = json.loads(cresp.read().decode("utf-8"))
+        if status.get("done"):
+            sreq = urllib.request.Request(f"https://aihorde.net/api/v2/generate/status/{job_id}", headers=headers)
+            with urllib.request.urlopen(sreq, timeout=15) as sresp:
+                gens = json.loads(sresp.read().decode("utf-8")).get("generations") or []
+            if gens and gens[0].get("img"):
+                ireq = urllib.request.Request(gens[0]["img"], headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(ireq, timeout=30) as iresp:
+                    return iresp.read()
+            break
+        if status.get("faulted") or (status.get("wait_time") or 0) > max_wait_sec:
+            raise RuntimeError(f"AI Horde queue too long (wait={status.get('wait_time')}s)")
+    raise RuntimeError("AI Horde timed out")
+
+
+def generate_openverse_image(prompt: str, seed: int = 0) -> bytes:
+    """Zero-quota Creative Commons stock photo fallback (Openverse API) resized to 9:16 JPEG."""
+    import io
+    import urllib.parse
+    from PIL import Image, ImageOps
+
+    queries = [_clean_search_query(prompt), "psychology brain focus lifestyle", "minimal nature calm"]
+    for q in queries:
+        url = f"https://api.openverse.org/v1/images/?q={urllib.parse.quote(q)}&page_size=10&mature=false"
+        req = urllib.request.Request(url, headers={"User-Agent": "AntigravityYT/1.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                results = json.loads(resp.read().decode("utf-8")).get("results") or []
+        except Exception:
+            continue
+        if not results:
+            continue
+        for offset in range(min(5, len(results))):
+            item = results[(seed + offset) % len(results)]
+            img_url = item.get("url") or item.get("thumbnail")
+            if not img_url:
+                continue
+            try:
+                ireq = urllib.request.Request(img_url, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(ireq, timeout=20) as iresp:
+                    raw = iresp.read()
+                if len(raw) < 8000:
+                    continue
+                img = Image.open(io.BytesIO(raw)).convert("RGB")
+                img = ImageOps.fit(img, (768, 1344), method=Image.Resampling.LANCZOS)
+                buf = io.BytesIO()
+                img.save(buf, format="JPEG", quality=90)
+                return buf.getvalue()
+            except Exception:
+                continue
+    raise RuntimeError("Openverse fallback could not fetch an image")
 
 
 def generate_cf_image(account_id: str, api_token: str, prompt: str, model: str = "@cf/black-forest-labs/flux-1-schnell") -> bytes:
@@ -99,7 +178,7 @@ def generate_cf_image(account_id: str, api_token: str, prompt: str, model: str =
     ]
     last_err: Exception = RuntimeError("Unknown Cloudflare AI error")
     for candidate in safe_fallbacks:
-        payload = json.dumps({"prompt": candidate, "steps": 4}).encode("utf-8")
+        payload = json.dumps({"prompt": candidate, "steps": 4, "width": 576, "height": 1024}).encode("utf-8")
         req = urllib.request.Request(
             url,
             data=payload,
@@ -122,16 +201,18 @@ def generate_cf_image(account_id: str, api_token: str, prompt: str, model: str =
             if exc.code in (402, 429):
                 break
 
-    # Automatic free backup when Cloudflare daily neuron quota is exhausted
-    print("[INFO] Cloudflare unavailable/quota reached — switching to backup image provider (Pollinations.ai)...")
-    seed = abs(hash(prompt)) % 100000
-    for attempt in range(2):
-        try:
-            return generate_pollinations_image(prompt if attempt == 0 else safe_fallbacks[1], seed=seed + attempt)
-        except Exception as p_exc:
-            print(f"[WARN] Pollinations backup attempt {attempt + 1} failed: {p_exc}")
-            last_err = p_exc
-    raise last_err
+    # Tier 2 backup: AI Horde (free community AI) when Cloudflare daily neuron quota is exhausted
+    print("[INFO] Cloudflare quota reached — trying AI Horde free backup...")
+    try:
+        return generate_aihorde_image(prompt, max_wait_sec=75)
+    except Exception as h_exc:
+        print(f"[WARN] AI Horde backup skipped/failed: {h_exc}")
+        last_err = h_exc
+
+    # Tier 3 backup: Openverse Creative Commons high-res imagery (instant, zero quota)
+    print("[INFO] Switching to Openverse zero-quota visual backup...")
+    seed = abs(hash(prompt)) % 100
+    return generate_openverse_image(prompt, seed=seed)
 
 
 def generate_storyboard(script_path: Path, outdir: Path, count: int = 12, overwrite: bool = False) -> List[Path]:
