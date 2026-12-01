@@ -76,6 +76,21 @@ def craft_storyboard_prompts(script_data: Dict[str, Any], count: int = 12) -> Li
     return out
 
 
+def generate_pollinations_image(prompt: str, seed: int = 42) -> bytes:
+    """Zero-quota free backup image generator when Cloudflare 10,000 neurons/day limit is reached."""
+    import urllib.parse
+
+    clean = prompt[:240].strip()
+    q = urllib.parse.quote(clean, safe="")
+    url = f"https://image.pollinations.ai/prompt/{q}?width=768&height=1344&nologo=true&seed={seed}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        data = resp.read()
+        if len(data) < 5000:
+            raise RuntimeError(f"Pollinations returned tiny image ({len(data)} bytes)")
+        return data
+
+
 def generate_cf_image(account_id: str, api_token: str, prompt: str, model: str = "@cf/black-forest-labs/flux-1-schnell") -> bytes:
     url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model}"
     safe_fallbacks = [
@@ -84,7 +99,7 @@ def generate_cf_image(account_id: str, api_token: str, prompt: str, model: str =
     ]
     last_err: Exception = RuntimeError("Unknown Cloudflare AI error")
     for candidate in safe_fallbacks:
-        payload = json.dumps({"prompt": candidate}).encode("utf-8")
+        payload = json.dumps({"prompt": candidate, "steps": 4}).encode("utf-8")
         req = urllib.request.Request(
             url,
             data=payload,
@@ -104,6 +119,18 @@ def generate_cf_image(account_id: str, api_token: str, prompt: str, model: str =
             err_body = exc.read().decode("utf-8", errors="ignore")[:200]
             print(f"[WARN] CF image 400/err ({exc.code}): {err_body}")
             last_err = exc
+            if exc.code in (402, 429):
+                break
+
+    # Automatic free backup when Cloudflare daily neuron quota is exhausted
+    print("[INFO] Cloudflare unavailable/quota reached — switching to backup image provider (Pollinations.ai)...")
+    seed = abs(hash(prompt)) % 100000
+    for attempt in range(2):
+        try:
+            return generate_pollinations_image(prompt if attempt == 0 else safe_fallbacks[1], seed=seed + attempt)
+        except Exception as p_exc:
+            print(f"[WARN] Pollinations backup attempt {attempt + 1} failed: {p_exc}")
+            last_err = p_exc
     raise last_err
 
 
