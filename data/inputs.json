@@ -922,6 +922,65 @@
       "completed_at": "2026-12-01T09:00:01.082266+00:00",
       "output_dir": "output/2026-12-01_why_scrolling_makes_real_life_boring",
       "youtube_url": "https://youtube.com/shorts/Bj4nJW4pCp0"
+    },
+    {
+      "id": "item_016",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "hedonic_adaptation_dopamine_trap",
+      "topic": "Why Modern Dopamine Makes Real Life Feel Boring (Older Days vs. Today)",
+      "psych_principle": "Hedonic Adaptation",
+      "title_variants": [
+        "Why Everything Feels Boring Now (Brain Science)",
+        "Older Days vs. Today: The Dopamine Trap",
+        "The Real Reason You Can't Enjoy Quiet Moments Anymore"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "My grandfather waited three weeks for one handwritten letter... and smiled for days.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Back then, dopamine\u2014your brain's motivation chemical\u2014was earned slowly... You got it from a long walk, a shared meal, or finishing real work.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Fast forward to this morning... Before even leaving bed, your phone handed you fifty tiny hits in five minutes. Reels, alerts, endless novelty.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Here is the catch... To handle that flood, your brain quietly turns down its sensitivity. Suddenly, normal conversations and quiet evenings feel strangely empty.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Hedonic Adaptation... It's when your brain gets so used to nonstop highs that ordinary life stops feeling rewarding.",
+          "definition_title": "HEDONIC ADAPTATION",
+          "definition_text": "When constant stimulation raises your reward baseline, making everyday joys feel flat.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Try skipping your phone for the first twenty minutes tomorrow to reset your baseline... Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-01T21:11:02.556055+00:00",
+      "output_dir": "output/2026-12-01_hedonic_adaptation_dopamine_trap",
+      "youtube_url": "https://youtube.com/shorts/4kfjaeluSYs"
     }
   ]
 }
