@@ -103,7 +103,7 @@ def generate_aihorde_image(prompt: str, max_wait_sec: int = 90) -> bytes:
     }
     payload = json.dumps({
         "prompt": prompt[:240],
-        "params": {"width": 512, "height": 896, "steps": 18, "n": 1, "karras": True},
+        "params": {"steps": 18, "n": 1, "karras": True},
         "nsfw": False,
         "censor_nsfw": True,
         "r2": True,
@@ -178,7 +178,7 @@ def generate_cf_image(account_id: str, api_token: str, prompt: str, model: str =
     ]
     last_err: Exception = RuntimeError("Unknown Cloudflare AI error")
     for candidate in safe_fallbacks:
-        payload = json.dumps({"prompt": candidate, "steps": 4, "width": 576, "height": 1024}).encode("utf-8")
+        payload = json.dumps({"prompt": candidate, "steps": 4, }).encode("utf-8")
         req = urllib.request.Request(
             url,
             data=payload,
