@@ -981,6 +981,65 @@
       "completed_at": "2026-12-01T21:11:02.556055+00:00",
       "output_dir": "output/2026-12-01_hedonic_adaptation_dopamine_trap",
       "youtube_url": "https://youtube.com/shorts/4kfjaeluSYs"
+    },
+    {
+      "id": "item_017",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "notifications_ancient_cortisol_stress",
+      "topic": "Why Modern Notifications Trigger Ancient Survival Stress (Cortisol: Older Days vs. Today)",
+      "psych_principle": "Evolutionary Mismatch",
+      "title_variants": [
+        "Why One Phone Buzz Feels Like a Real Threat",
+        "Your Brain Thinks That Notification Is a Predator",
+        "Ancient Cortisol vs. Modern Notifications Explained"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "It's midnight, you're half asleep... and your phone buzzes once.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Instantly, your heart jumps, even for a harmless text. Ten thousand years ago... that exact jolt meant a predator was hiding in the dark.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Back then, your brain released cortisol so you could sprint, fight, and recover. Today, you don't run... you just lie there staring at a glowing screen.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Every notification drips small bursts of cortisol all day long. Your body stays trapped in survival mode... fighting a danger that isn't even real.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Evolutionary Mismatch... when ancient survival wiring collides with modern life, turning tiny alerts into real physical stress.",
+          "definition_title": "EVOLUTIONARY MISMATCH",
+          "definition_text": "When ancient survival biology collides with modern habits, triggering false-alarm stress.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Turn off non-urgent alerts tonight so your body can finally stand down. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-02T06:37:44.150224+00:00",
+      "output_dir": "output/2026-12-02_notifications_ancient_cortisol_stress",
+      "youtube_url": "https://youtube.com/shorts/CHN970F5Stw"
     }
   ]
 }
