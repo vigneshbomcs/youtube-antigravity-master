@@ -1040,6 +1040,65 @@
       "completed_at": "2026-12-02T06:37:44.150224+00:00",
       "output_dir": "output/2026-12-02_notifications_ancient_cortisol_stress",
       "youtube_url": "https://youtube.com/shorts/CHN970F5Stw"
+    },
+    {
+      "id": "item_018",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "behavioral_sink_modern_dopamine",
+      "topic": "Human Hormones (Older Days vs. Today) & Real-World Psychological Terms",
+      "psych_principle": "Behavioral Sink",
+      "title_variants": [
+        "Why Your Brain Feels Crowded Even When You're Alone",
+        "The Dark Psychology of Modern Overload",
+        "Are You Living in a Modern Behavioral Sink?"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Picture this... you're sitting entirely alone in a quiet room, scrolling on your phone, yet your chest feels tight and your mind is completely exhausted.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Back in the day, our ancestors' stress hormones like cortisol only spiked when a literal physical threat showed up\u2014like a predator in the bushes.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Today, your brain processes endless social media pings, work emails, and global bad news as hundreds of tiny predators attacking you all at once.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "When humans are crammed into a hyper-dense, overstimulating environment\u2014even a digital one\u2014our biology breaks down, leading to total social and mental exhaustion.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Behavioral Sink... a psychological phenomenon where high-density overstimulation causes a total collapse in normal, healthy human behavior.",
+          "definition_title": "BEHAVIORAL SINK",
+          "definition_text": "Mental and social breakdown caused by hyper-dense overstimulation.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Give your ancient biology a break today. Hit that follow button for more brain secrets with Dopamine and Digital.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-02T12:36:09.760340+00:00",
+      "output_dir": "output/2026-12-02_behavioral_sink_modern_dopamine",
+      "youtube_url": "https://youtube.com/shorts/WwQ5IpdTIZk"
     }
   ]
 }
