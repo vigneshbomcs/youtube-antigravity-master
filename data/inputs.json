@@ -1158,6 +1158,65 @@
       "completed_at": "2026-12-03T02:23:49.221260+00:00",
       "output_dir": "output/2026-12-03_evolutionary_mismatch_stress_hormones",
       "youtube_url": "https://youtube.com/shorts/WUQLdjMTtAU"
+    },
+    {
+      "id": "item_020",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "hunter_gatherer_dopamine_trap",
+      "topic": "Human Hormones (Older Days vs. Today) vs Real-World Psychological Terms",
+      "psych_principle": "The mismatch theory / evolutionary mismatch",
+      "title_variants": [
+        "Why your ancient brain hates your smartphone",
+        "The evolutionary trap hiding in your pocket",
+        "Why you feel so exhausted doing nothing"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Imagine walking through a wild jungle for three days just to find a single beehive for sweet honey...",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Back then, your brain treated sugar and rewards as rare, high-value survival prizes. Every find triggered a massive surge of dopamine to keep you moving.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Fast forward to today... you wake up, roll over in bed, and tap a glass screen. Instantly, endless videos and notifications flood your brain with artificial rewards.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your biology hasn't changed a single bit in ten thousand years. But your environment changed overnight, leaving your ancient reward system completely hijacked.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Evolutionary Mismatch... when our ancient biological traits are poorly matched with our modern, hyper-stimulated environment.",
+          "definition_title": "EVOLUTIONARY MISMATCH",
+          "definition_text": "When ancient human biology struggles to cope with a modern, hyper-stimulated world.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Understand your biology to outsmart the screen. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-03T10:48:11.133917+00:00",
+      "output_dir": "output/2026-12-03_hunter_gatherer_dopamine_trap",
+      "youtube_url": "https://youtube.com/shorts/_DsWPYD4i-s"
     }
   ]
 }
