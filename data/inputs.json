@@ -1099,6 +1099,65 @@
       "completed_at": "2026-12-02T12:36:09.760340+00:00",
       "output_dir": "output/2026-12-02_behavioral_sink_modern_dopamine",
       "youtube_url": "https://youtube.com/shorts/WwQ5IpdTIZk"
+    },
+    {
+      "id": "item_019",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "evolutionary_mismatch_stress_hormones",
+      "topic": "Human Hormones (Older Days vs. Today) & Real-World Psychological Terms",
+      "psych_principle": "Evolutionary Mismatch",
+      "title_variants": [
+        "Why Your Brain Thinks Emails Are Tigers",
+        "Why Modern Stress Feels So Deadly",
+        "The Ancient Hormonal Mistake Your Brain Makes Every Day"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Imagine walking through a quiet forest ten thousand years ago... and hearing a loud snap right behind you.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Instantly, your brain dumps cortisol into your bloodstream... sending massive energy to your legs so you can outrun a wild predator.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Fast forward to today... your heart makes that exact same panicked jump... just because your boss sent a message saying, 'We need to talk.'",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your body pumps out emergency survival hormones... but you're just sitting still in a chair, letting toxic stress flood your veins with nowhere to run.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Evolutionary Mismatch... when our ancient survival mechanisms react to harmless modern situations.",
+          "definition_title": "EVOLUTIONARY MISMATCH",
+          "definition_text": "When ancient survival instincts react to modern, non-lethal stressors.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time your heart races over a text message... take three slow breaths to tell your brain the tiger isn't real. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-03T02:23:49.221260+00:00",
+      "output_dir": "output/2026-12-03_evolutionary_mismatch_stress_hormones",
+      "youtube_url": "https://youtube.com/shorts/WUQLdjMTtAU"
     }
   ]
 }
