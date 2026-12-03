@@ -1217,6 +1217,65 @@
       "completed_at": "2026-12-03T10:48:11.133917+00:00",
       "output_dir": "output/2026-12-03_hunter_gatherer_dopamine_trap",
       "youtube_url": "https://youtube.com/shorts/_DsWPYD4i-s"
+    },
+    {
+      "id": "item_021",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "evolutionary_mismatch_stress",
+      "topic": "Human Hormones (Older Days vs. Today) & Real-World Psychological Terms",
+      "psych_principle": "Evolutionary Mismatch",
+      "title_variants": [
+        "Why Your Phone Triggers Ancient Survival Panic",
+        "Why Your Brain Thinks Your Phone Is a Tiger",
+        "The Primitive Reason Modern Stress Feels So Bad"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Ten thousand years ago... you\u2019re walking through a pitch-black forest, and a wild predator rustles in the bushes right next to you.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Instantly, your brain floods your blood with cortisol and adrenaline... your heart races, giving your muscles the power to sprint away and survive.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Back then, that hormone spike saved your life... But fast forward to today... you\u2019re sitting quietly on your couch, and your phone buzzes with an angry text message.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your ancient brain thinks a tiger is attacking... so it releases that exact same rush of panic hormones. Except you aren't running anywhere... you just sit there, trapping stress inside your body.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Evolutionary Mismatch... when ancient survival instincts get triggered by harmless modern tech.",
+          "definition_title": "EVOLUTIONARY MISMATCH",
+          "definition_text": "When ancient survival biology is triggered by non-lethal modern environments.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time a notification spikes your anxiety... take a slow breath and remind your brain there's no tiger. Follow Dopamine & Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-03T16:51:11.970905+00:00",
+      "output_dir": "output/2026-12-03_evolutionary_mismatch_stress",
+      "youtube_url": "https://youtube.com/shorts/GjVo0G9Rwa0"
     }
   ]
 }
