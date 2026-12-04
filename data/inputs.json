@@ -1276,6 +1276,65 @@
       "completed_at": "2026-12-03T16:51:11.970905+00:00",
       "output_dir": "output/2026-12-03_evolutionary_mismatch_stress",
       "youtube_url": "https://youtube.com/shorts/GjVo0G9Rwa0"
+    },
+    {
+      "id": "item_023",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "mere_exposure_familiarity_bias",
+      "topic": "The Mere Exposure Effect: Why You Start Liking Things Just By Seeing Them Repeatedly",
+      "psych_principle": "The Mere Exposure Effect",
+      "title_variants": [
+        "Why You Like Songs You Used to Hate",
+        "The Psychological Trick Behind Annoying Catchy Songs",
+        "The Mere Exposure Effect: Why Familiar Feels Better"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You hear a new song on Monday and honestly can't stand it. But by Friday evening... you catch yourself humming every single lyric in the shower.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "You didn't suddenly develop brand new musical taste. Something much deeper just shifted inside your subconscious.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Back in 1968, psychologist Robert Zajonc flashed meaningless shapes and nonsense words to volunteers. The exact symbols shown repeatedly were rated as far more attractive and positive than the ones seen once.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "To our ancient survival brain, the unfamiliar is a potential threat. Familiarity signals safety and comfort... so the more you see an ad, a stranger, or an ugly fashion trend, the warmer you feel toward it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Mere Exposure Effect. It's a mental shortcut where repeated contact alone tricks your brain into liking and trusting something you initially ignored.",
+          "definition_title": "MERE EXPOSURE EFFECT",
+          "definition_text": "The psychological tendency to develop a preference for things merely because they are familiar.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Be careful what you let repeat on your screen every day. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-04T17:37:54.390782+00:00",
+      "output_dir": "output/2026-12-04_mere_exposure_familiarity_bias",
+      "youtube_url": "https://youtube.com/shorts/XqwILJhjZMM"
     }
   ]
 }
