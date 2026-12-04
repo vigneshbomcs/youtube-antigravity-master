@@ -1335,6 +1335,65 @@
       "completed_at": "2026-12-04T17:37:54.390782+00:00",
       "output_dir": "output/2026-12-04_mere_exposure_familiarity_bias",
       "youtube_url": "https://youtube.com/shorts/XqwILJhjZMM"
+    },
+    {
+      "id": "item_024",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "leptin_resistance_modern_snacks",
+      "topic": "Leptin & Fullness: Why Modern Snacks Override Your Brain's Stop Signal",
+      "psych_principle": "Leptin Resistance",
+      "title_variants": [
+        "Why You Can't Stop Eating Modern Snacks",
+        "The Hormone That Tells You To Stop Eating (And Why It Fails)",
+        "Leptin Resistance: Why Your Brain Ignores Fullness"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You open a bag of chips just to taste one... and twenty minutes later, your hand hits the bottom.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Fifty years ago, people ate a plain plate of food, felt full, and simply walked away... without fighting cravings.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Your fat cells actually release a hormone called leptin... a biological stop sign that tells your brain you have enough energy.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "But modern snacks pack engineered sugar, fats, and salt that flood your reward center... drowning out that quiet stop signal before your brain hears it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Leptin Resistance... when your body sends the fullness signal, but your brain stops listening. Eat whole protein and fiber first to hear that stop sign again.",
+          "definition_title": "LEPTIN RESISTANCE",
+          "definition_text": "When constant processed food noise blocks your brain from hearing your body's natural fullness hormone.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-04T22:06:23.854911+00:00",
+      "output_dir": "output/2026-12-04_leptin_resistance_modern_snacks",
+      "youtube_url": "https://youtube.com/shorts/r8uGzxsbBhM"
     }
   ]
 }
