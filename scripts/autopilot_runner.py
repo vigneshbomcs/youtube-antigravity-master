@@ -19,7 +19,7 @@ import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, Optional
+from typing import Any, Dict, List, Optional
 
 from dotenv import load_dotenv
 
@@ -28,6 +28,7 @@ from sheets_sync import (
     TOKEN_PATH as SHEETS_TOKEN_PATH,
     append_generated_topic,
     fetch_next_row,
+    get_all_past_topics,
     mark_row_completed,
 )
 
@@ -65,8 +66,12 @@ def _call_gemini_with_fallback(client: Any, prompt: str) -> str:
     raise RuntimeError(f"All Gemini backup models failed. Last error: {last_err}")
 
 
-def generate_auto_script(item: Dict[str, Any], channel_profile: Dict[str, Any]) -> Dict[str, Any]:
-    """Uses Gemini (with automatic multi-model fallback) to generate a 6-scene Short script when an item has no scenes."""
+def generate_auto_script(
+    item: Dict[str, Any],
+    channel_profile: Dict[str, Any],
+    avoid_topics: Optional[List[str]] = None,
+) -> Dict[str, Any]:
+    """Uses Gemini (with automatic multi-model fallback) to generate a 6-scene Short script without repeating past Sheet topics."""
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY is required for auto_discover items without pre-written scenes.")
@@ -75,11 +80,19 @@ def generate_auto_script(item: Dict[str, Any], channel_profile: Dict[str, Any]) 
 
     client = genai.Client(api_key=api_key)
     pillars = item.get("discovery_parameters", {}).get("topic_pillars", [channel_profile.get("niche", "Psychology")])
+    avoid_block = ""
+    if avoid_topics:
+        avoid_list = "\n".join(f"- {t}" for t in avoid_topics[-60:])
+        avoid_block = (
+            "\nALREADY COVERED TOPICS (DO NOT REPEAT OR REPHRASE ANY OF THESE):\n"
+            f"{avoid_list}\n"
+        )
     prompt = (
         f"You are writing a 45-50 second YouTube Short for the channel '{channel_profile.get('selected_name', 'Dopamine & Digital')}'.\n"
         f"Topic: {item.get('topic', '')}\n"
         f"Topic pillars: {pillars}\n"
-        f"Audience rule: {channel_profile.get('audience_rule', 'Plain English + real science.')}\n\n"
+        f"Audience rule: {channel_profile.get('audience_rule', 'Plain English + real science.')}\n"
+        f"{avoid_block}\n"
         "TONE & FLOW (Mr. Tamilan Stories conversational storytelling style, in English):\n"
         "- Scene 1 (hook, 0-3s): Open straight into a vivid real-life story moment—no intro, no jargon.\n"
         "- Scenes 2-4 (story build-up & twist): Calm, natural 'friend telling a story' vibe with natural pauses (...), leading to the real-world twist or study.\n"
@@ -188,7 +201,9 @@ def run_autopilot(privacy: str = "public", skip_upload: bool = False) -> Optiona
     target_idx: Optional[int] = None
     item: Optional[Dict[str, Any]] = None
 
+    avoid_topics: List[str] = []
     if use_sheets:
+        avoid_topics = get_all_past_topics(sheet_id)
         found = fetch_next_row(sheet_id)
         if found:
             sheet_row_num, row_dict = found
@@ -213,10 +228,11 @@ def run_autopilot(privacy: str = "public", skip_upload: bool = False) -> Optiona
                     "topic": topic,
                 }
         else:
-            print("[INFO] No pending rows in Google Sheet; auto-generating a new topic...")
+            print("[INFO] No pending rows in Google Sheet; auto-generating a fresh unique topic...")
             auto_item = generate_auto_script(
-                {"id": f"item_{len(queue) + 1:03d}", "mode": "auto_discover", "format": "short"},
+                {"id": f"item_{len(avoid_topics) + 1:03d}", "mode": "auto_discover", "format": "short"},
                 channel_profile,
+                avoid_topics=avoid_topics,
             )
             sheet_row_num = append_generated_topic(sheet_id, auto_item["id"], auto_item["topic"], auto_item["slug"])
             item = auto_item
@@ -233,7 +249,7 @@ def run_autopilot(privacy: str = "public", skip_upload: bool = False) -> Optiona
 
     if not item.get("scenes"):
         print(f"[INFO] Generating 6-scene script for {item['id']} ({item.get('topic', '')})...")
-        item = generate_auto_script(item, channel_profile)
+        item = generate_auto_script(item, channel_profile, avoid_topics=avoid_topics)
 
     date_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     slug = item.get("slug", item["id"])
@@ -288,7 +304,7 @@ def run_autopilot(privacy: str = "public", skip_upload: bool = False) -> Optiona
     inputs_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
 
     if use_sheets and sheet_row_num is not None:
-        mark_row_completed(sheet_id, sheet_row_num, item["id"], slug, youtube_url, completed_at)
+        mark_row_completed(sheet_id, sheet_row_num, item["id"], slug, youtube_url, completed_at, topic=item.get("topic"))
 
     print(f"[OK] Autopilot finished for {item['id']} -> {outdir}")
     return outdir
