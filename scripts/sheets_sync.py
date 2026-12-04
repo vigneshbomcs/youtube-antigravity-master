@@ -54,6 +54,26 @@ def slugify(text: str) -> str:
     return s[:48] or "short_topic"
 
 
+def get_all_past_topics(spreadsheet_id: str) -> List[str]:
+    """Returns all existing Topic and Slug strings from the sheet for deduplication."""
+    creds = get_sheets_credentials()
+    service = build("sheets", "v4", credentials=creds)
+    res = (
+        service.spreadsheets()
+        .values()
+        .get(spreadsheetId=spreadsheet_id, range=f"{_tab_prefix()}!A1:C200")
+        .execute()
+    )
+    values: List[List[str]] = res.get("values", [])
+    seen: List[str] = []
+    for row in values[1:]:
+        topic = row[1].strip() if len(row) > 1 else ""
+        slug = row[2].strip() if len(row) > 2 else ""
+        if topic:
+            seen.append(f"{topic} ({slug})" if slug else topic)
+    return seen
+
+
 def fetch_next_row(spreadsheet_id: str) -> Optional[Tuple[int, Dict[str, str]]]:
     """Returns (1-based row_number, row_dict) for the first 'ready' or 'queued' row."""
     creds = get_sheets_credentials()
@@ -112,18 +132,26 @@ def mark_row_completed(
     youtube_url: str,
     completed_at: str,
     notes: str = "Published via Autopilot",
+    topic: Optional[str] = None,
 ) -> None:
-    """Updates ID, Slug, Status, YouTube URL, Completed At, Notes on the given row."""
+    """Updates ID, Topic (if provided), Slug, Status, YouTube URL, Completed At, Notes on the given row."""
     creds = get_sheets_credentials()
     service = build("sheets", "v4", credentials=creds)
-    # Update A (ID), C..H (Slug, Status, Mode, YouTube URL, Completed At, Notes)
     tab = _tab_prefix()
-    service.spreadsheets().values().update(
-        spreadsheetId=spreadsheet_id,
-        range=f"{tab}!A{row_num}",
-        valueInputOption="USER_ENTERED",
-        body={"values": [[item_id]]},
-    ).execute()
+    if topic:
+        service.spreadsheets().values().update(
+            spreadsheetId=spreadsheet_id,
+            range=f"{tab}!A{row_num}:B{row_num}",
+            valueInputOption="USER_ENTERED",
+            body={"values": [[item_id, topic]]},
+        ).execute()
+    else:
+        service.spreadsheets().values().update(
+            spreadsheetId=spreadsheet_id,
+            range=f"{tab}!A{row_num}",
+            valueInputOption="USER_ENTERED",
+            body={"values": [[item_id]]},
+        ).execute()
     service.spreadsheets().values().update(
         spreadsheetId=spreadsheet_id,
         range=f"{tab}!C{row_num}:H{row_num}",
