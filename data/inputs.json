@@ -1453,6 +1453,65 @@
       "completed_at": "2026-12-05T09:19:48.866668+00:00",
       "output_dir": "output/2026-12-05_bystander_effect_smoke_room_freeze",
       "youtube_url": "https://youtube.com/shorts/IISwrAUVooM"
+    },
+    {
+      "id": "item_026",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "ghrelin_conditioned_night_hunger",
+      "topic": "Ghrelin & Late-Night Cravings: Why You Feel Hungry Even After Dinner",
+      "psych_principle": "Conditioned Hunger",
+      "title_variants": [
+        "Why You Feel Hungry at 11 PM Even After a Full Dinner",
+        "The Midnight Fridge Trap: How Ghrelin Tricks Your Brain",
+        "Why Grandparents Rarely Craved Late-Night Snacks (Ghrelin)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "It\u2019s 11:30 PM. You ate a full dinner hours ago... yet you\u2019re staring into the fridge, craving snacks.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Your stomach isn\u2019t empty. Your brain just rang a hormone called ghrelin... your body\u2019s built-in hunger clock.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Grandparents slept soon after dark, so ghrelin stayed quiet. Today, bright screens keep us awake... and studies show late wakefulness spikes ghrelin.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Worse... if you snack while scrolling at 11, your brain memorizes it. Tomorrow night, it pumps ghrelin at that exact minute\u2014even when full.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Conditioned Hunger... when your brain triggers hunger hormones from time and habit cues, not real fuel. Brush your teeth right after dinner to break the loop.",
+          "definition_title": "CONDITIONED HUNGER",
+          "definition_text": "When your brain releases hunger hormones from time or screen habits, even when your body is full.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Midnight cravings aren\u2019t starvation\u2014they\u2019re just a trained clock. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-05T12:02:57.231429+00:00",
+      "output_dir": "output/2026-12-05_ghrelin_conditioned_night_hunger",
+      "youtube_url": "https://youtube.com/shorts/w8hMaww2SCY"
     }
   ]
 }
