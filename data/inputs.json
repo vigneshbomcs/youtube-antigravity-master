@@ -1512,6 +1512,65 @@
       "completed_at": "2026-12-05T12:02:57.231429+00:00",
       "output_dir": "output/2026-12-05_ghrelin_conditioned_night_hunger",
       "youtube_url": "https://youtube.com/shorts/w8hMaww2SCY"
+    },
+    {
+      "id": "item_027",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "confirmation_bias_wason_test",
+      "topic": "Confirmation Bias: Why Your Brain Ignores Proof That You Are Wrong",
+      "psych_principle": "Confirmation Bias",
+      "title_variants": [
+        "Why Your Brain Ignores Proof That You Are Wrong",
+        "The 1960 Number Test That Exposes How Your Brain Lies To You",
+        "Confirmation Bias: Why Being Right Feels Better Than The Truth"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You suspect someone dislikes you... and suddenly every short text feels hostile.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "When they smile at you, you think it is fake... When they stay quiet, you take it as proof.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In a famous 1960 test, people were given three numbers\u2014two, four, six\u2014and asked to find the rule. Almost nobody tested numbers that could prove their first guess wrong.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Modern feeds amplify this... because agreeing with what you already think gives your brain quick dopamine, while opposing proof feels uncomfortable.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Confirmation Bias... your brain's habit of noticing clues that back your belief while filtering out clear proof that you are wrong.",
+          "definition_title": "CONFIRMATION BIAS",
+          "definition_text": "Seeking and favoring proof that agrees with your belief while ignoring evidence against it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time you feel certain, test one idea that disagrees with you. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-05T17:34:26.838866+00:00",
+      "output_dir": "output/2026-12-05_confirmation_bias_wason_test",
+      "youtube_url": "https://youtube.com/shorts/1TfQsmxKURc"
     }
   ]
 }
