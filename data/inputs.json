@@ -1394,6 +1394,65 @@
       "completed_at": "2026-12-04T22:06:23.854911+00:00",
       "output_dir": "output/2026-12-04_leptin_resistance_modern_snacks",
       "youtube_url": "https://youtube.com/shorts/r8uGzxsbBhM"
+    },
+    {
+      "id": "item_025",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "bystander_effect_smoke_room_freeze",
+      "topic": "The Bystander Effect: Why Crowds Freeze When Someone Needs Help",
+      "psych_principle": "The Bystander Effect (Diffusion of Responsibility & Pluralistic Ignorance)",
+      "title_variants": [
+        "Why Crowds Freeze During Emergencies (The Smoke Room Test)",
+        "The Bystander Effect: Why Nobody Helps When Everyone Is Watching",
+        "How One Sentence Breaks The Crowd Freeze (Psychology Trick)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Imagine sitting in a quiet waiting room... when grey smoke suddenly starts pouring under the door.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "If you're alone, you act fast... In a classic Columbia study, three out of four people got up to get help almost immediately.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "But here's the twist... Put two strangers in that same room acting calm, and nine out of ten people just sat there... breathing in the smoke.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your brain reads the room before it acts... It sees calm faces, splits the duty across the crowd, and waits for someone else to go first.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Bystander Effect\u2014the more people watching, the less likely anyone is to step up. To break it, point to one person and say, 'You, call for help.'",
+          "definition_title": "THE BYSTANDER EFFECT",
+          "definition_text": "Having more people around makes each person feel less responsible to act.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "One direct ask snaps the crowd awake. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-05T09:19:48.866668+00:00",
+      "output_dir": "output/2026-12-05_bystander_effect_smoke_room_freeze",
+      "youtube_url": "https://youtube.com/shorts/IISwrAUVooM"
     }
   ]
 }
