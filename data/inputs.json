@@ -1571,6 +1571,65 @@
       "completed_at": "2026-12-05T17:34:26.838866+00:00",
       "output_dir": "output/2026-12-05_confirmation_bias_wason_test",
       "youtube_url": "https://youtube.com/shorts/1TfQsmxKURc"
+    },
+    {
+      "id": "item_028",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "endorphins_effort_paradox_sweat",
+      "topic": "Endorphins & Real Sweat: Why Easy Entertainment Never Feels As Good As Hard Effort",
+      "psych_principle": "The Effort Paradox",
+      "title_variants": [
+        "Why Hard Sweat Beats Easy Entertainment (Endorphins Explained)",
+        "The Effort Paradox: Why Easy Scrolling Leaves You Empty",
+        "Endorphins vs. Screens: Why Real Effort Feels Better"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "My friend spent four hours on his couch yesterday... endless clips, zero effort... and ended the night feeling weirdly empty.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Yet last week, he hauled heavy boxes in the sun... drenched in sweat... and felt genuinely happy all evening.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Our grandparents felt that daily through real physical work. Screens only give quick dopamine... a fast spark that leaves you flat.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Real sweat flips a deeper switch... as your muscles strain, your brain releases endorphins, natural painkillers that turn effort into lasting calm.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Effort Paradox... your brain values rewards far more when they cost real struggle. Earn one sweat session before tonight's screen time.",
+          "definition_title": "THE EFFORT PARADOX",
+          "definition_text": "Your brain values rewards more deeply when they require real effort.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Easy comfort numbs you; earned sweat fulfills you. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-05T21:58:56.102528+00:00",
+      "output_dir": "output/2026-12-05_endorphins_effort_paradox_sweat",
+      "youtube_url": "https://youtube.com/shorts/uh66j2gRa4w"
     }
   ]
 }
