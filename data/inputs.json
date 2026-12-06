@@ -1748,6 +1748,65 @@
       "completed_at": "2026-12-06T17:32:11.033359+00:00",
       "output_dir": "output/2026-12-06_prolactin_opponent_process_burnout",
       "youtube_url": "https://youtube.com/shorts/4ZTE5HNNqwI"
+    },
+    {
+      "id": "item_031",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "sunk_cost_fallacy_bad_movie_trap",
+      "topic": "Sunk Cost Fallacy: Why You Keep Watching A Bad Movie Just Because You Started It",
+      "psych_principle": "Sunk Cost Fallacy",
+      "title_variants": [
+        "Why You Keep Watching A Bad Movie (Sunk Cost Fallacy)",
+        "The Hidden Brain Trap That Makes You Finish Terrible Movies",
+        "Stop Wasting Your Time: The Sunk Cost Fallacy Explained"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Forty minutes into a terrible movie, you know it's awful... yet you still won't turn it off.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "The plot makes zero sense... But your brain whispers, 'I already put forty minutes in. I might as well finish it.'",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "We do the exact same thing with bad meals, unused subscriptions, and dead-end habits\u2014trying to protect effort that's already gone.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Researchers Hal Arkes and Catherine Blumer found that people who paid full price for theater tickets sat through more shows\u2014just to avoid feeling like they wasted cash.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Sunk Cost Fallacy\u2014sticking with something draining today just because you already invested time or money in the past.",
+          "definition_title": "SUNK COST FALLACY",
+          "definition_text": "Continuing something unrewarding just because you already spent time, money, or effort on it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "You can't refund yesterday, so protect your next hour and hit stop. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-06T22:01:45.738757+00:00",
+      "output_dir": "output/2026-12-06_sunk_cost_fallacy_bad_movie_trap",
+      "youtube_url": "https://youtube.com/shorts/Cav96a6EYhQ"
     }
   ]
 }
