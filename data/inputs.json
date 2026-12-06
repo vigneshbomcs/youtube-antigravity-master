@@ -1630,6 +1630,65 @@
       "completed_at": "2026-12-05T21:58:56.102528+00:00",
       "output_dir": "output/2026-12-05_endorphins_effort_paradox_sweat",
       "youtube_url": "https://youtube.com/shorts/uh66j2gRa4w"
+    },
+    {
+      "id": "item_029",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "pygmalion_effect_belief_results",
+      "topic": "The Pygmalion Effect: How Someone's Belief In You Literally Changes Your Results",
+      "psych_principle": "The Pygmalion Effect",
+      "title_variants": [
+        "Why Someone Believing In You Actually Makes You Smarter",
+        "The Classroom Prank That Proved Belief Changes Real Results",
+        "How Secret Expectations Quietly Rewire Your Performance"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Picture a noisy elementary classroom... where a teacher gets a secret list of five 'gifted' kids.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "All year, she gives them warmer smiles... waits longer for their answers... and hands them tougher problems.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "By June, those five kids actually crush their IQ tests... jumping way ahead of the class. The twist? Scientists picked those names completely at random.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "When someone truly expects you to succeed, their small daily habits change... and your brain rises to match their belief.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Pygmalion Effect... where higher expectations from others quietly pull better results out of you.",
+          "definition_title": "THE PYGMALION EFFECT",
+          "definition_text": "Higher expectations from others trigger subtle support that boosts your real-world performance.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "So choose the people in your corner carefully... and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-06T11:58:13.838795+00:00",
+      "output_dir": "output/2026-12-06_pygmalion_effect_belief_results",
+      "youtube_url": "https://youtube.com/shorts/6WZnVWZcKNk"
     }
   ]
 }
