@@ -1689,6 +1689,65 @@
       "completed_at": "2026-12-06T11:58:13.838795+00:00",
       "output_dir": "output/2026-12-06_pygmalion_effect_belief_results",
       "youtube_url": "https://youtube.com/shorts/6WZnVWZcKNk"
+    },
+    {
+      "id": "item_030",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "prolactin_opponent_process_burnout",
+      "topic": "Prolactin & Burnout: Why Scrolling After Work Leaves You More Tired Than Before",
+      "psych_principle": "Opponent-Process Theory",
+      "title_variants": [
+        "Why Scrolling After Work Makes You Exhausted (Prolactin Trap)",
+        "The Hidden Hormone Making Your Phone Drain Your Energy",
+        "Why Rest Now Leaves You More Tired Than Your Grandparents"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You finish work exhausted, drop onto the couch, and tell yourself... just ten minutes on your phone.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "An hour later, your eyes burn, your limbs feel like lead, and you somehow feel heavier than before you sat down.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Compare that to fifty years ago... after work, people sat quietly on a porch, letting their brain actually cool down.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Inside your brain, dopamine and a recovery hormone called prolactin sit on a seesaw... every rapid scroll spike triggers a heavy crash.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Opponent-Process Theory... every artificial high forces an equal low afterward, so swap ten minutes of scrolling for quiet boredom to reset.",
+          "definition_title": "OPPONENT-PROCESS THEORY",
+          "definition_text": "Every artificial dopamine spike triggers an automatic, heavier fatigue crash afterward.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Rest only heals when your brain gets quiet. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-06T17:32:11.033359+00:00",
+      "output_dir": "output/2026-12-06_prolactin_opponent_process_burnout",
+      "youtube_url": "https://youtube.com/shorts/4ZTE5HNNqwI"
     }
   ]
 }
