@@ -1807,6 +1807,65 @@
       "completed_at": "2026-12-06T22:01:45.738757+00:00",
       "output_dir": "output/2026-12-06_sunk_cost_fallacy_bad_movie_trap",
       "youtube_url": "https://youtube.com/shorts/Cav96a6EYhQ"
+    },
+    {
+      "id": "item_032",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "norepinephrine_cold_focus_hormesis",
+      "topic": "Norepinephrine & Cold Focus: Why Mild Discomfort Sharpens Your Brain Fast",
+      "psych_principle": "Hormetic Stress (Hormesis)",
+      "title_variants": [
+        "Why Cold Water Instantly Fixes Brain Fog",
+        "The 30-Second Trick to Wake Up Your Brain",
+        "Norepinephrine: How Mild Discomfort Unlocks Deep Focus"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Splashing ice-cold water on your face at six in the morning feels brutal... but within three seconds, your foggy brain feels razor sharp.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Thousands of years ago... our ancestors woke up in freezing morning fog, stepping into cold air without warm rooms or coffee.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "That chill wasn't just uncomfortable... it was an evolutionary light switch. The moment your skin senses cold, your brain dumps a chemical called norepinephrine.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Norepinephrine instantly sharpens your focus, wipes out mental fog, and boosts alertness... something warm, cozy environments never do.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Hormetic Stress... a controlled dose of mild discomfort that forces your brain and body to become stronger.",
+          "definition_title": "HORMETIC STRESS",
+          "definition_text": "A brief dose of physical discomfort that triggers brain alertness and focus.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Try a thirty-second cold splash tomorrow morning. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-07T13:31:09.949561+00:00",
+      "output_dir": "output/2026-12-07_norepinephrine_cold_focus_hormesis",
+      "youtube_url": "https://youtube.com/shorts/sVFTuc0z0Do"
     }
   ]
 }
