@@ -1866,6 +1866,65 @@
       "completed_at": "2026-12-07T13:31:09.949561+00:00",
       "output_dir": "output/2026-12-07_norepinephrine_cold_focus_hormesis",
       "youtube_url": "https://youtube.com/shorts/sVFTuc0z0Do"
+    },
+    {
+      "id": "item_033",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "halo_effect_trust_illusion",
+      "topic": "The Halo Effect: Why One Good Trait Tricks You Into Trusting Everything About Someone",
+      "psych_principle": "The Halo Effect",
+      "title_variants": [
+        "Why One Good Trait Tricks You Into Trusting Anyone",
+        "The Halo Effect: Your Brain's First-Impression Trap",
+        "Why Charming People Seem More Competent Than They Are"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You meet someone new... and their confident smile instantly makes you think, 'They're smart and trustworthy.'",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In a classic 1977 experiment, students watched two videos of the exact same professor.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In one clip, he acted warm... In the other, cold and rigid. Nothing else changed.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Yet students who saw the warm version rated his accent, looks, and mannerisms way higher... without realizing why.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Halo Effect... when one glowing trait tricks your brain into trusting everything else about someone. Pause and judge each skill separately.",
+          "definition_title": "THE HALO EFFECT",
+          "definition_text": "When one positive trait biases your brain to assume everything else about someone is good.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "One bright halo can hide real blind spots... Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-07T22:12:55.246099+00:00",
+      "output_dir": "output/2026-12-07_halo_effect_trust_illusion",
+      "youtube_url": "https://youtube.com/shorts/9jUBMKvymvA"
     }
   ]
 }
