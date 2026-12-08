@@ -1925,6 +1925,65 @@
       "completed_at": "2026-12-07T22:12:55.246099+00:00",
       "output_dir": "output/2026-12-07_halo_effect_trust_illusion",
       "youtube_url": "https://youtube.com/shorts/9jUBMKvymvA"
+    },
+    {
+      "id": "item_034",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "gaba_hyperarousal_wind_down_hour",
+      "topic": "GABA & Quiet Evenings: Why Your Brain Cannot Shut Off Without A Wind-Down Hour",
+      "psych_principle": "Cognitive Hyperarousal",
+      "title_variants": [
+        "Why Your Brain Races The Second You Hit The Pillow",
+        "GABA: The Missing Brain Brake Keeping You Awake",
+        "Why You Can't Sleep Even When You're Exhausted"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You lie in bed completely exhausted at 11 PM... but the exact second your head hits the pillow, your brain turns into a racing engine.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "A century ago, evenings had a natural fade... As firelight dimmed, the brain steadily released GABA\u2014a chemical neurotransmitter that acts like an emergency brake pedal on active brain cells.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Today, we scroll under bright screens right until midnight... slamming our brain's mental accelerator at full speed until the moment we switch off the lamp.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Without a dim wind-down hour, GABA never gets the signal to build up... leaving your thoughts spinning endlessly even though your body is physically drained.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Cognitive Hyperarousal... a state where your nervous system stays locked in high alert because your brain's natural calming brakes were never allowed to engage.",
+          "definition_title": "COGNITIVE HYPERAROUSAL",
+          "definition_text": "A state where the brain stays in high alert due to a lack of GABA-mediated calming signals before sleep.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Dim your screens one hour before bed to let GABA accumulate naturally. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-08T03:36:55.303042+00:00",
+      "output_dir": "output/2026-12-08_gaba_hyperarousal_wind_down_hour",
+      "youtube_url": "https://youtube.com/shorts/XIJtDWSi-7A"
     }
   ]
 }
