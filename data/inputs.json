@@ -2043,6 +2043,65 @@
       "completed_at": "2026-12-08T14:30:51.650916+00:00",
       "output_dir": "output/2026-12-08_parkinsons_law_weekend_trap",
       "youtube_url": "https://youtube.com/shorts/aQJS9Ph8iYE"
+    },
+    {
+      "id": "item_036",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "bdnf_walking_creative_ideas",
+      "topic": "BDNF & Walking: Why A 20-Minute Walk Beats Three Cups Of Coffee For Ideas",
+      "psych_principle": "BDNF (Brain-Derived Neurotrophic Factor)",
+      "title_variants": [
+        "Why A 20-Minute Walk Beats Three Cups Of Coffee For Ideas",
+        "Stop Drinking Coffee When You Are Stuck (Do This 20-Minute Habit)",
+        "The Brain Fertilizer Your Grandparents Triggered Every Day"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Staring at a blank screen... three coffees in, zero ideas.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Your grandparents walked miles every week without headphones... Today, we sit motionless for hours and pour another cup of caffeine.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Here is the twist... coffee only hides fatigue. In a Stanford study, a simple walk boosted creative ideas by sixty percent.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "After twenty minutes of steady walking, increased blood flow triggers your brain to release a protein that wires fresh connections together.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called BDNF... Brain-Derived Neurotrophic Factor, a natural growth protein that acts like fertilizer for new, creative thoughts.",
+          "definition_title": "BDNF",
+          "definition_text": "A brain protein triggered by movement that grows new neural links and sparks creativity.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "So next time you feel stuck, skip the refill and walk outside. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-08T21:00:09.490284+00:00",
+      "output_dir": "output/2026-12-08_bdnf_walking_creative_ideas",
+      "youtube_url": "https://youtube.com/shorts/o21kFUkSRic"
     }
   ]
 }
