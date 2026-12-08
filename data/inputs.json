@@ -1984,6 +1984,65 @@
       "completed_at": "2026-12-08T03:36:55.303042+00:00",
       "output_dir": "output/2026-12-08_gaba_hyperarousal_wind_down_hour",
       "youtube_url": "https://youtube.com/shorts/XIJtDWSi-7A"
+    },
+    {
+      "id": "item_035",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "parkinsons_law_weekend_trap",
+      "topic": "Parkinson's Law: Why A One-Hour Task Somehow Takes Your Whole Weekend",
+      "psych_principle": "Parkinson's Law & Evolutionary Urgency Signals",
+      "title_variants": [
+        "Why 10-Minute Tasks Steal Your Whole Weekend",
+        "The Invisible Brain Trap Ruining Your Saturdays",
+        "Parkinson's Law: Why Small Tasks Take All Day"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You have just one 10-minute email to send on Saturday morning... but somehow, the sun goes down and you still haven't sent it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In older days, work had hard natural limits... when daylight ended, physical tasks stopped, triggering your nervous system to fully switch off.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Today, when you give yourself an entire open weekend for a simple chore... your brain treats that open time as permission to stretch out the effort.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Without a tight deadline, your body delays releasing focus hormones like norepinephrine... leaving you with low energy and constant background anxiety.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Parkinson's Law... the psychological rule that work expands to fill whatever time you assign to complete it.",
+          "definition_title": "PARKINSON'S LAW",
+          "definition_text": "Work expands to fill the time available for its completion.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Set a strict 15-minute timer for quick tasks today. Follow Dopamine & Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-08T14:30:51.650916+00:00",
+      "output_dir": "output/2026-12-08_parkinsons_law_weekend_trap",
+      "youtube_url": "https://youtube.com/shorts/aQJS9Ph8iYE"
     }
   ]
 }
