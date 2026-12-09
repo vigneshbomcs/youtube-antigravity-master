@@ -219,6 +219,8 @@ def attach_14_localizations(
                 "description": description[:5000],
                 "categoryId": category_id,
                 "defaultLanguage": "en",
+            "defaultAudioLanguage": "en",
+                "defaultAudioLanguage": "en",
             },
             "localizations": localizations,
         },
