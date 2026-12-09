@@ -2161,6 +2161,65 @@
       "completed_at": "2026-12-09T00:49:41.092491+00:00",
       "output_dir": "output/2026-12-09_spotlight_effect_nobody_watching",
       "youtube_url": "https://youtube.com/shorts/p_MIu6624aM"
+    },
+    {
+      "id": "item_037",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "peak_end_rule_memory_bias",
+      "topic": "The Peak-End Rule: Why One Bad Ending Ruins A Great Week",
+      "psych_principle": "Peak-End Rule",
+      "title_variants": [
+        "The Peak-End Rule: Why One Bad Moment Ruins A Great Week",
+        "Why Your Brain Deletes Most Of Your Memories (The Peak-End Rule)",
+        "The Strange Reason Longer Pain Can Feel Better Than Shorter Pain"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Imagine taking a seven-day trip where six days are pure paradise... and on the last morning, the airline loses your bag.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "When a friend asks how it went, you barely mention the beaches... You just say the whole trip was exhausting.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In a 1993 study, people held a hand in freezing water for sixty seconds... or ninety seconds, with slightly warmer water at the end. Shockingly, most preferred the longer pain.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your brain doesn't average every minute like a spreadsheet... It skips the middle and saves only two snapshots: the strongest moment, and the final moment.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Peak-End Rule. Your memory judges an entire experience mainly by its emotional peak and how it finishes.",
+          "definition_title": "THE PEAK-END RULE",
+          "definition_text": "We judge an experience by its emotional peak and its ending, not its total length.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "So tonight, don't end your day doomscrolling... close with one calm win. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-09T17:14:46.292311+00:00",
+      "output_dir": "output/2026-12-09_peak_end_rule_memory_bias",
+      "youtube_url": "https://youtube.com/shorts/lZ-VF7dtOSY"
     }
   ]
 }
