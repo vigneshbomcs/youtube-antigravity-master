@@ -11,17 +11,19 @@ One-time setup:
 """
 
 import argparse
+import io
+import json
 import os
 import re
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
-from googleapiclient.http import MediaFileUpload
+from googleapiclient.http import MediaFileUpload, MediaIoBaseUpload
 
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
@@ -125,6 +127,156 @@ def get_credentials(secrets_path: Optional[Path] = None) -> Credentials:
 
 
 DEFAULT_PLAYLIST_TITLE = "Psychological Facts and Theories"
+
+TARGET_LANGUAGES: List[Tuple[str, str]] = [
+    ("hi", "Hindi"),
+    ("ta", "Tamil"),
+    ("kn", "Kannada"),
+    ("ml", "Malayalam"),
+    ("te", "Telugu"),
+    ("zh-Hans", "Chinese (Simplified)"),
+    ("ko", "Korean"),
+    ("ja", "Japanese"),
+    ("es", "Spanish"),
+    ("pt-BR", "Portuguese (Brazil)"),
+    ("id", "Indonesian"),
+    ("fr", "French"),
+    ("de", "German"),
+    ("ar", "Arabic"),
+]
+
+GEMINI_TRANSLATE_MODELS = (
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+)
+
+
+def _gemini_json(prompt: str) -> Any:
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        return None
+    from google import genai
+
+    client = genai.Client(api_key=api_key)
+    for model_name in GEMINI_TRANSLATE_MODELS:
+        try:
+            res = client.models.generate_content(model=model_name, contents=prompt)
+            raw = (getattr(res, "text", None) or "").strip()
+            if raw.startswith("```"):
+                raw = re.sub(r"^```[a-zA-Z]*\s*", "", raw)
+                raw = re.sub(r"\s*```$", "", raw)
+            if raw:
+                return json.loads(raw)
+        except Exception:
+            continue
+    return None
+
+
+def _fmt_srt_ts(sec: float) -> str:
+    ms = max(0, int(round(sec * 1000)))
+    h, rem = divmod(ms, 3600000)
+    m, rem = divmod(rem, 60000)
+    s, milli = divmod(rem, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{milli:03d}"
+
+
+def attach_14_localizations(
+    youtube: Any, video_id: str, title: str, description: str, category_id: str
+) -> None:
+    """Translates title and description into 14 languages and attaches them via YouTube localizations."""
+    lang_list = ", ".join(f"{code} ({name})" for code, name in TARGET_LANGUAGES)
+    prompt = (
+        f"Translate the YouTube Short title (max 95 chars) and description into these 14 languages: {lang_list}.\n"
+        "Return ONLY a JSON object mapping each language code exactly as given to {\"title\": \"...\", \"description\": \"...\"}.\n\n"
+        f"Title: {title}\n\nDescription:\n{description[:1500]}"
+    )
+    translated = _gemini_json(prompt)
+    if not isinstance(translated, dict):
+        print("[WARN] Skipping 14-language localizations (Gemini unavailable).")
+        return
+
+    localizations: Dict[str, Dict[str, str]] = {}
+    for code, _ in TARGET_LANGUAGES:
+        entry = translated.get(code)
+        if isinstance(entry, dict) and entry.get("title"):
+            localizations[code] = {
+                "title": str(entry["title"])[:100],
+                "description": str(entry.get("description", description))[:5000],
+            }
+
+    if not localizations:
+        return
+
+    youtube.videos().update(
+        part="snippet,localizations",
+        body={
+            "id": video_id,
+            "snippet": {
+                "title": title[:100],
+                "description": description[:5000],
+                "categoryId": category_id,
+                "defaultLanguage": "en",
+            },
+            "localizations": localizations,
+        },
+    ).execute()
+    print(f"[OK] Attached {len(localizations)}/14 localized titles & descriptions.")
+
+
+def upload_14_subtitles(youtube: Any, video_id: str, captions_path: Path) -> None:
+    """Builds SRT from captions.json and uploads 14-language subtitles via YouTube Captions API."""
+    if not captions_path.exists():
+        return
+    cap_data = json.loads(captions_path.read_text(encoding="utf-8"))
+    segments = cap_data.get("caption_segments", [])
+    if not segments:
+        return
+
+    lines = [str(seg.get("text", "")).strip() for seg in segments]
+    lang_list = ", ".join(f"{code} ({name})" for code, name in TARGET_LANGUAGES)
+    prompt = (
+        f"Translate this ordered list of {len(lines)} short caption lines into these 14 languages: {lang_list}.\n"
+        "Return ONLY a JSON object mapping each language code to an array of exactly "
+        f"{len(lines)} translated strings.\n\n"
+        f"Lines:\n{json.dumps(lines, ensure_ascii=False)}"
+    )
+    translated = _gemini_json(prompt)
+    if not isinstance(translated, dict):
+        print("[WARN] Skipping 14-language subtitles (Gemini unavailable).")
+        return
+
+    uploaded_count = 0
+    for code, name in TARGET_LANGUAGES:
+        tr_lines = translated.get(code)
+        if not isinstance(tr_lines, list) or len(tr_lines) != len(segments):
+            continue
+        srt_blocks = []
+        for idx, (seg, txt) in enumerate(zip(segments, tr_lines), start=1):
+            srt_blocks.append(
+                f"{idx}\n{_fmt_srt_ts(float(seg['start']))} --> {_fmt_srt_ts(float(seg['end']))}\n{str(txt).strip()}\n"
+            )
+        srt_bytes = ("\n".join(srt_blocks)).encode("utf-8")
+        media = MediaIoBaseUpload(io.BytesIO(srt_bytes), mimetype="application/octet-stream", resumable=False)
+        try:
+            youtube.captions().insert(
+                part="snippet",
+                body={
+                    "snippet": {
+                        "videoId": video_id,
+                        "language": code,
+                        "name": name,
+                        "isDraft": False,
+                    }
+                },
+                media_body=media,
+            ).execute()
+            uploaded_count += 1
+        except HttpError as exc:
+            print(f"[WARN] Subtitle {code} failed: {exc}")
+    print(f"[OK] Uploaded {uploaded_count}/14 subtitle tracks.")
 
 
 def get_or_create_playlist(youtube: Any, title: str) -> str:
@@ -249,6 +401,16 @@ def upload_video(
             add_video_to_playlist(youtube, video_id, playlist_title)
         except HttpError as exc:
             print(f"[WARN] Playlist add failed: {exc}")
+
+    try:
+        attach_14_localizations(youtube, video_id, str(meta["title"]), str(meta["description"]), category_id)
+    except Exception as exc:
+        print(f"[WARN] 14-language localization failed: {exc}")
+
+    try:
+        upload_14_subtitles(youtube, video_id, outdir / "captions.json")
+    except Exception as exc:
+        print(f"[WARN] 14-language subtitles failed: {exc}")
 
     return video_id
 
