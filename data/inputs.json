@@ -2102,6 +2102,65 @@
       "completed_at": "2026-12-08T21:00:09.490284+00:00",
       "output_dir": "output/2026-12-08_bdnf_walking_creative_ideas",
       "youtube_url": "https://youtube.com/shorts/o21kFUkSRic"
+    },
+    {
+      "id": "item_036",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "spotlight_effect_nobody_watching",
+      "topic": "The Spotlight Effect: Why Nobody Actually Notices Your Mistakes As Much As You Think",
+      "psych_principle": "The Spotlight Effect",
+      "title_variants": [
+        "The Spotlight Effect: Why Nobody Actually Notices Your Mistakes",
+        "Why You Think Everyone Is Judging You (The Spotlight Effect)",
+        "The Barry Manilow T-Shirt Study That Cures Social Anxiety"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You spill one drop of coffee on your shirt... and instantly feel like everyone in the room is staring.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "So you fold your arms, stay quiet, and replay that tiny embarrassment in your head for the rest of the day.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Researchers at Cornell tested this... They asked students to walk into a room wearing an embarrassing Barry Manilow t-shirt.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "The wearers guessed half the room noticed... The real number? Less than a quarter. Everyone else was too busy worrying about themselves.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Spotlight Effect. Your brain overestimates how much others notice your flaws... when most people barely look up from their own lives.",
+          "definition_title": "THE SPOTLIGHT EFFECT",
+          "definition_text": "Overestimating how much other people notice your appearance, mistakes, or flaws.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time you slip up, breathe easy... and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-09T00:49:41.092491+00:00",
+      "output_dir": "output/2026-12-09_spotlight_effect_nobody_watching",
+      "youtube_url": "https://youtube.com/shorts/p_MIu6624aM"
     }
   ]
 }
