@@ -36,8 +36,12 @@ jobs:
 
       - name: Install system fonts and ffmpeg
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          for i in 1 2 3; do
+            sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core && break
+            echo "apt-get retry $i failed, waiting 10s..."
+            sleep 10
+          done
+          ffmpeg -version
 
       - name: Install Python dependencies
         run: |
@@ -79,5 +83,4 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/inputs.json data/analytics_log.json
           git diff --staged --quiet || git commit -m "chore: mark Short completed in queue [skip ci]"
-          git pull --rebase origin main || true
-          git push || true
+          git push
