@@ -2220,6 +2220,65 @@
       "completed_at": "2026-12-09T17:14:46.292311+00:00",
       "output_dir": "output/2026-12-09_peak_end_rule_memory_bias",
       "youtube_url": "https://youtube.com/shorts/lZ-VF7dtOSY"
+    },
+    {
+      "id": "item_038",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "anchoring_bias_price_trap",
+      "topic": "Anchoring Bias: Why A Crossed-Out Price Tricks Your Brain Into Buying",
+      "psych_principle": "Anchoring Bias",
+      "title_variants": [
+        "Why A Crossed-Out Price Tricks Your Brain Every Time (Anchoring Bias)",
+        "The $300 Jacket Trick: How One Fake Number Controls Your Wallet",
+        "Anchoring Bias: Why Sales Feel Like Bargains Even When You Overpay"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You spot a jacket online... ninety dollars, crossed out from three hundred.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Suddenly, ninety feels like a massive steal... even though you wouldn't pay fifty for it yesterday.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In nineteen-seventy-four... psychologists spun a wheel that landed on ten or sixty-five... then asked people to guess the percentage of African nations in the UN.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Even though the wheel had nothing to do with the question... the sixty-five group guessed nearly twice as high. Their brains grabbed that first number like a heavy anchor.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Anchoring Bias... when your brain locks onto the very first number it sees and judges everything else against it. That's why fake original prices work so well.",
+          "definition_title": "ANCHORING BIAS",
+          "definition_text": "Locking onto the first number you see and judging every price or choice against it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Before buying anything on sale, cover the crossed-out price first. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-09T23:47:30.253813+00:00",
+      "output_dir": "output/2026-12-09_anchoring_bias_price_trap",
+      "youtube_url": "https://youtube.com/shorts/ygYYd0GWHS0"
     }
   ]
 }
