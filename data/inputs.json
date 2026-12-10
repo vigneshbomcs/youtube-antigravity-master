@@ -2279,6 +2279,65 @@
       "completed_at": "2026-12-09T23:47:30.253813+00:00",
       "output_dir": "output/2026-12-09_anchoring_bias_price_trap",
       "youtube_url": "https://youtube.com/shorts/ygYYd0GWHS0"
+    },
+    {
+      "id": "item_039",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "pratfall_effect_flaw_charm",
+      "topic": "The Pratfall Effect: Why Small Mistakes Make Skilled People More Likable",
+      "psych_principle": "The Pratfall Effect",
+      "title_variants": [
+        "Why Making A Small Mistake Makes People Like You More",
+        "The Pratfall Effect: Why Being Too Perfect Backfires",
+        "Why One Tiny Slip Makes Experts More Trustworthy"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Two speakers give the exact same brilliant talk... except one accidentally spills coffee on his shirt.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "You would bet on the flawless speaker, right? ... Smooth delivery, zero mistakes, completely polished.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Here is the twist. In a classic study by psychologist Elliot Aronson, listeners rated a smart quiz contestant who spilled coffee... as way more likable than the flawless one.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Perfection feels distant and intimidating... while one tiny slip makes you feel human. One catch though\u2014it only boosts your charm if you already know your stuff.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Pratfall Effect... when a small mistake makes a capable person more likable. So stop chasing perfection\u2014own your skills, and laugh off small slips.",
+          "definition_title": "THE PRATFALL EFFECT",
+          "definition_text": "Small, honest mistakes make skilled people seem warmer and more likable.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-10T05:08:37.344710+00:00",
+      "output_dir": "output/2026-12-10_pratfall_effect_flaw_charm",
+      "youtube_url": "https://youtube.com/shorts/pbq8jClGLEo"
     }
   ]
 }
