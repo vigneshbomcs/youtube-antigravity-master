@@ -2338,6 +2338,65 @@
       "completed_at": "2026-12-10T05:08:37.344710+00:00",
       "output_dir": "output/2026-12-10_pratfall_effect_flaw_charm",
       "youtube_url": "https://youtube.com/shorts/pbq8jClGLEo"
+    },
+    {
+      "id": "item_040",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "hyperbolic_discounting_instant_gratification",
+      "topic": "Why Your Brain Prioritizes Small Quick Wins Over Huge Future Success",
+      "psych_principle": "Hyperbolic Discounting",
+      "title_variants": [
+        "Why Your Brain Always Chooses Quick Thrills Over Big Goals",
+        "The Caveman Habit Ruining Your Long-Term Success",
+        "Why 10 Minutes of Scrolling Beats Your Dreams (Psychology)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You sit down to finally work on your dream project... but suddenly, checking your phone for five seconds feels a hundred times more urgent.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Ten thousand years ago... if your ancestor found a bush of wild berries, eating them right that second was a genius move.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Food rotted fast, and tomorrow was never guaranteed. So your nervous system evolved a survival rule... grab the tiny reward right now, because the future feels imaginary.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Today, that ancient trick ruins your focus. A quick ten-second video gives you instant reward points... while your biggest life goals feel too far away for your brain to care.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Hyperbolic Discounting. It is your brain's natural tendency to choose small, immediate rewards over much larger future ones.",
+          "definition_title": "HYPERBOLIC DISCOUNTING",
+          "definition_text": "The psychological bias where brain chooses small instant rewards over larger future goals.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Catch your brain in the act today, and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-10T18:23:20.579112+00:00",
+      "output_dir": "output/2026-12-10_hyperbolic_discounting_instant_gratification",
+      "youtube_url": "https://youtube.com/shorts/OWe-5l2EvRM"
     }
   ]
 }
