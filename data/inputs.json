@@ -2456,6 +2456,65 @@
       "completed_at": "2026-12-11T02:11:13.666385+00:00",
       "output_dir": "output/2026-12-11_ben_franklin_effect_favor_trick",
       "youtube_url": "https://youtube.com/shorts/YGM6zgZwNkg"
+    },
+    {
+      "id": "item_042",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "doorway_effect_memory_glitch",
+      "topic": "The Doorway Effect: Why You Forget Why You Walked Into A Room",
+      "psych_principle": "The Doorway Effect (Event Boundary)",
+      "title_variants": [
+        "Why You Instantly Forget Why You Walked Into A Room",
+        "The Doorway Effect: Your Brain's Hidden Memory Reset Button",
+        "Why Switching Rooms (Or Phone Apps) Erases Your Thoughts"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You walk into the kitchen... and your mind goes completely blank.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "You stare at the fridge... wondering if your memory is slipping. Actually, your brain is working exactly as designed.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Researchers at Notre Dame discovered why... People carrying objects through a doorway forgot them far more often than people walking the same distance inside one room.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your brain treats doorways like a chapter break... clearing old thoughts to prepare for the new space. Rapidly switching phone apps triggers that same mental wipe.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Doorway Effect... where crossing a physical or digital boundary triggers your brain to flush short-term working memory.",
+          "definition_title": "THE DOORWAY EFFECT",
+          "definition_text": "Crossing a physical or digital boundary prompts your brain to clear short-term working memory.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time you draw a blank, step back through that door... and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-11T07:20:06.754999+00:00",
+      "output_dir": "output/2026-12-11_doorway_effect_memory_glitch",
+      "youtube_url": "https://youtube.com/shorts/P4v-q2c0sXg"
     }
   ]
 }
