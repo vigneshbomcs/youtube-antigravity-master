@@ -2515,6 +2515,65 @@
       "completed_at": "2026-12-11T07:20:06.754999+00:00",
       "output_dir": "output/2026-12-11_doorway_effect_memory_glitch",
       "youtube_url": "https://youtube.com/shorts/P4v-q2c0sXg"
+    },
+    {
+      "id": "item_043",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "ikea_effect_effort_value",
+      "topic": "The IKEA Effect: Why You Value Things More When You Build Them Yourself",
+      "psych_principle": "The IKEA Effect",
+      "title_variants": [
+        "The IKEA Effect: Why Effort Makes Things Feel Priceless",
+        "Why Your Brain Loves Things You Built Yourself (Even Badly)",
+        "Why Convenience Leaves You Empty (The IKEA Effect)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Imagine spending three hours assembling a cheap bookshelf... sore fingers, leftover screws, and a wobbly frame.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Yet when you finally stand it up, you feel oddly proud... like you just built something priceless.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In a famous Harvard study, researchers asked regular people to fold tricky paper origami frogs from scratch.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Even though outsiders thought those crumpled frogs were worth pennies... the builders valued their own messy paper almost as high as expert origami.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the IKEA Effect... your brain attaches deep value to anything requiring your own effort, which is why instant convenience often feels empty.",
+          "definition_title": "THE IKEA EFFECT",
+          "definition_text": "We place disproportionately high value on things we partially create ourselves.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time life feels flat, make or fix one small thing with your own hands. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-11T19:45:11.002034+00:00",
+      "output_dir": "output/2026-12-11_ikea_effect_effort_value",
+      "youtube_url": "https://youtube.com/shorts/XVdy6XrA4C0"
     }
   ]
 }
