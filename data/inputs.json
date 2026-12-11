@@ -2397,6 +2397,65 @@
       "completed_at": "2026-12-10T18:23:20.579112+00:00",
       "output_dir": "output/2026-12-10_hyperbolic_discounting_instant_gratification",
       "youtube_url": "https://youtube.com/shorts/OWe-5l2EvRM"
+    },
+    {
+      "id": "item_041",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "ben_franklin_effect_favor_trick",
+      "topic": "The Ben Franklin Effect: Why Asking For A Small Favor Makes People Like You",
+      "psych_principle": "The Ben Franklin Effect",
+      "title_variants": [
+        "The Ben Franklin Effect: Why Asking For A Favor Makes Someone Like You",
+        "Why A Small Favor Turns Rivals Into Friends (Psychology Trick)",
+        "The Weird Reason Helping Someone Tricks Your Brain Into Liking Them"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Someone at work clearly dislikes you... so you ask to borrow their pen.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Sounds backward, right? In 1736, Benjamin Franklin tried this on a bitter rival... asking to borrow one rare book.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Days later, that rival walked up smiling... and stayed a lifelong friend. A 1969 study even proved people liked a stranger more after helping him.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Why? Your brain hates acting fake... When you help someone, your mind quietly thinks, I would not do a favor for someone I hate.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Ben Franklin Effect... where doing someone a small favor makes your brain like them more to match your actions.",
+          "definition_title": "THE BEN FRANKLIN EFFECT",
+          "definition_text": "Doing someone a small favor makes your brain like them more to justify your actions.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time things feel tense, ask for a tiny favor. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-11T02:11:13.666385+00:00",
+      "output_dir": "output/2026-12-11_ben_franklin_effect_favor_trick",
+      "youtube_url": "https://youtube.com/shorts/YGM6zgZwNkg"
     }
   ]
 }
