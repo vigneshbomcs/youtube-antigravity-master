@@ -2633,6 +2633,65 @@
       "completed_at": "2026-12-12T02:02:04.331343+00:00",
       "output_dir": "output/2026-12-12_frequency_illusion_baader_meinhof",
       "youtube_url": "https://youtube.com/shorts/A0D-4gjvwgo"
+    },
+    {
+      "id": "item_045",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "decoy_effect_pricing_trap",
+      "topic": "The Decoy Effect: Why A Pointless Middle Option Tricks Your Brain Into Spending More",
+      "psych_principle": "The Decoy Effect (Asymmetric Dominance)",
+      "title_variants": [
+        "The Decoy Effect: Why You Always Buy The Large",
+        "How A Useless Middle Price Hijacks Your Brain",
+        "The Hidden Pricing Trick That Makes You Overspend"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You walk up to a coffee counter. Small is three dollars... large is seven.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "You instantly pick the small, because seven feels crazy. Then the barista points to a medium... for six dollars and fifty cents.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Suddenly, paying just fifty cents more for the large feels like a steal. You walk out holding a giant cup you never wanted.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In a famous MIT experiment, adding a pointless decoy option made upgrades jump from thirty-two percent to eighty-four percent... almost overnight.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Decoy Effect... your brain can't judge true value alone, so it falls for an easy comparison. Next time a middle price looks weird, ask what you actually need.",
+          "definition_title": "THE DECOY EFFECT",
+          "definition_text": "An overpriced middle option tricks your brain into picking the most expensive choice.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-12T07:09:44.029989+00:00",
+      "output_dir": "output/2026-12-12_decoy_effect_pricing_trap",
+      "youtube_url": "https://youtube.com/shorts/q8hnLy_oiM4"
     }
   ]
 }
