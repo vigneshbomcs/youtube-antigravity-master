@@ -2692,6 +2692,65 @@
       "completed_at": "2026-12-12T07:09:44.029989+00:00",
       "output_dir": "output/2026-12-12_decoy_effect_pricing_trap",
       "youtube_url": "https://youtube.com/shorts/q8hnLy_oiM4"
+    },
+    {
+      "id": "item_046",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "barnum_effect_generic_horoscope_trap",
+      "topic": "The Barnum Effect: Why Generic Horoscopes And Reels Feel Creepily Personal",
+      "psych_principle": "The Barnum Effect (Forer Effect)",
+      "title_variants": [
+        "The Barnum Effect: Why Random Reels Feel Creepily About You",
+        "Why Your Brain Falls For Horoscopes And Personality Quizzes",
+        "The 1948 Classroom Trick That Explains Relatable Social Media"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "In 1948, a professor handed his students a custom personality test result... and asked how accurate it felt.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "It said, 'You have unused potential... and sometimes you're outgoing, other times guarded.' Almost every student nodded in amazement.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "They rated it 4.3 out of 5. Then he told them to swap papers... every student had the exact same horoscope paragraph.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your brain fills in the blanks with your own memories... which is why generic quizzes and relatable reels feel creepily personal.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Barnum Effect... mistaking vague statements that fit anyone as secretly written just for you. Pause and test if it fits your neighbor too.",
+          "definition_title": "THE BARNUM EFFECT",
+          "definition_text": "Believing vague, universal statements are uniquely accurate about you.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Once you see it, you cannot unsee it. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-12T18:20:02.424063+00:00",
+      "output_dir": "output/2026-12-12_barnum_effect_generic_horoscope_trap",
+      "youtube_url": "https://youtube.com/shorts/JCxSU9vpI2Y"
     }
   ]
 }
