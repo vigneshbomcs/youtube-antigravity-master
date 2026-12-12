@@ -2574,6 +2574,65 @@
       "completed_at": "2026-12-11T19:45:11.002034+00:00",
       "output_dir": "output/2026-12-11_ikea_effect_effort_value",
       "youtube_url": "https://youtube.com/shorts/XVdy6XrA4C0"
+    },
+    {
+      "id": "item_044",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "frequency_illusion_baader_meinhof",
+      "topic": "The Frequency Illusion: Why You Suddenly See Something Everywhere Once You Notice It",
+      "psych_principle": "The Frequency Illusion (Baader-Meinhof Phenomenon)",
+      "title_variants": [
+        "The Frequency Illusion: Why You Suddenly See Things Everywhere",
+        "Why Noticing One Thing Makes It Appear Everywhere (Brain Glitch)",
+        "The Hidden Spotlight In Your Brain That Changes What You Notice"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You notice one green car today... and suddenly, they are everywhere.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Did the whole city buy the same car overnight? Of course not. They were always passing you... your brain just treated them like background noise.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "The second something matters to you, your brain flips a mental spotlight on. Linguist Arnold Zwicky found two shortcuts team up here...",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Selective attention hunts for matches... and confirmation bias convinces you it is happening nonstop. Meanwhile, you still ignore everything that does not match.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Frequency Illusion... once your brain flags something as important, it spots it everywhere and tricks you into thinking it suddenly multiplied.",
+          "definition_title": "THE FREQUENCY ILLUSION",
+          "definition_text": "When noticing something once makes your brain spot it everywhere and assume it increased.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Focus on the opportunities you want to spot today... and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-12T02:02:04.331343+00:00",
+      "output_dir": "output/2026-12-12_frequency_illusion_baader_meinhof",
+      "youtube_url": "https://youtube.com/shorts/A0D-4gjvwgo"
     }
   ]
 }
