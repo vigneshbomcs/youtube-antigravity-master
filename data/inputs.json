@@ -2810,6 +2810,65 @@
       "completed_at": "2026-12-13T00:41:47.625349+00:00",
       "output_dir": "output/2026-12-13_moral_licensing_earned_it_trap",
       "youtube_url": "https://youtube.com/shorts/bcZzWKo4iK4"
+    },
+    {
+      "id": "item_048",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "availability_heuristic_flying_fear",
+      "topic": "The Availability Heuristic: Why Flying Feels Scarier Than Driving",
+      "psych_principle": "Availability Heuristic",
+      "title_variants": [
+        "The Availability Heuristic: Why Flying Feels Scarier Than Driving",
+        "Why One Viral Clip Tricks Your Brain Into Fearing The Wrong Thing",
+        "The Mental Shortcut That Makes Safe Things Feel Terrifying"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You sit on an airplane, grip the armrests... and your heart races before takeoff.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Yet twenty minutes earlier, you drove down a busy highway at seventy miles an hour... completely relaxed.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Statistically, that drive was far riskier than the flight. So why does your brain fear the sky?",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Because everyday crashes rarely go viral... while one plane clip replays for weeks. Your brain trusts whichever memory surfaces fastest.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Availability Heuristic... judging how common something is by how easily a dramatic example comes to mind.",
+          "definition_title": "AVAILABILITY HEURISTIC",
+          "definition_text": "Judging how likely an event is by how quickly a vivid memory pops up.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time a scary clip spikes your worry, check the real odds. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-13T05:48:47.226234+00:00",
+      "output_dir": "output/2026-12-13_availability_heuristic_flying_fear",
+      "youtube_url": "https://youtube.com/shorts/xeSPHpgI3Jk"
     }
   ]
 }
