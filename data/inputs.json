@@ -2751,6 +2751,65 @@
       "completed_at": "2026-12-12T18:20:02.424063+00:00",
       "output_dir": "output/2026-12-12_barnum_effect_generic_horoscope_trap",
       "youtube_url": "https://youtube.com/shorts/JCxSU9vpI2Y"
+    },
+    {
+      "id": "item_047",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "moral_licensing_earned_it_trap",
+      "topic": "Moral Licensing: Why One Good Choice Tricks You Into Making A Bad One",
+      "psych_principle": "Moral Licensing",
+      "title_variants": [
+        "Why Working Out Makes You Eat Junk Food Later (Moral Licensing)",
+        "The 'I Earned It' Trap: Why Good Habits Trigger Bad Choices",
+        "Why Your Brain Secretly Rewards Good Deeds With Bad Habits"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You crush a morning workout... and by night, you're eating pizza guilt-free.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "It feels completely harmless. You started the day disciplined, proud of yourself... so when temptation shows up later, a quiet voice whispers... hey, you earned this.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In one famous study, people who simply chose eco-friendly products in a store... were actually way more likely to cheat for extra cash minutes later.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Why? Your brain keeps an invisible scoreboard. One good choice fills up your credit... giving you a secret permission slip to slack off next.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Moral Licensing... when doing something good tricks your brain into justifying a bad habit right after. Catch that 'I earned it' thought early.",
+          "definition_title": "MORAL LICENSING",
+          "definition_text": "When past good choices subconsciously give you permission to indulge later.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Don't trade your habits on a scoreboard. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-13T00:41:47.625349+00:00",
+      "output_dir": "output/2026-12-13_moral_licensing_earned_it_trap",
+      "youtube_url": "https://youtube.com/shorts/bcZzWKo4iK4"
     }
   ]
 }
