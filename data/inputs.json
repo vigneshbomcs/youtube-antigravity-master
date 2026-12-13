@@ -2869,6 +2869,65 @@
       "completed_at": "2026-12-13T05:48:47.226234+00:00",
       "output_dir": "output/2026-12-13_availability_heuristic_flying_fear",
       "youtube_url": "https://youtube.com/shorts/xeSPHpgI3Jk"
+    },
+    {
+      "id": "item_049",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "nocebo_effect_fake_pill_pain",
+      "topic": "The Nocebo Effect: Why Fearing Side Effects Literally Makes You Feel Sick",
+      "psych_principle": "The Nocebo Effect",
+      "title_variants": [
+        "The Nocebo Effect: How Sugar Pills Make People Genuinely Sick",
+        "Why Reading Side Effects Can Actually Give You Symptoms",
+        "Your Brain's Dark Twin to the Placebo Effect (The Nocebo Effect)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "A man swallowed a plain sugar pill... and twenty minutes later, his stomach actually hurt.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "There was zero medicine inside that capsule... Just harmless sugar. So why did his body react like he took a harsh drug?",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Before he took it, a doctor simply warned him it might cause nausea... In real clinical trials, people taking fake pills regularly quit from real, painful side effects.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "When your brain expects harm, it turns up your pain signals... making normal body sensations feel genuinely awful.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Nocebo Effect... the dark twin of the placebo effect, where fearing a bad outcome creates real symptoms.",
+          "definition_title": "THE NOCEBO EFFECT",
+          "definition_text": "When negative expectations alone trigger real physical pain or side effects.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "So watch what you expect before you spiral tonight... Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-13T17:48:28.120020+00:00",
+      "output_dir": "output/2026-12-13_nocebo_effect_fake_pill_pain",
+      "youtube_url": "https://youtube.com/shorts/Bh7bHzCkA5A"
     }
   ]
 }
