@@ -3046,6 +3046,65 @@
       "completed_at": "2026-12-14T05:10:28.464595+00:00",
       "output_dir": "output/2026-12-14_diderot_effect_upgrade_spiral",
       "youtube_url": "https://youtube.com/shorts/QuueuHr0l9w"
+    },
+    {
+      "id": "item_052",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "overjustification_effect_rewards_trap",
+      "topic": "The Overjustification Effect: Why Rewards And Likes Kill Your Love For A Hobby",
+      "psych_principle": "The Overjustification Effect",
+      "title_variants": [
+        "The Overjustification Effect: Why Turning A Hobby Into Rewards Kills The Joy",
+        "Why App Streaks And Likes Ruin Things You Used To Love",
+        "The Hidden Brain Trap That Makes Fun Hobbies Feel Like Chores"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "A kid draws purely for joy... until someone pays him a dollar per page.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "At first, he draws nonstop. But the day the payments stop... he drops the pencil and walks away.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "At Stanford, researchers promised kids who loved drawing a 'Good Player' ribbon. Once the prizes ended... those kids drew half as much as kids promised nothing.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Their brains traded inner joy for a trophy. Today, app streaks and likes pull that exact same trick on your hobbies.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Overjustification Effect... when outside rewards quietly kill your natural motivation. Keep one hobby completely unposted and untracked.",
+          "definition_title": "THE OVERJUSTIFICATION EFFECT",
+          "definition_text": "Outside rewards quietly replace and weaken your natural inner motivation.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Protect what you love for its own sake. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-14T19:23:14.896127+00:00",
+      "output_dir": "output/2026-12-14_overjustification_effect_rewards_trap",
+      "youtube_url": "https://youtube.com/shorts/r9eBnlvcWjg"
     }
   ]
 }
