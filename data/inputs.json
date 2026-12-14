@@ -2987,6 +2987,65 @@
       "completed_at": "2026-12-14T00:15:55.409872+00:00",
       "output_dir": "output/2026-12-14_google_effect_digital_amnesia",
       "youtube_url": "https://youtube.com/shorts/M_taS-5PyL8"
+    },
+    {
+      "id": "item_051",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "diderot_effect_upgrade_spiral",
+      "topic": "The Diderot Effect: Why One New Purchase Triggers A Spending Spiral",
+      "psych_principle": "The Diderot Effect",
+      "title_variants": [
+        "The Diderot Effect: Why One Purchase Makes Everything Else Look Ugly",
+        "Why Buying One Nice Thing Makes You Spend Way More Money",
+        "The 1769 Robe Story That Explains Your Online Shopping Habit"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You buy one clean pair of sneakers... and suddenly, your whole closet looks terrible.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In 1769, a French writer named Denis Diderot was gifted a luxury scarlet robe... Next to it, his old chair suddenly felt embarrassing.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "So he bought a new rug... then fancy curtains... then a leather desk. Trying to match one free robe left him broke.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Today, shopping apps spark this exact spiral... One aesthetic purchase quietly tricks your brain into upgrading everything around it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Diderot Effect... when one new item triggers a chain reaction of buying more things just to make everything match.",
+          "definition_title": "THE DIDEROT EFFECT",
+          "definition_text": "One new purchase triggers a spiral of buying more things just to match it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time, ask if your old stuff was actually broken. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-14T05:10:28.464595+00:00",
+      "output_dir": "output/2026-12-14_diderot_effect_upgrade_spiral",
+      "youtube_url": "https://youtube.com/shorts/QuueuHr0l9w"
     }
   ]
 }
