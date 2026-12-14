@@ -2928,6 +2928,65 @@
       "completed_at": "2026-12-13T17:48:28.120020+00:00",
       "output_dir": "output/2026-12-13_nocebo_effect_fake_pill_pain",
       "youtube_url": "https://youtube.com/shorts/Bh7bHzCkA5A"
+    },
+    {
+      "id": "item_050",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "google_effect_digital_amnesia",
+      "topic": "The Google Effect: Why Your Brain Forgets Everything It Can Search (Older Days vs. Today)",
+      "psych_principle": "The Google Effect (Digital Amnesia)",
+      "title_variants": [
+        "The Google Effect: Why You Can't Remember Phone Numbers Anymore",
+        "Why Your Parents Remembered 20 Numbers And You Forget Facts in 5 Minutes",
+        "What Happens To Your Memory Every Time You Trust Google"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Imagine your phone dies in public... and you realize you don't know a single loved one's number by heart.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Decades ago, people memorized twenty numbers easily... Today, you read something interesting, lock your screen... and forget it minutes later.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In a Columbia study, people typed trivia facts... Half were told the files were saved, and half were told they'd be erased.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "The group expecting saved files forgot far more... When your brain trusts a screen to hold facts, it stops saving them inside your head.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Google Effect... Your brain offloads facts to your phone, remembering where to search instead of the answer.",
+          "definition_title": "THE GOOGLE EFFECT",
+          "definition_text": "Your brain forgets facts it knows are saved online, remembering where to find them instead.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Try memorizing two real phone numbers today to wake up your recall. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-14T00:15:55.409872+00:00",
+      "output_dir": "output/2026-12-14_google_effect_digital_amnesia",
+      "youtube_url": "https://youtube.com/shorts/M_taS-5PyL8"
     }
   ]
 }
