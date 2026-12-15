@@ -3164,6 +3164,65 @@
       "completed_at": "2026-12-15T05:53:45.047073+00:00",
       "output_dir": "output/2026-12-15_psychological_reactance_wet_paint_trap",
       "youtube_url": "https://youtube.com/shorts/R4JBaORe3LE"
+    },
+    {
+      "id": "item_054",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "ostrich_effect_ignoring_bills",
+      "topic": "The Ostrich Effect: Why You Ignore Your Bank Account When Money Gets Tight",
+      "psych_principle": "The Ostrich Effect",
+      "title_variants": [
+        "Why You Ignore Your Bank App When Broke",
+        "The Ostrich Effect: Why We Hide From Bad News",
+        "Why Ignoring Problems Makes Them Worse"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You know your bank account is getting tight... but instead of checking it, you purposefully avoid opening the app for a week.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In the older days, if a hunter-gatherer faced a threat they couldn't fight, avoiding immediate sight sometimes bought precious survival time...",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "But today, your brain treats mounting bills, unread emails, and overdue tasks the exact same way\u2014burying its head in the digital sand.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "The terrifying part? Ignoring the problem doesn't make it disappear; it just lets the interest, stress, and anxiety silently pile up behind your back.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Ostrich Effect... a cognitive bias where people intentionally avoid negative financial or personal information by ignoring it.",
+          "definition_title": "THE OSTRICH EFFECT",
+          "definition_text": "Avoiding negative information or feedback because looking at it causes temporary discomfort.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Face the data before it snowballs. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-15T11:57:41.420953+00:00",
+      "output_dir": "output/2026-12-15_ostrich_effect_ignoring_bills",
+      "youtube_url": "https://youtube.com/shorts/McGki6M7WHY"
     }
   ]
 }
