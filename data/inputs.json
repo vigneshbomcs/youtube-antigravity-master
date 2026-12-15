@@ -3223,6 +3223,65 @@
       "completed_at": "2026-12-15T11:57:41.420953+00:00",
       "output_dir": "output/2026-12-15_ostrich_effect_ignoring_bills",
       "youtube_url": "https://youtube.com/shorts/McGki6M7WHY"
+    },
+    {
+      "id": "item_055",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "framing_effect_wording_trap",
+      "topic": "The Framing Effect: Why The Same Fact Tricks You Into Different Choices",
+      "psych_principle": "The Framing Effect",
+      "title_variants": [
+        "The Framing Effect: Why Wording Tricks Your Brain Every Day",
+        "90% Fat Free vs. 10% Fat: The Mental Trick Behind Your Choices",
+        "Why Even Trained Doctors Fall For This Simple Word Trap"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You spot two yogurt tubs... one says ninety percent fat free, the other says ten percent fat.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Your hand grabs the first tub instantly... even though both hold the exact same yogurt inside.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In a famous study, even doctors fell for this... A ninety percent survival rate got their approval... while a ten percent death rate made many refuse the exact same surgery.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your brain rarely judges cold numbers... it reacts to the emotional picture that ads, headlines, and apps paint around them.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Framing Effect... where the exact same fact changes your choice based purely on how it is worded.",
+          "definition_title": "THE FRAMING EFFECT",
+          "definition_text": "The exact same fact changes your decision based on how it is worded.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Before any number makes you panic or buy, flip the wording first. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-15T23:12:00.530399+00:00",
+      "output_dir": "output/2026-12-15_framing_effect_wording_trap",
+      "youtube_url": "https://youtube.com/shorts/PTm8jNHTCbM"
     }
   ]
 }
