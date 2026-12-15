@@ -3105,6 +3105,65 @@
       "completed_at": "2026-12-14T19:23:14.896127+00:00",
       "output_dir": "output/2026-12-14_overjustification_effect_rewards_trap",
       "youtube_url": "https://youtube.com/shorts/r9eBnlvcWjg"
+    },
+    {
+      "id": "item_053",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "psychological_reactance_wet_paint_trap",
+      "topic": "Psychological Reactance: Why Forbidden Rules Make You Want To Break Them",
+      "psych_principle": "Psychological Reactance",
+      "title_variants": [
+        "Why 'Do Not Touch' Signs Make You Want To Touch It",
+        "The Weird Brain Glitch Behind Reverse Psychology",
+        "Why Strict Rules Backfire Every Single Time (Psychological Reactance)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You see a sign that says... 'Wet paint, do not touch.' Suddenly, your finger wants to poke it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Psychologists tested this exact urge in college restrooms using two signs.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "One politely asked people not to write on the walls. The other warned... 'Do not write under any circumstances.' The strict sign caused way more graffiti.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your brain hates feeling boxed in... so when a rule threatens your freedom, it rebels just to feel in control.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Psychological Reactance... your brain's pushback when a choice feels forced. Next time you resist a habit, say 'I don't,' instead of 'I can't.'",
+          "definition_title": "PSYCHOLOGICAL REACTANCE",
+          "definition_text": "Your brain's automatic urge to rebel when a rule feels like a threat to your freedom.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "That simple word hands your freedom back. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-15T05:53:45.047073+00:00",
+      "output_dir": "output/2026-12-15_psychological_reactance_wet_paint_trap",
+      "youtube_url": "https://youtube.com/shorts/R4JBaORe3LE"
     }
   ]
 }
