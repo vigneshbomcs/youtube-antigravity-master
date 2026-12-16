@@ -3341,6 +3341,65 @@
       "completed_at": "2026-12-16T04:02:18.505312+00:00",
       "output_dir": "output/2026-12-16_hawthorne_effect_focus_hack",
       "youtube_url": "https://youtube.com/shorts/De72d29IAdk"
+    },
+    {
+      "id": "item_057",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "misattribution_of_arousal_bridge_study",
+      "topic": "Why Scary Dates Make People Fall In Love (The Suspension Bridge Study)",
+      "psych_principle": "Misattribution of Arousal",
+      "title_variants": [
+        "Why Scary First Dates Actually Work",
+        "The Suspension Bridge Effect: Love or Fear?",
+        "Why Your Brain Mistakes Terror For Attraction"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "In 1974, researchers sent an attractive woman to interview men crossing two different bridges.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "One bridge was a solid wooden walkway just ten feet above a calm stream. The other was a rickety suspension bridge... swaying two hundred feet in the wind over sharp rocks.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "She handed every man her phone number afterward in case they had questions. The men on the safe bridge barely called at all.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "But half the men from the terrifying bridge called her... and asked her on a date. Their hearts were pounding from raw adrenaline, but their brain told them, 'I must be falling in love.'",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Misattribution of Arousal... a psychological glitch where your brain misinterprets physical fear or racing adrenaline as romantic attraction.",
+          "definition_title": "MISATTRIBUTION OF AROUSAL",
+          "definition_text": "When your brain mistakes physical stress or adrenaline for romantic attraction.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "So if your date suggests a roller coaster, watch out: you might just be scared. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-16T07:06:02.711861+00:00",
+      "output_dir": "output/2026-12-16_misattribution_of_arousal_bridge_study",
+      "youtube_url": "https://youtube.com/shorts/RH1IbVPijxA"
     }
   ]
 }
