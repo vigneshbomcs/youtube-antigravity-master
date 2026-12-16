@@ -3400,6 +3400,65 @@
       "completed_at": "2026-12-16T07:06:02.711861+00:00",
       "output_dir": "output/2026-12-16_misattribution_of_arousal_bridge_study",
       "youtube_url": "https://youtube.com/shorts/RH1IbVPijxA"
+    },
+    {
+      "id": "item_058",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "tit_for_tat_cooperation_strategy",
+      "topic": "Tit-for-Tat: Why Being Nice First Wins the Long Game",
+      "psych_principle": "Tit-for-Tat",
+      "title_variants": [
+        "Why Being Nice First Actually Wins",
+        "The Ultimate Strategy For Dealing With People",
+        "Why This One Social Strategy Beats Every Trick"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Back in a famous computer tournament simulating human trust, the winning strategy was shockingly simple... start by cooperating, then just copy whatever the other person did.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "When researchers tested different ways to compete or cooperate, aggressive strategies always burned out... because they triggered endless retaliation cycles.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Meanwhile, the strategy that won didn't try to cheat or exploit anyone... it was completely predictable, deeply fair, and instantly held people accountable.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In real life, your brain uses this exact unspoken rule to decide who to trust, who to help, and who to permanently cut off.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Tit-for-Tat... a game theory strategy where you start by cooperating, then mimic your opponent's previous move of either cooperation or retaliation.",
+          "definition_title": "TIT-FOR-TAT",
+          "definition_text": "A strategy where you start cooperative, then mirror the other person's exact behavior.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Want to understand how your brain makes social choices? Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-16T14:36:11.064496+00:00",
+      "output_dir": "output/2026-12-16_tit_for_tat_cooperation_strategy",
+      "youtube_url": "https://youtube.com/shorts/d2jdUpbqTQ4"
     }
   ]
 }
