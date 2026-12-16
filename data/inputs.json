@@ -3518,6 +3518,65 @@
       "completed_at": "2026-12-16T19:29:32.003881+00:00",
       "output_dir": "output/2026-12-16_region_beta_paradox_mildly_bad_trap",
       "youtube_url": "https://youtube.com/shorts/W2OS2T_pBW0"
+    },
+    {
+      "id": "item_060",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "cognitive_dissonance_wooden_peg_experiment",
+      "topic": "Cognitive Dissonance: Why Your Brain Rewrites Reality To Justify Your Actions",
+      "psych_principle": "Cognitive Dissonance",
+      "title_variants": [
+        "Cognitive Dissonance: Why You Defend Bad Choices",
+        "The 1-Dollar Lie That Fooled The Human Brain",
+        "Why Your Brain Rewrites Memories to Protect Your Ego"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "In 1959, researchers asked volunteers to do the most boring task imaginable... turning wooden pegs on a board for an hour.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Afterward, the scientists paid them to lie to the next person and say it was thrilling. Half got twenty dollars... the other half got just one dollar.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "You'd think the people who got twenty bucks would lie harder... but in private surveys later, the opposite happened.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "The twenty-dollar group admitted the task was completely miserable. But the one-dollar group? They convinced themselves they genuinely loved it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Cognitive Dissonance. When your actions clash with what you believe, your brain literally rewrites its own feelings to avoid looking foolish.",
+          "definition_title": "COGNITIVE DISSONANCE",
+          "definition_text": "Mental discomfort when your actions contradict your beliefs, forcing your brain to rationalize.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time you catch yourself defending a bad habit... you might just be coping. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-16T22:29:58.501816+00:00",
+      "output_dir": "output/2026-12-16_cognitive_dissonance_wooden_peg_experiment",
+      "youtube_url": "https://youtube.com/shorts/xei0ACmJqE4"
     }
   ]
 }
