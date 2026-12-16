@@ -3282,6 +3282,65 @@
       "completed_at": "2026-12-15T23:12:00.530399+00:00",
       "output_dir": "output/2026-12-15_framing_effect_wording_trap",
       "youtube_url": "https://youtube.com/shorts/PTm8jNHTCbM"
+    },
+    {
+      "id": "item_056",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "hawthorne_effect_focus_hack",
+      "topic": "The Hawthorne Effect: Why You Focus Faster When Someone Is Watching",
+      "psych_principle": "The Hawthorne Effect",
+      "title_variants": [
+        "Why You Focus Twice As Fast At A Cafe (The Hawthorne Effect)",
+        "The Strange Psychological Reason Working Alone Feels So Hard",
+        "How Being Watched Tricks Your Brain Into Instant Focus"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Notice how fast you lock in... the second someone walks behind your desk?",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Or how your posture fixes itself at the gym... the moment someone glances over? Nobody said a word... yet your effort instantly doubled.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In the nineteen twenties, researchers brightened factory lights to test worker speed. Output jumped... so they dimmed the lights, and output jumped again.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "The lights weren't the secret. Workers tried harder simply because someone was watching... which is why solo studying at home feels ten times harder.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Hawthorne Effect... when people naturally perform better simply because they know they're being observed.",
+          "definition_title": "THE HAWTHORNE EFFECT",
+          "definition_text": "You naturally focus harder and improve your behavior simply because others can see you.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time you procrastinate, work at a busy cafe instead of your bedroom... and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-16T04:02:18.505312+00:00",
+      "output_dir": "output/2026-12-16_hawthorne_effect_focus_hack",
+      "youtube_url": "https://youtube.com/shorts/De72d29IAdk"
     }
   ]
 }
