@@ -3459,6 +3459,65 @@
       "completed_at": "2026-12-16T14:36:11.064496+00:00",
       "output_dir": "output/2026-12-16_tit_for_tat_cooperation_strategy",
       "youtube_url": "https://youtube.com/shorts/d2jdUpbqTQ4"
+    },
+    {
+      "id": "item_059",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "region_beta_paradox_mildly_bad_trap",
+      "topic": "The Region-Beta Paradox: Why Mildly Bad Situations Trap You Longer Than Terrible Ones",
+      "psych_principle": "Region-Beta Paradox",
+      "title_variants": [
+        "The Region-Beta Paradox: Why 'Okay' Jobs Trap You Forever",
+        "Why Terrible Setbacks Fix Your Life Faster Than Mildly Bad Ones",
+        "The Brain Glitch That Keeps You Stuck In Tolerable Misery"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Two friends hate their jobs. One gets fired on a Tuesday... and the other keeps his desk.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Six months later, the fired guy lands a dream role. And the guy with the safe, mildly annoying job? Still stuck, complaining every Sunday night.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Why did the bigger disaster create a happier ending? Because intense pain flips a switch in your brain... leaving you no choice but to act.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "When life is just mildly bad, you never cross that threshold. Like a walk too short to call a cab, so you just suffer through the rain.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Region-Beta Paradox\u2014when mildly bad situations last longer than terrible ones because they never hurt enough to force a change.",
+          "definition_title": "REGION-BETA PARADOX",
+          "definition_text": "Mildly bad situations often last longer than terrible ones because they never hurt enough to force a change.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Don't let tolerable misery trap you. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-16T19:29:32.003881+00:00",
+      "output_dir": "output/2026-12-16_region_beta_paradox_mildly_bad_trap",
+      "youtube_url": "https://youtube.com/shorts/W2OS2T_pBW0"
     }
   ]
 }
