@@ -3636,6 +3636,65 @@
       "completed_at": "2026-12-17T10:14:57.867633+00:00",
       "output_dir": "output/2026-12-17_curse_of_knowledge_tapping_study",
       "youtube_url": "https://youtube.com/shorts/nqM6LYtzaUc"
+    },
+    {
+      "id": "item_062",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "fundamental_attribution_error_traffic_trap",
+      "topic": "The Fundamental Attribution Error: Why You Judge Others Harshly But Excuse Yourself",
+      "psych_principle": "Fundamental Attribution Error",
+      "title_variants": [
+        "Why You Forgive Yourself Fast But Judge Strangers Harshly",
+        "The Hidden Brain Glitch Behind Road Rage (1967 Study)",
+        "Fundamental Attribution Error: Why Your Brain Misjudges People"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Someone cuts you off in traffic... and instantly you think, 'What a selfish jerk!'",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Ten minutes later, you're rushing to an emergency... and you cut someone off. Suddenly, it's... 'Hey, I had a good reason!'",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In a classic 1967 study, students read essays praising an unpopular leader. Even when told the writers were forced to argue that side... readers still assumed it was their real personality.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Because you feel your own stress, you give yourself grace. With strangers... you only see their mistake, so your brain blames their character.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Fundamental Attribution Error. It's our habit of judging others by who they are... while judging ourselves by what we're going through.",
+          "definition_title": "FUNDAMENTAL ATTRIBUTION ERROR",
+          "definition_text": "Blaming others' character for their mistakes while excusing yours as bad circumstances.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time someone snaps today, ask what hidden storm they're fighting. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-17T15:34:10.646065+00:00",
+      "output_dir": "output/2026-12-17_fundamental_attribution_error_traffic_trap",
+      "youtube_url": "https://youtube.com/shorts/2DydjYcv5oI"
     }
   ]
 }
