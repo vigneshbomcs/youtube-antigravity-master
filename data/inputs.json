@@ -3577,6 +3577,65 @@
       "completed_at": "2026-12-16T22:29:58.501816+00:00",
       "output_dir": "output/2026-12-16_cognitive_dissonance_wooden_peg_experiment",
       "youtube_url": "https://youtube.com/shorts/xei0ACmJqE4"
+    },
+    {
+      "id": "item_061",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "curse_of_knowledge_tapping_study",
+      "topic": "The Curse of Knowledge: Why People Miss What Seems Obvious To You",
+      "psych_principle": "The Curse of Knowledge",
+      "title_variants": [
+        "The Curse of Knowledge: Why Simple Explanations Still Confuse People",
+        "Why Knowing Too Much Makes You Harder To Understand (Stanford Study)",
+        "The Tapping Experiment: Why Your Brain Assumes Everyone Sees What You See"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Imagine tapping 'Happy Birthday' on a table... and your friend stares back, totally clueless.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In a Stanford experiment, people tapped out famous songs on a desk. They were sure their partners would guess half of them.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Instead, listeners guessed less than three percent. Just three songs out of one hundred and twenty.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Because in the tapper's head, the full music was playing... while the listener only heard dull knocks.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Curse of Knowledge... a cognitive bias where once you know something, you forget how confusing it looks to beginners.",
+          "definition_title": "THE CURSE OF KNOWLEDGE",
+          "definition_text": "Knowing something well makes it hard to imagine what it feels like not to know it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time someone misses your point, share the music in your head first. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-17T10:14:57.867633+00:00",
+      "output_dir": "output/2026-12-17_curse_of_knowledge_tapping_study",
+      "youtube_url": "https://youtube.com/shorts/nqM6LYtzaUc"
     }
   ]
 }
