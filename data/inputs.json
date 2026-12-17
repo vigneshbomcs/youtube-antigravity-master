@@ -3695,6 +3695,65 @@
       "completed_at": "2026-12-17T15:34:10.646065+00:00",
       "output_dir": "output/2026-12-17_fundamental_attribution_error_traffic_trap",
       "youtube_url": "https://youtube.com/shorts/2DydjYcv5oI"
+    },
+    {
+      "id": "item_063",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "illusion_of_control_button_trap",
+      "topic": "The Illusion of Control: Why Pressing Useless Buttons Calms Your Brain",
+      "psych_principle": "The Illusion of Control",
+      "title_variants": [
+        "Why You Keep Pressing Useless Elevator Buttons",
+        "The Illusion of Control: Why Your Brain Hates Being Helpless",
+        "The 1975 Lottery Trick That Exposes How Your Brain Handles Uncertainty"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You walk up to a busy crosswalk... and press the button five times fast, even though the light runs on a timer.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "We do the exact same thing with elevator close buttons... because sitting helplessly while waiting makes our nervous system uneasy.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In a classic 1975 study, people bought one-dollar lottery tickets... Half were handed a random ticket, while the rest picked their own numbers.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Right before the draw, researchers offered to buy them back... Those who chose their numbers demanded four times more cash, for the exact same odds.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Illusion of Control... your brain's trick of acting like you can steer random outcomes, just to calm anxiety.",
+          "definition_title": "ILLUSION OF CONTROL",
+          "definition_text": "Believing your small actions can steer random outcomes just to reduce uncertainty.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time you catch yourself mashing a useless button, take a breath and let go... Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-17T19:22:19.246770+00:00",
+      "output_dir": "output/2026-12-17_illusion_of_control_button_trap",
+      "youtube_url": "https://youtube.com/shorts/9QIOZZc3u4U"
     }
   ]
 }
