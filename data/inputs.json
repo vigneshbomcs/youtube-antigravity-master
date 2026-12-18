@@ -3754,6 +3754,65 @@
       "completed_at": "2026-12-17T19:22:19.246770+00:00",
       "output_dir": "output/2026-12-17_illusion_of_control_button_trap",
       "youtube_url": "https://youtube.com/shorts/9QIOZZc3u4U"
+    },
+    {
+      "id": "item_064",
+      "mode": "auto_discover",
+      "format": "short",
+      "status": "completed",
+      "slug": "sunday_sleep_in_social_jetlag",
+      "topic": "Melatonin & Social Jetlag: Why Sleeping In On Sunday Ruins Your Monday",
+      "psych_principle": "Social Jetlag",
+      "title_variants": [
+        "Why Sleeping In On Sunday Ruins Your Monday",
+        "Melatonin & Social Jetlag Explained",
+        "The Real Reason Monday Mornings Hurt So Much"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You slept ten hours on Sunday... so why does Monday feel brutal?",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Years ago, your brain followed one steady clock. Darkness triggered melatonin, your sleep hormone... and morning light shut it off at the same hour daily.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Now, glowing screens delay melatonin at night. Then sleeping in three hours on Sunday tricks your brain into thinking you flew west for the weekend.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "By Monday's alarm, your melatonin hasn't dropped yet... so your body is still stuck in another time zone while you're already rushing to start your week.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Social Jetlag... the weekly exhaustion caused when your weekend sleep schedule drifts out of sync with your weekday clock.",
+          "definition_title": "SOCIAL JETLAG",
+          "definition_text": "A circadian mismatch caused by shifting your sleep hours on weekends, leaving your brain in a different time zone on Monday.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "To beat it, keep Sunday wake-ups within an hour and get morning sunlight fast. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "completed_at": "2026-12-18T15:29:47.735619+00:00",
+      "output_dir": "output/2026-12-18_sunday_sleep_in_social_jetlag",
+      "youtube_url": "https://youtube.com/shorts/bOMVHJSHMSQ"
     }
   ]
 }
