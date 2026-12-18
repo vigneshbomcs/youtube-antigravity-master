@@ -3813,6 +3813,65 @@
       "completed_at": "2026-12-18T15:29:47.735619+00:00",
       "output_dir": "output/2026-12-18_sunday_sleep_in_social_jetlag",
       "youtube_url": "https://youtube.com/shorts/bOMVHJSHMSQ"
+    },
+    {
+      "id": "item_065",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "survivorship_bias_bullet_holes",
+      "topic": "Survivorship Bias: Why Copying Winners Can Fool Your Brain",
+      "psych_principle": "Survivorship Bias",
+      "title_variants": [
+        "Why Bullet Holes Fooled WWII Engineers (Survivorship Bias)",
+        "The Hidden Trap Behind Copying Rich Dropouts",
+        "Why Your Brain Only Sees Winners and Misses the Trap"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Picture a hangar in World War Two... engineers staring at fighter planes covered in bullet holes.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Every wing and tail was full of holes... yet the engines barely had a scratch. Naturally, they planned to armor the wings.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Then a mathematician named Abraham Wald stopped them. He said... you're only looking at the planes that survived the flight home.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Planes hit in the engine never came back. Today, we do the exact same thing... copying lucky influencers while ignoring thousands who quit.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Survivorship Bias... a mental trap where your brain studies visible winners, and forgets the invisible graveyard of failures.",
+          "definition_title": "SURVIVORSHIP BIAS",
+          "definition_text": "Judging success by looking only at the winners who survived, while ignoring the silent failures.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Before taking anyone's shortcut, ask who isn't in the room. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-18T19:14:39.077597+00:00",
+      "output_dir": "output/2026-12-18_survivorship_bias_bullet_holes",
+      "youtube_url": "https://youtube.com/shorts/mDL_3kEIDDw"
     }
   ]
 }
