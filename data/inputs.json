@@ -3872,6 +3872,65 @@
       "completed_at": "2026-12-18T19:14:39.077597+00:00",
       "output_dir": "output/2026-12-18_survivorship_bias_bullet_holes",
       "youtube_url": "https://youtube.com/shorts/mDL_3kEIDDw"
+    },
+    {
+      "id": "item_066",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "endowment_effect_mug_experiment",
+      "topic": "The Endowment Effect: Why You Value Your Stuff Way More Than It's Worth",
+      "psych_principle": "The Endowment Effect",
+      "title_variants": [
+        "The Endowment Effect: Why You Refuse To Throw Away Old Stuff",
+        "Why Your Brain Thinks Your Junk Is Worth A Fortune",
+        "The Coffee Mug Experiment: Why You Overvalue Everything You Own"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "A professor walked into a college classroom and handed half the students a plain coffee mug for free...",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Two minutes later... he gave them a choice: 'If you want to sell your mug back to me, name your price.'",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "The students who owned the mugs demanded over seven dollars. But when he asked the students without mugs what they\u2019d pay to buy one... they offered less than three dollars.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "The mug didn't change at all. But the exact second something belongs to you... your brain irrationally doubles its worth. It\u2019s why you cling to old clothes in your closet you haven\u2019t worn in five years.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Endowment Effect... our tendency to place a higher value on objects simply because we own them.",
+          "definition_title": "THE ENDOWMENT EFFECT",
+          "definition_text": "A psychological bias where people overvalue items merely because they possess them.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "When decluttering, ask yourself: 'If I didn't own this right now, would I actually buy it?' Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-19T09:25:02.987796+00:00",
+      "output_dir": "output/2026-12-19_endowment_effect_mug_experiment",
+      "youtube_url": "https://youtube.com/shorts/u15ix00Afzw"
     }
   ]
 }
