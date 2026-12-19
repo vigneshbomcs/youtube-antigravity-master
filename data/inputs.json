@@ -3990,6 +3990,65 @@
       "completed_at": "2026-12-19T14:55:12.439741+00:00",
       "output_dir": "output/2026-12-19_zeigarnik_effect_open_tabs_mental_drain",
       "youtube_url": "https://youtube.com/shorts/0NNbA49Aiv4"
+    },
+    {
+      "id": "item_068",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "choice_blindness_photo_swap_study",
+      "topic": "Choice Blindness: Why You Defend Decisions You Never Actually Made",
+      "psych_principle": "Choice Blindness",
+      "title_variants": [
+        "Choice Blindness: Why You Defend Decisions You Never Made",
+        "The Magic Trick That Proves You Don't Know Your Own Mind",
+        "Why Your Brain Justifies Choices You Never Actually Picked"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "In 2005, a researcher handed shoppers two photos of strangers and asked: Which person looks more attractive?",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "You point to Photo A... The researcher picks it up, uses sleight-of-hand to secretly swap the cards, and hands you Photo B instead.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Then they ask a simple question: 'Why did you pick this face?'... Naturally, you should instantly catch the trick and say, 'Wait, that's not who I chose!'",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Except seventy percent of people never noticed the swap... In fact, they happily spent minutes explaining why they loved the hair and eyes of someone they originally rejected.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Choice Blindness... when your brain defends and justifies an outcome you never actually picked, convinced it was your plan all along.",
+          "definition_title": "CHOICE BLINDNESS",
+          "definition_text": "Failing to notice an unexpected switch in your choice, and fabricating reasons to justify it anyway.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "The next time you defend a strange purchase, ask yourself if you truly chose it. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-19T18:38:13.663150+00:00",
+      "output_dir": "output/2026-12-19_choice_blindness_photo_swap_study",
+      "youtube_url": "https://youtube.com/shorts/BPrRE7thUeA"
     }
   ]
 }
