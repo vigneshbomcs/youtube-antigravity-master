@@ -3931,6 +3931,65 @@
       "completed_at": "2026-12-19T09:25:02.987796+00:00",
       "output_dir": "output/2026-12-19_endowment_effect_mug_experiment",
       "youtube_url": "https://youtube.com/shorts/u15ix00Afzw"
+    },
+    {
+      "id": "item_067",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "zeigarnik_effect_open_tabs_mental_drain",
+      "topic": "The Zeigarnik Effect: Why Unfinished Tasks Haunt Your Brain",
+      "psych_principle": "The Zeigarnik Effect",
+      "title_variants": [
+        "The 1927 Waiter Trick That Explains Your Mental Burnout",
+        "Why Your Brain Can't Stop Thinking About Unfinished Tasks",
+        "The Zeigarnik Effect: Why Open Tabs Are Draining You"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "In 1927, a psychologist watched a waiter take dozens of complex dinner orders... without writing down a single word.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "He remembered every dish and custom request with flawless accuracy. But the second a customer paid their bill... she asked him what they ate.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "He drew a total blank. The moment an order was settled, his mind dumped it. But while a task stayed incomplete... his brain refused to let it go.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "This is why half-written emails and open browser tabs secretly drain you. Unfinished tasks trap your brain in an active mental loop... stealing your focus.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Zeigarnik Effect: your brain's natural instinct to stay fixated on unfinished tasks until you close the loop.",
+          "definition_title": "THE ZEIGARNIK EFFECT",
+          "definition_text": "The brain's tendency to obsess over incomplete tasks until they are finished or written down.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Write down your open tasks before bed. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-19T14:55:12.439741+00:00",
+      "output_dir": "output/2026-12-19_zeigarnik_effect_open_tabs_mental_drain",
+      "youtube_url": "https://youtube.com/shorts/0NNbA49Aiv4"
     }
   ]
 }
