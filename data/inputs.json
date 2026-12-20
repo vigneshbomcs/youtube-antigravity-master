@@ -4049,6 +4049,65 @@
       "completed_at": "2026-12-19T18:38:13.663150+00:00",
       "output_dir": "output/2026-12-19_choice_blindness_photo_swap_study",
       "youtube_url": "https://youtube.com/shorts/BPrRE7thUeA"
+    },
+    {
+      "id": "item_069",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "scarcity_effect_cookie_jar_study",
+      "topic": "The Scarcity Effect: Why Limited Things Feel Irresistible",
+      "psych_principle": "The Scarcity Effect",
+      "title_variants": [
+        "The Scarcity Effect: Why Fake Rarity Controls You",
+        "Why Two Cookies Taste Better Than Ten (The Scarcity Trap)",
+        "How 'Only 2 Left in Stock' Tricks Your Brain"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Researchers placed two glass jars filled with chocolate chip cookies on a table in front of hungry students...",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "One jar was packed with ten cookies... while the other held just two. But secretly, every single cookie came from the exact same box...",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Yet when participants tasted them... they insisted the cookies from the jar of two were fresher, crunchier, and worth double the price.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In ancient times, rare food meant survival... so your brain developed a blind spot, instantly confusing limited supply with superior quality.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Scarcity Effect... our hardwired mental reflex to place a much higher value on anything that seems hard to get.",
+          "definition_title": "THE SCARCITY EFFECT",
+          "definition_text": "A cognitive bias where people subconsciously value things more simply because they perceive them as rare or running out.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "When a digital sale says 'only 2 left'... ask yourself: would I still want this if the jar was full? Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-20T09:35:58.185424+00:00",
+      "output_dir": "output/2026-12-20_scarcity_effect_cookie_jar_study",
+      "youtube_url": "https://youtube.com/shorts/-uCmxjIAer8"
     }
   ]
 }
