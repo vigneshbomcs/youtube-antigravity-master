@@ -4108,6 +4108,65 @@
       "completed_at": "2026-12-20T09:35:58.185424+00:00",
       "output_dir": "output/2026-12-20_scarcity_effect_cookie_jar_study",
       "youtube_url": "https://youtube.com/shorts/-uCmxjIAer8"
+    },
+    {
+      "id": "item_070",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "inattentional_blindness_gorilla_study",
+      "topic": "Inattentional Blindness: Why Your Brain Misses What's Right In Front Of You",
+      "psych_principle": "Inattentional Blindness",
+      "title_variants": [
+        "The Invisible Gorilla Experiment: Why Your Brain Misses Reality",
+        "Why You Can Stare Right at Something and Still Miss It",
+        "Inattentional Blindness: How Your Brain Deletes Obvious Things"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "In 1999, Harvard researchers asked volunteers to watch a short video and count how many times players in white shirts passed a basketball.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Everyone leaned in close... carefully counting every single bounce and pass with intense focus.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Right in the middle of the game... an actor wearing a full gorilla suit walked directly onto the court, thumped his chest at the camera, and strolled away.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "When researchers asked if they saw anything unusual... over fifty percent of people said no. A literal gorilla walked across the screen, and their brain completely deleted it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Inattentional Blindness... the psychological glitch where your brain fails to notice obvious objects right in plain sight because your attention is dialed into something else.",
+          "definition_title": "INATTENTIONAL BLINDNESS",
+          "definition_text": "Failing to see fully visible objects because your visual attention is focused elsewhere.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "When you're hyper-focused on your screen, think about what real-world moments you're completely missing. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-20T15:11:04.996907+00:00",
+      "output_dir": "output/2026-12-20_inattentional_blindness_gorilla_study",
+      "youtube_url": "https://youtube.com/shorts/UYLDjcu1xqQ"
     }
   ]
 }
