@@ -4167,6 +4167,65 @@
       "completed_at": "2026-12-20T15:11:04.996907+00:00",
       "output_dir": "output/2026-12-20_inattentional_blindness_gorilla_study",
       "youtube_url": "https://youtube.com/shorts/UYLDjcu1xqQ"
+    },
+    {
+      "id": "item_071",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "asch_conformity_effect_line_experiment",
+      "topic": "The Asch Conformity Effect: Why Your Brain Agrees With the Crowd Even When They're Wrong",
+      "psych_principle": "The Asch Conformity Effect",
+      "title_variants": [
+        "Why Your Brain Agrees With the Crowd (Even When They're Wrong)",
+        "The Line Experiment: Why Smart People Conform",
+        "The Asch Conformity Effect Explained"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Imagine sitting in a quiet room with five strangers, shown three simple lines on a card.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Line B is unmistakably the longest... an answer so obvious even a child gets it right. You sit back, waiting your turn.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Suddenly, the first stranger confidently says Line C. The second agrees... then the third, and the fourth. Every single person chooses the obvious lie.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Now it's your turn. Your palms sweat... your eyes scream Line B, but seventy-five percent of people in this historic study knowingly agreed with the group.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Asch Conformity Effect... our brain's ancient fear of social isolation overpowering what our own senses see as absolute truth.",
+          "definition_title": "ASCH CONFORMITY EFFECT",
+          "definition_text": "The psychological pressure to align your judgment with a group, even when they are clearly mistaken.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "The crowd isn't always right... often, they're just afraid of looking foolish alone. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-20T18:35:34.446660+00:00",
+      "output_dir": "output/2026-12-20_asch_conformity_effect_line_experiment",
+      "youtube_url": "https://youtube.com/shorts/LxBrODGIiwU"
     }
   ]
 }
