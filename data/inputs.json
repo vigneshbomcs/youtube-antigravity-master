@@ -4285,6 +4285,65 @@
       "completed_at": "2026-12-21T10:41:39.148235+00:00",
       "output_dir": "output/2026-12-21_oxytocin_social_buffering_text_vs_voice",
       "youtube_url": "https://youtube.com/shorts/sQBpPBj6MAs"
+    },
+    {
+      "id": "item_073",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "illusion_of_transparency_hidden_nervousness",
+      "topic": "The Illusion of Transparency: Why Nobody Can Tell You're Nervous",
+      "psych_principle": "The Illusion of Transparency",
+      "title_variants": [
+        "Why Nobody Realizes You Are Nervous",
+        "The Illusion of Transparency: Your Panic Is Invisible",
+        "Why You Look Way Calmer Than You Actually Feel"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You are speaking in a meeting... and inside, your heart is hammering so loud you think everyone can hear it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Your palms sweat, your voice feels shaky, and you are convinced the whole room can see your panic.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Yet when you sit down and ask a coworker how bad it was... they casually tell you you looked completely relaxed.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In nineteen ninety-eight, Cornell researchers tested this with nervous speakers. Speakers believed their anxiety was painfully obvious... but listeners missed almost all of it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Illusion of Transparency... our natural tendency to overestimate how clearly other people can see our inner emotions.",
+          "definition_title": "THE ILLUSION OF TRANSPARENCY",
+          "definition_text": "The cognitive bias where you assume others can easily read your internal feelings and stress.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Whenever you feel terrified speaking up, remember... your panic is almost totally invisible. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-21T18:26:34.323358+00:00",
+      "output_dir": "output/2026-12-21_illusion_of_transparency_hidden_nervousness",
+      "youtube_url": "https://youtube.com/shorts/nsww4mItnKE"
     }
   ]
 }
