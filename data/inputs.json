@@ -4226,6 +4226,65 @@
       "completed_at": "2026-12-20T18:35:34.446660+00:00",
       "output_dir": "output/2026-12-20_asch_conformity_effect_line_experiment",
       "youtube_url": "https://youtube.com/shorts/LxBrODGIiwU"
+    },
+    {
+      "id": "item_072",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "oxytocin_social_buffering_text_vs_voice",
+      "topic": "Oxytocin & Social Buffering: Why Texting All Day Still Leaves You Lonely (Older Days vs. Today)",
+      "psych_principle": "Social Buffering",
+      "title_variants": [
+        "Why Texting All Day Still Leaves You Lonely (Oxytocin)",
+        "Older Days vs. Today: Why Screens Can't Trigger Oxytocin",
+        "The Hidden Reason Voice Calls Beat Texts (Social Buffering)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You text twenty people all day... yet at night, you still feel weirdly lonely.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In the older days, staying close meant sitting near someone... hearing their tone, watching their face, and feeling their warmth.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Scientists once stressed out kids and let them reach their moms... either in person, by phone, or over text.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Hearing her voice flooded their brains with oxytocin and calmed them fast... while the texters got zero oxytocin, just like being alone.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Social Buffering... real voices trigger oxytocin to physically lower stress, while silent texts cannot. Tonight, call one friend instead of sending ten texts.",
+          "definition_title": "SOCIAL BUFFERING",
+          "definition_text": "Your brain needs real voices or touch\u2014not flat text\u2014to release calming oxytocin.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-21T10:41:39.148235+00:00",
+      "output_dir": "output/2026-12-21_oxytocin_social_buffering_text_vs_voice",
+      "youtube_url": "https://youtube.com/shorts/sQBpPBj6MAs"
     }
   ]
 }
