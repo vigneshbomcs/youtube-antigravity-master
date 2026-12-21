@@ -4344,6 +4344,65 @@
       "completed_at": "2026-12-21T18:26:34.323358+00:00",
       "output_dir": "output/2026-12-21_illusion_of_transparency_hidden_nervousness",
       "youtube_url": "https://youtube.com/shorts/nsww4mItnKE"
+    },
+    {
+      "id": "item_074",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "paradox_of_choice_jam_study",
+      "topic": "The Paradox of Choice: Why Endless Options Freeze Your Brain (Older Days vs. Today)",
+      "psych_principle": "The Paradox of Choice",
+      "title_variants": [
+        "Why Endless Options Freeze Your Brain (The Jam Study)",
+        "The Paradox of Choice: Why More Freedom Makes You Less Happy",
+        "Why You Scroll Netflix for 20 Minutes Without Watching Anything"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You open a streaming app to relax... and twenty minutes later, you still haven't pressed play.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In older days, you had three TV channels or one local menu... you picked fast, and honestly, you enjoyed it more.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Psychologists tested this in a grocery store... setting up one jam table with twenty-four flavors, and another with just six.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "More people stopped at the huge display... yet shoppers at the six-jam table were ten times more likely to actually buy.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Paradox of Choice... when too many options overload your brain, stall your decision, and make you second-guess whatever you pick.",
+          "definition_title": "THE PARADOX OF CHOICE",
+          "definition_text": "Too many options overload your brain, stall decisions, and lower satisfaction.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Give yourself just three choices tonight and decide in ten seconds. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-21T22:19:25.695330+00:00",
+      "output_dir": "output/2026-12-21_paradox_of_choice_jam_study",
+      "youtube_url": "https://youtube.com/shorts/QCMmuYOts3c"
     }
   ]
 }
