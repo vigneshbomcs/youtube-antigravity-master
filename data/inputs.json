@@ -4403,6 +4403,65 @@
       "completed_at": "2026-12-21T22:19:25.695330+00:00",
       "output_dir": "output/2026-12-21_paradox_of_choice_jam_study",
       "youtube_url": "https://youtube.com/shorts/QCMmuYOts3c"
+    },
+    {
+      "id": "item_075",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "dunning_kruger_effect_lemon_juice_robber",
+      "topic": "The Dunning-Kruger Effect: Why the Least Skilled People Are the Most Confident",
+      "psych_principle": "Dunning-Kruger Effect",
+      "title_variants": [
+        "Why Incompetent People Think They're Geniuses (The Lemon Juice Robber)",
+        "The Dunning-Kruger Effect: Why Fools Are Always Confident",
+        "Why Beginners Think They Know Everything (The Lemon Juice Study)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "In 1995, a man walked into two banks in broad daylight, smiling right at the security cameras without wearing a mask.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "When police arrested him that evening, he stared at the footage in total shock and whispered... 'But I wore the juice.'",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "He genuinely believed rubbing lemon juice on his skin made him invisible to cameras... just like secret invisible ink on paper.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "When psychologists investigated his blind confidence, they discovered something wild... beginners are almost always the most confident people in the room.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Dunning-Kruger Effect. It proves that when someone knows very little about a topic, their brain lacks the exact knowledge needed to realize how bad they actually are.",
+          "definition_title": "DUNNING-KRUGER EFFECT",
+          "definition_text": "A cognitive bias where people with low ability in a task vastly overestimate their competence.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "So the next time an internet stranger claims to be an expert in ten seconds, you'll know why. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-22T10:26:18.330863+00:00",
+      "output_dir": "output/2026-12-22_dunning_kruger_effect_lemon_juice_robber",
+      "youtube_url": "https://youtube.com/shorts/w1TVGJyhPoE"
     }
   ]
 }
