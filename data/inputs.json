@@ -4521,6 +4521,65 @@
       "completed_at": "2026-12-22T16:40:43.037082+00:00",
       "output_dir": "output/2026-12-22_negativity_bias_adrenaline_threat",
       "youtube_url": "https://youtube.com/shorts/5set5SuE3Jo"
+    },
+    {
+      "id": "item_077",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "hedonic_treadmill_lottery_baseline",
+      "topic": "The Hedonic Treadmill: Why New Upgrades Stop Making You Happy (Older Days vs. Today)",
+      "psych_principle": "The Hedonic Treadmill (Hedonic Adaptation)",
+      "title_variants": [
+        "Why Winning the Lottery Doesn't Keep You Happy",
+        "The Hedonic Treadmill: Why Every New Upgrade Gets Boring Fast",
+        "Why Your Brain Resets Happiness (1978 Lottery Study)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Imagine winning the lottery today... and feeling completely ordinary six months later.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In 1978, psychologists tracked major lottery winners... asking them to rate their overall happiness and simple daily pleasures.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "The twist shocked everyone... months later, winners weren't much happier than average, and small joys like chatting with friends actually felt duller.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In older days, big rewards were rare... Today, constant upgrades and endless feeds raise your comfort bar fast, keeping you chasing the next thing.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Hedonic Treadmill... your brain quickly adapts to new wins and snaps your happiness back to its old baseline.",
+          "definition_title": "THE HEDONIC TREADMILL",
+          "definition_text": "Your brain quickly adapts to new upgrades and returns your happiness to its usual baseline.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Pause to enjoy what you already have today... and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-22T20:37:13.600820+00:00",
+      "output_dir": "output/2026-12-22_hedonic_treadmill_lottery_baseline",
+      "youtube_url": "https://youtube.com/shorts/5OuroN_QbZo"
     }
   ]
 }
