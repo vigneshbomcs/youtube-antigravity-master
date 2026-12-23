@@ -4580,6 +4580,65 @@
       "completed_at": "2026-12-22T20:37:13.600820+00:00",
       "output_dir": "output/2026-12-22_hedonic_treadmill_lottery_baseline",
       "youtube_url": "https://youtube.com/shorts/5OuroN_QbZo"
+    },
+    {
+      "id": "item_078",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "sociometer_theory_unread_text_panic",
+      "topic": "Human Hormones (Older Days vs. Today) & Real-World Psychological Terms",
+      "psych_principle": "Sociometer Theory",
+      "title_variants": [
+        "Why an Unread Text Triggers Physical Panic",
+        "The Ancient Reason You Hate Being Left on Read",
+        "Why Social Rejection Feels Like Physical Danger"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You send a text, see 'Read'... and then silence. Minutes later, your heart speeds up and your stomach tightens.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Why does a simple unread message trigger actual physical panic?",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Thousands of years ago, being ignored by your tribe meant exile... and exile meant death. Your brain evolved to flood your body with stress hormones at the first hint of exclusion.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "The problem? Your ancient alarm system cannot tell the difference between being abandoned in the wild... and being left on read.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Sociometer Theory... an evolutionary mechanism where your brain uses anxiety as a gauge to track your social acceptance.",
+          "definition_title": "SOCIOMETER THEORY",
+          "definition_text": "An evolutionary theory that self-esteem acts as a gauge monitoring social acceptance and triggering threat alarms when rejected.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time an unread text spikes your stress, remind yourself: you are safe. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-23T10:09:59.629191+00:00",
+      "output_dir": "output/2026-12-23_sociometer_theory_unread_text_panic",
+      "youtube_url": "https://youtube.com/shorts/CvKQks5Cjko"
     }
   ]
 }
