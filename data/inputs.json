@@ -4639,6 +4639,65 @@
       "completed_at": "2026-12-23T10:09:59.629191+00:00",
       "output_dir": "output/2026-12-23_sociometer_theory_unread_text_panic",
       "youtube_url": "https://youtube.com/shorts/CvKQks5Cjko"
+    },
+    {
+      "id": "item_079",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "winner_effect_testosterone_momentum",
+      "topic": "Testosterone & Confidence: Why One Tiny Morning Win Changes Your Whole Day (Older Days vs. Today)",
+      "psych_principle": "The Winner Effect",
+      "title_variants": [
+        "Why One Tiny Morning Win Makes You Unstoppable",
+        "The Winner Effect: How Confidence Is Chemical",
+        "Why Fake Digital Wins Drain Your Real-Life Drive"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "One morning in London, a trader catches an early win... and suddenly outperforms the whole floor.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Cambridge researchers tracked London traders for eight days... and found that higher morning testosterone led to much bigger profits by afternoon.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Winning actually shifts your brain chemistry... surging testosterone and dopamine, sharpening your focus, and raising your odds on the next round.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In older days, one small win fueled survival momentum... Today, fake wins like likes or comment fights hijack that surge for nothing.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Winner Effect... a biological loop where each small victory boosts your hormones, making your next win far more likely.",
+          "definition_title": "THE WINNER EFFECT",
+          "definition_text": "Each small win boosts testosterone and dopamine, making the next win more likely.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "So start your morning with one tiny real win... and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-23T16:15:18.882909+00:00",
+      "output_dir": "output/2026-12-23_winner_effect_testosterone_momentum",
+      "youtube_url": "https://youtube.com/shorts/Rgnc-l1CxCg"
     }
   ]
 }
