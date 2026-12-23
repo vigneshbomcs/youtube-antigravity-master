@@ -4698,6 +4698,65 @@
       "completed_at": "2026-12-23T16:15:18.882909+00:00",
       "output_dir": "output/2026-12-23_winner_effect_testosterone_momentum",
       "youtube_url": "https://youtube.com/shorts/Rgnc-l1CxCg"
+    },
+    {
+      "id": "item_080",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "intermittent_reinforcement_dopamine_scroll",
+      "topic": "Intermittent Reinforcement & Dopamine: Why Unpredictable Feeds Hook Your Brain (Older Days vs. Today)",
+      "psych_principle": "Intermittent Reinforcement (Variable Ratio Schedule)",
+      "title_variants": [
+        "Why You Keep Refreshing Your Phone Even When Nothing Is There",
+        "The Ancient Dopamine Trap Behind Pull-to-Refresh Feeds",
+        "Why 'Maybe' Hooks Your Brain Harder Than Guaranteed Rewards"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You refresh your feed... nothing new. Five seconds later, your thumb pulls again.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "You aren't even enjoying it... so why does random scrolling hook your brain harder than something reliably good?",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Psychologist B.F. Skinner tested this with two groups of rats. Rats given food every press stayed calm. Rats given food randomly... pressed the lever obsessively.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In the ancient wild, finding food was a gamble... so dopamine evolved to spike hardest on 'maybe.' Apps hijack that loop\u2014so turn off random alerts.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Intermittent Reinforcement... when unpredictable rewards spike dopamine more than guaranteed ones, trapping you in checking loops.",
+          "definition_title": "INTERMITTENT REINFORCEMENT",
+          "definition_text": "Unpredictable rewards trigger bigger dopamine spikes than reliable ones, keeping you hooked.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Batch your checks to break the spell. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-23T20:03:40.917002+00:00",
+      "output_dir": "output/2026-12-23_intermittent_reinforcement_dopamine_scroll",
+      "youtube_url": "https://youtube.com/shorts/wzVxrFf3_Hg"
     }
   ]
 }
