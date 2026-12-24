@@ -4823,54 +4823,6 @@
       "format": "short"
     },
     {
-      "slug": "spotlight_effect_nobody_judging",
-      "topic": "The Spotlight Effect: Why Nobody Notices Your Mistakes as Much as You Think",
-      "status": "queued",
-      "discovery_parameters": {
-        "topic_pillars": [
-          "Modern Burnout & Dopamine Traps",
-          "Everyday Cognitive Biases & Mind Tricks",
-          "Late-Night Sleep & Brain Science",
-          "Silent Social & Cinema Psychology"
-        ]
-      },
-      "id": "item_085",
-      "mode": "auto_discover",
-      "format": "short"
-    },
-    {
-      "slug": "zeigarnik_effect_unfinished_2am",
-      "topic": "The Zeigarnik Effect: Why Your Brain Obsesses Over Unfinished Things at Night",
-      "status": "queued",
-      "discovery_parameters": {
-        "topic_pillars": [
-          "Modern Burnout & Dopamine Traps",
-          "Everyday Cognitive Biases & Mind Tricks",
-          "Late-Night Sleep & Brain Science",
-          "Silent Social & Cinema Psychology"
-        ]
-      },
-      "id": "item_086",
-      "mode": "auto_discover",
-      "format": "short"
-    },
-    {
-      "slug": "pratfall_effect_flaws_likeable",
-      "topic": "The Pratfall Effect: Why Making Small Mistakes Actually Makes People Like You More",
-      "status": "queued",
-      "discovery_parameters": {
-        "topic_pillars": [
-          "Modern Burnout & Dopamine Traps",
-          "Everyday Cognitive Biases & Mind Tricks",
-          "Late-Night Sleep & Brain Science",
-          "Silent Social & Cinema Psychology"
-        ]
-      },
-      "id": "item_087",
-      "mode": "auto_discover",
-      "format": "short"
-    },
-    {
       "slug": "why_time_feels_faster_after_20",
       "topic": "Why Time Feels Faster Every Year After Age 20 (Novelty & Memory Compression)",
       "status": "queued",
@@ -4882,7 +4834,7 @@
           "Silent Social & Cinema Psychology"
         ]
       },
-      "id": "item_088",
+      "id": "item_085",
       "mode": "auto_discover",
       "format": "short"
     },
@@ -4898,7 +4850,7 @@
           "Silent Social & Cinema Psychology"
         ]
       },
-      "id": "item_089",
+      "id": "item_086",
       "mode": "auto_discover",
       "format": "short"
     },
@@ -4914,7 +4866,7 @@
           "Silent Social & Cinema Psychology"
         ]
       },
-      "id": "item_090",
+      "id": "item_087",
       "mode": "auto_discover",
       "format": "short"
     },
@@ -4930,7 +4882,7 @@
           "Silent Social & Cinema Psychology"
         ]
       },
-      "id": "item_091",
+      "id": "item_088",
       "mode": "auto_discover",
       "format": "short"
     },
@@ -4946,7 +4898,7 @@
           "Silent Social & Cinema Psychology"
         ]
       },
-      "id": "item_092",
+      "id": "item_089",
       "mode": "auto_discover",
       "format": "short"
     },
@@ -4962,7 +4914,7 @@
           "Silent Social & Cinema Psychology"
         ]
       },
-      "id": "item_093",
+      "id": "item_090",
       "mode": "auto_discover",
       "format": "short"
     },
@@ -4978,13 +4930,13 @@
           "Silent Social & Cinema Psychology"
         ]
       },
-      "id": "item_094",
+      "id": "item_091",
       "mode": "auto_discover",
       "format": "short"
     },
     {
       "slug": "why_sad_movie_endings_stay_longer",
-      "topic": "Why Sad Movie Endings Stay in Your Brain Longer Than Happy Ones (Zeigarnik & Catharsis)",
+      "topic": "Why Sad Movie Endings Stay in Your Brain Longer Than Happy Ones (Emotional Catharsis & Prolactin)",
       "status": "queued",
       "discovery_parameters": {
         "topic_pillars": [
@@ -4994,7 +4946,7 @@
           "Silent Social & Cinema Psychology"
         ]
       },
-      "id": "item_095",
+      "id": "item_092",
       "mode": "auto_discover",
       "format": "short"
     },
@@ -5010,7 +4962,7 @@
           "Silent Social & Cinema Psychology"
         ]
       },
-      "id": "item_096",
+      "id": "item_093",
       "mode": "auto_discover",
       "format": "short"
     }
