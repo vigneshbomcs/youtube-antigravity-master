@@ -5083,6 +5083,65 @@
       "completed_at": "2026-12-24T16:19:07.544335+00:00",
       "output_dir": "output/2026-12-24_decision_fatigue_steve_jobs_turtleneck",
       "youtube_url": "https://youtube.com/shorts/hb59HRPrOdo"
+    },
+    {
+      "id": "item_083",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "contrast_effect_social_comparison",
+      "topic": "The Contrast Effect: Why Scrolling Makes Your Normal Life Feel Worse (Older Days vs. Today)",
+      "psych_principle": "The Contrast Effect",
+      "title_variants": [
+        "Why 5 Minutes of Scrolling Ruins Your Mood",
+        "The Contrast Effect: Why Your Life Suddenly Feels Boring",
+        "Why Your Brain Compares You To Highlight Reels"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You check the mirror... and feel pretty good about your life.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Then you scroll your phone for five minutes. Ten luxury vacations and filtered faces later... suddenly your own life feels boring.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Here is why. In a classic test, people put one hand in ice water, one in hot water... then both into lukewarm water.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "The same water felt hot to one hand and freezing to the other. In older days, you compared yourself to one small village... not millions of highlight reels.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Contrast Effect... your brain rates your reality based on whatever it just saw. So protect what you feed it first.",
+          "definition_title": "THE CONTRAST EFFECT",
+          "definition_text": "Your brain judges how good something is by comparing it to what came right before.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Don't let someone else's highlight reel shrink your happiness. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-24T20:06:51.488131+00:00",
+      "output_dir": "output/2026-12-24_contrast_effect_social_comparison",
+      "youtube_url": "https://youtube.com/shorts/wvs_SH137C8"
     }
   ]
 }
