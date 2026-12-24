@@ -115,7 +115,7 @@
         {
           "id": "trap",
           "phase": "THE REAL-WORLD TRAP",
-          "narration": "This is why buying things or hitting numbers never brings permanent happiness—your brain expects the next chase to survive.",
+          "narration": "This is why buying things or hitting numbers never brings permanent happiness\u2014your brain expects the next chase to survive.",
           "highlight_color": "#FF3366"
         },
         {
@@ -355,7 +355,7 @@
         {
           "id": "fact_3",
           "phase": "03 // RECEPTOR FATIGUE",
-          "narration": "When your brain expects instant novelty every three seconds, normal life—like reading, training, or working—literally registers as painful boredom.",
+          "narration": "When your brain expects instant novelty every three seconds, normal life\u2014like reading, training, or working\u2014literally registers as painful boredom.",
           "highlight_color": "#FF3366"
         },
         {
@@ -481,7 +481,7 @@
         {
           "id": "fact_3",
           "phase": "03 // STUCK CORTISOL",
-          "narration": "Because your stress never shuts off, nighttime cortisol stays elevated—blocking deep sleep, spiking evening cravings, and storing stubborn fat around your waist.",
+          "narration": "Because your stress never shuts off, nighttime cortisol stays elevated\u2014blocking deep sleep, spiking evening cravings, and storing stubborn fat around your waist.",
           "highlight_color": "#FF3366"
         },
         {
@@ -541,7 +541,7 @@
         {
           "id": "study",
           "phase": "01 // THE THEATER TEST",
-          "narration": "In a classic study, people who paid full price for season theater tickets forced themselves to attend far more bad shows than people given a discount—just to avoid feeling wasteful.",
+          "narration": "In a classic study, people who paid full price for season theater tickets forced themselves to attend far more bad shows than people given a discount\u2014just to avoid feeling wasteful.",
           "highlight_color": "#CCFF00"
         },
         {
@@ -716,13 +716,13 @@
         {
           "id": "fact_2",
           "phase": "TWIST",
-          "narration": "Your ancient brain evolved to release oxytocin—the bonding hormone—only when physical, sensory cues were present, like a warm hug or prolonged eye contact.",
+          "narration": "Your ancient brain evolved to release oxytocin\u2014the bonding hormone\u2014only when physical, sensory cues were present, like a warm hug or prolonged eye contact.",
           "highlight_color": "#FFD646"
         },
         {
           "id": "fact_3",
           "phase": "INSIGHT",
-          "narration": "When you text instead of meeting, your brain gets the illusion of social contact without the chemical reward. It’s like eating pure sugar when your body is starving for protein.",
+          "narration": "When you text instead of meeting, your brain gets the illusion of social contact without the chemical reward. It\u2019s like eating pure sugar when your body is starving for protein.",
           "highlight_color": "#FFD646"
         },
         {
@@ -945,7 +945,7 @@
         {
           "id": "fact_1",
           "phase": "BUILDUP",
-          "narration": "Back then, dopamine—your brain's motivation chemical—was earned slowly... You got it from a long walk, a shared meal, or finishing real work.",
+          "narration": "Back then, dopamine\u2014your brain's motivation chemical\u2014was earned slowly... You got it from a long walk, a shared meal, or finishing real work.",
           "highlight_color": "#FFD646"
         },
         {
@@ -1063,7 +1063,7 @@
         {
           "id": "fact_1",
           "phase": "BUILDUP",
-          "narration": "Back in the day, our ancestors' stress hormones like cortisol only spiked when a literal physical threat showed up—like a predator in the bushes.",
+          "narration": "Back in the day, our ancestors' stress hormones like cortisol only spiked when a literal physical threat showed up\u2014like a predator in the bushes.",
           "highlight_color": "#FFD646"
         },
         {
@@ -1075,7 +1075,7 @@
         {
           "id": "fact_3",
           "phase": "INSIGHT",
-          "narration": "When humans are crammed into a hyper-dense, overstimulating environment—even a digital one—our biology breaks down, leading to total social and mental exhaustion.",
+          "narration": "When humans are crammed into a hyper-dense, overstimulating environment\u2014even a digital one\u2014our biology breaks down, leading to total social and mental exhaustion.",
           "highlight_color": "#FFD646"
         },
         {
@@ -1234,7 +1234,7 @@
         {
           "id": "hook",
           "phase": "STORY",
-          "narration": "Ten thousand years ago... you’re walking through a pitch-black forest, and a wild predator rustles in the bushes right next to you.",
+          "narration": "Ten thousand years ago... you\u2019re walking through a pitch-black forest, and a wild predator rustles in the bushes right next to you.",
           "highlight_color": "#FFD646"
         },
         {
@@ -1246,7 +1246,7 @@
         {
           "id": "fact_2",
           "phase": "TWIST",
-          "narration": "Back then, that hormone spike saved your life... But fast forward to today... you’re sitting quietly on your couch, and your phone buzzes with an angry text message.",
+          "narration": "Back then, that hormone spike saved your life... But fast forward to today... you\u2019re sitting quietly on your couch, and your phone buzzes with an angry text message.",
           "highlight_color": "#FFD646"
         },
         {
@@ -1436,7 +1436,7 @@
         {
           "id": "fix",
           "phase": "DEFINITION",
-          "narration": "This is called the Bystander Effect—the more people watching, the less likely anyone is to step up. To break it, point to one person and say, 'You, call for help.'",
+          "narration": "This is called the Bystander Effect\u2014the more people watching, the less likely anyone is to step up. To break it, point to one person and say, 'You, call for help.'",
           "definition_title": "THE BYSTANDER EFFECT",
           "definition_text": "Having more people around makes each person feel less responsible to act.",
           "highlight_color": "#FFD646"
@@ -1471,13 +1471,13 @@
         {
           "id": "hook",
           "phase": "STORY",
-          "narration": "It’s 11:30 PM. You ate a full dinner hours ago... yet you’re staring into the fridge, craving snacks.",
+          "narration": "It\u2019s 11:30 PM. You ate a full dinner hours ago... yet you\u2019re staring into the fridge, craving snacks.",
           "highlight_color": "#FFD646"
         },
         {
           "id": "fact_1",
           "phase": "BUILDUP",
-          "narration": "Your stomach isn’t empty. Your brain just rang a hormone called ghrelin... your body’s built-in hunger clock.",
+          "narration": "Your stomach isn\u2019t empty. Your brain just rang a hormone called ghrelin... your body\u2019s built-in hunger clock.",
           "highlight_color": "#FFD646"
         },
         {
@@ -1489,7 +1489,7 @@
         {
           "id": "fact_3",
           "phase": "INSIGHT",
-          "narration": "Worse... if you snack while scrolling at 11, your brain memorizes it. Tomorrow night, it pumps ghrelin at that exact minute—even when full.",
+          "narration": "Worse... if you snack while scrolling at 11, your brain memorizes it. Tomorrow night, it pumps ghrelin at that exact minute\u2014even when full.",
           "highlight_color": "#FFD646"
         },
         {
@@ -1503,7 +1503,7 @@
         {
           "id": "cta",
           "phase": "DOPAMINE & DIGITAL",
-          "narration": "Midnight cravings aren’t starvation—they’re just a trained clock. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "narration": "Midnight cravings aren\u2019t starvation\u2014they\u2019re just a trained clock. Follow Dopamine and Digital for tomorrow's brain secret.",
           "highlight_color": "#FFD646"
         }
       ],
@@ -1542,7 +1542,7 @@
         {
           "id": "fact_2",
           "phase": "TWIST",
-          "narration": "In a famous 1960 test, people were given three numbers—two, four, six—and asked to find the rule. Almost nobody tested numbers that could prove their first guess wrong.",
+          "narration": "In a famous 1960 test, people were given three numbers\u2014two, four, six\u2014and asked to find the rule. Almost nobody tested numbers that could prove their first guess wrong.",
           "highlight_color": "#FFD646"
         },
         {
@@ -1778,19 +1778,19 @@
         {
           "id": "fact_2",
           "phase": "TWIST",
-          "narration": "We do the exact same thing with bad meals, unused subscriptions, and dead-end habits—trying to protect effort that's already gone.",
+          "narration": "We do the exact same thing with bad meals, unused subscriptions, and dead-end habits\u2014trying to protect effort that's already gone.",
           "highlight_color": "#FFD646"
         },
         {
           "id": "fact_3",
           "phase": "INSIGHT",
-          "narration": "Researchers Hal Arkes and Catherine Blumer found that people who paid full price for theater tickets sat through more shows—just to avoid feeling like they wasted cash.",
+          "narration": "Researchers Hal Arkes and Catherine Blumer found that people who paid full price for theater tickets sat through more shows\u2014just to avoid feeling like they wasted cash.",
           "highlight_color": "#FFD646"
         },
         {
           "id": "fix",
           "phase": "DEFINITION",
-          "narration": "This is called the Sunk Cost Fallacy—sticking with something draining today just because you already invested time or money in the past.",
+          "narration": "This is called the Sunk Cost Fallacy\u2014sticking with something draining today just because you already invested time or money in the past.",
           "definition_title": "SUNK COST FALLACY",
           "definition_text": "Continuing something unrewarding just because you already spent time, money, or effort on it.",
           "highlight_color": "#FFD646"
@@ -1949,7 +1949,7 @@
         {
           "id": "fact_1",
           "phase": "BUILDUP",
-          "narration": "A century ago, evenings had a natural fade... As firelight dimmed, the brain steadily released GABA—a chemical neurotransmitter that acts like an emergency brake pedal on active brain cells.",
+          "narration": "A century ago, evenings had a natural fade... As firelight dimmed, the brain steadily released GABA\u2014a chemical neurotransmitter that acts like an emergency brake pedal on active brain cells.",
           "highlight_color": "#FFD646"
         },
         {
@@ -2314,13 +2314,13 @@
         {
           "id": "fact_3",
           "phase": "INSIGHT",
-          "narration": "Perfection feels distant and intimidating... while one tiny slip makes you feel human. One catch though—it only boosts your charm if you already know your stuff.",
+          "narration": "Perfection feels distant and intimidating... while one tiny slip makes you feel human. One catch though\u2014it only boosts your charm if you already know your stuff.",
           "highlight_color": "#FFD646"
         },
         {
           "id": "fix",
           "phase": "DEFINITION",
-          "narration": "This is called The Pratfall Effect... when a small mistake makes a capable person more likable. So stop chasing perfection—own your skills, and laugh off small slips.",
+          "narration": "This is called The Pratfall Effect... when a small mistake makes a capable person more likable. So stop chasing perfection\u2014own your skills, and laugh off small slips.",
           "definition_title": "THE PRATFALL EFFECT",
           "definition_text": "Small, honest mistakes make skilled people seem warmer and more likable.",
           "highlight_color": "#FFD646"
@@ -3193,7 +3193,7 @@
         {
           "id": "fact_2",
           "phase": "TWIST",
-          "narration": "But today, your brain treats mounting bills, unread emails, and overdue tasks the exact same way—burying its head in the digital sand.",
+          "narration": "But today, your brain treats mounting bills, unread emails, and overdue tasks the exact same way\u2014burying its head in the digital sand.",
           "highlight_color": "#FFD646"
         },
         {
@@ -3500,7 +3500,7 @@
         {
           "id": "fix",
           "phase": "DEFINITION",
-          "narration": "This is called the Region-Beta Paradox—when mildly bad situations last longer than terrible ones because they never hurt enough to force a change.",
+          "narration": "This is called the Region-Beta Paradox\u2014when mildly bad situations last longer than terrible ones because they never hurt enough to force a change.",
           "definition_title": "REGION-BETA PARADOX",
           "definition_text": "Mildly bad situations often last longer than terrible ones because they never hurt enough to force a change.",
           "highlight_color": "#FFD646"
@@ -3901,13 +3901,13 @@
         {
           "id": "fact_2",
           "phase": "TWIST",
-          "narration": "The students who owned the mugs demanded over seven dollars. But when he asked the students without mugs what they’d pay to buy one... they offered less than three dollars.",
+          "narration": "The students who owned the mugs demanded over seven dollars. But when he asked the students without mugs what they\u2019d pay to buy one... they offered less than three dollars.",
           "highlight_color": "#FFD646"
         },
         {
           "id": "fact_3",
           "phase": "INSIGHT",
-          "narration": "The mug didn't change at all. But the exact second something belongs to you... your brain irrationally doubles its worth. It’s why you cling to old clothes in your closet you haven’t worn in five years.",
+          "narration": "The mug didn't change at all. But the exact second something belongs to you... your brain irrationally doubles its worth. It\u2019s why you cling to old clothes in your closet you haven\u2019t worn in five years.",
           "highlight_color": "#FFD646"
         },
         {
@@ -4269,7 +4269,7 @@
           "phase": "DEFINITION",
           "narration": "This is called Social Buffering... real voices trigger oxytocin to physically lower stress, while silent texts cannot. Tonight, call one friend instead of sending ten texts.",
           "definition_title": "SOCIAL BUFFERING",
-          "definition_text": "Your brain needs real voices or touch—not flat text—to release calming oxytocin.",
+          "definition_text": "Your brain needs real voices or touch\u2014not flat text\u2014to release calming oxytocin.",
           "highlight_color": "#FFD646"
         },
         {
@@ -4511,7 +4511,7 @@
         {
           "id": "cta",
           "phase": "DOPAMINE & DIGITAL",
-          "narration": "Next time one bad moment ruins your day... remind yourself it’s just ancient survival code misfiring. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "narration": "Next time one bad moment ruins your day... remind yourself it\u2019s just ancient survival code misfiring. Follow Dopamine and Digital for tomorrow's brain secret.",
           "highlight_color": "#FFD646"
         }
       ],
@@ -4733,7 +4733,7 @@
         {
           "id": "fact_3",
           "phase": "INSIGHT",
-          "narration": "In the ancient wild, finding food was a gamble... so dopamine evolved to spike hardest on 'maybe.' Apps hijack that loop—so turn off random alerts.",
+          "narration": "In the ancient wild, finding food was a gamble... so dopamine evolved to spike hardest on 'maybe.' Apps hijack that loop\u2014so turn off random alerts.",
           "highlight_color": "#FFD646"
         },
         {
@@ -4965,6 +4965,65 @@
       "id": "item_093",
       "mode": "auto_discover",
       "format": "short"
+    },
+    {
+      "id": "item_081",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "cortisol_evolutionary_mismatch_stress",
+      "topic": "Cortisol & Evolutionary Mismatch: Why One Text Keeps Your Body In Fight-or-Flight (Older Days vs. Today)",
+      "psych_principle": "Evolutionary Mismatch (Cortisol & HPA Axis)",
+      "title_variants": [
+        "Why One Short Text Makes Your Heart Race All Night",
+        "The Hidden Reason Sitting At A Desk Exhausts Your Brain",
+        "Cortisol Mismatch: Why Ancient Stress Traps Modern Brains"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "It's ten at night... you're safe in bed, yet your chest tightens over one text: 'Can we talk tomorrow?'",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Thousands of years ago, that jolt meant real danger... your brain released cortisol to flood your muscles with instant energy.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Back then, you ran or fought until it ended... burning off that hormone so your body could finally rest.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Today, a simple notification pulls that same ancient alarm... except you stay seated, trapping unused stress chemicals inside your blood for hours.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Evolutionary Mismatch... when stone-age survival hormones like cortisol get triggered by modern screens with no physical escape.",
+          "definition_title": "EVOLUTIONARY MISMATCH",
+          "definition_text": "Ancient survival hormones triggered by modern threats with no physical release.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time you feel wired, walk briskly for five minutes to clear it... and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-24T10:28:34.304206+00:00",
+      "output_dir": "output/2026-12-24_cortisol_evolutionary_mismatch_stress",
+      "youtube_url": "https://youtube.com/shorts/sGIZYm58znE"
     }
   ]
 }
