@@ -13,6 +13,11 @@ on:
         type: string
         required: false
         default: ""
+      delete_old_video_id:
+        description: "Optional old YouTube video ID to delete after new upload succeeds"
+        type: string
+        required: false
+        default: ""
       privacy:
         description: "YouTube privacy status"
         type: choice
@@ -60,6 +65,7 @@ jobs:
           EPISODE_ID: ${{ github.event.inputs.episode || 'ep8' }}
           GDRIVE_CLIPS_URL: ${{ github.event.inputs.gdrive_clips_url || '' }}
           PRIVACY_STATUS: ${{ github.event.inputs.privacy || 'public' }}
+          DELETE_OLD_VIDEO_ID: ${{ github.event.inputs.delete_old_video_id || '' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
