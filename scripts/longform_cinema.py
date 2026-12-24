@@ -205,7 +205,7 @@ def _call_cf_flux_strict(prompt: str, steps: int = 4) -> bytes | None:
         r = requests.post(
             f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-1-schnell",
             headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"},
-            json={"prompt": prompt, "steps": steps, "width": 1024, "height": 576},
+            json={"prompt": prompt[:240], "steps": steps},
             timeout=45,
         )
         if r.status_code != 200:
@@ -256,7 +256,11 @@ def _download_gdrive_clips(folder_url: str, dest_dir: Path) -> tuple[list[Path],
 
     vids = sorted(p for p in dest_dir.rglob("*") if p.is_file() and p.suffix.lower() in (".mp4", ".mov", ".mkv", ".webm") and p.stat().st_size > 10_000)
     if not vids:
-        subprocess.run(["gdown", "--folder", "--remaining-ok", "--no-cookies", "-O", str(dest_dir), folder_url.strip()], check=False, capture_output=True, text=True, timeout=240)
+        try:
+            import gdown
+            gdown.download_folder(url=folder_url.strip(), output=str(dest_dir), quiet=False, use_cookies=False, remaining_ok=True)
+        except Exception as gde:
+            logger.warning("gdown.download_folder failed: %s", gde)
         vids = sorted(p for p in dest_dir.rglob("*") if p.is_file() and p.suffix.lower() in (".mp4", ".mov", ".mkv", ".webm") and p.stat().st_size > 10_000)
 
     imgs = sorted(p for p in dest_dir.rglob("*") if p.is_file() and p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp") and p.stat().st_size > 5_000)
@@ -591,6 +595,13 @@ def main() -> None:
     vid = resp["id"]
     url = f"https://www.youtube.com/watch?v={vid}"
     logger.info("PUBLISHED LONG-FORM CINEMA VIDEO: %s (locs=%d)", url, len(locs))
+    old_vid = os.getenv("DELETE_OLD_VIDEO_ID", "").strip()
+    if old_vid and old_vid != vid:
+        try:
+            yt.videos().delete(id=old_vid).execute()
+            logger.info("Deleted previous draft/card-only video: %s", old_vid)
+        except Exception as de:
+            logger.warning("Could not delete old video %s: %s", old_vid, str(de)[:120])
 
     try:
         yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb_png), mimetype="image/png")).execute()
