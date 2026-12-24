@@ -5024,6 +5024,65 @@
       "completed_at": "2026-12-24T10:28:34.304206+00:00",
       "output_dir": "output/2026-12-24_cortisol_evolutionary_mismatch_stress",
       "youtube_url": "https://youtube.com/shorts/sGIZYm58znE"
+    },
+    {
+      "id": "item_082",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "decision_fatigue_steve_jobs_turtleneck",
+      "topic": "Decision Fatigue: Why Daily Micro-Choices Drain Your Willpower (Older Days vs. Today)",
+      "psych_principle": "Decision Fatigue",
+      "title_variants": [
+        "Why Steve Jobs Wore the Same Shirt Every Day",
+        "Decision Fatigue: Why You Binge Junk Food at Night",
+        "Why Simple Choices Feel Impossible by 7 PM"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Steve Jobs famously wore the exact same black turtleneck every single day... but it had nothing to do with fashion.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In older days, our ancestors made just a handful of choices a day... hunt, gather, rest. Today? Before lunch, your brain makes over three thousand micro-decisions... which email to open, which notification to swipe, which song to skip.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Here is the hidden catch... your prefrontal cortex burns the exact same mental fuel picking an outfit as it does solving a million-dollar problem at work.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "By evening, your willpower tank is bone dry... which is why choosing what to eat feels overwhelming, and why you end up impulse-buying junk you never planned for.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Decision Fatigue... the mental burnout that drains your self-control after making too many choices in a day.",
+          "definition_title": "DECISION FATIGUE",
+          "definition_text": "The mental burnout that drains self-control after making too many choices.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Protect your energy by automating your small morning routines... and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-24T16:19:07.544335+00:00",
+      "output_dir": "output/2026-12-24_decision_fatigue_steve_jobs_turtleneck",
+      "youtube_url": "https://youtube.com/shorts/hb59HRPrOdo"
     }
   ]
 }
