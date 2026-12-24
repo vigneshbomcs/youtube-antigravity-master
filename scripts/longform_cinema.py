@@ -258,7 +258,7 @@ def _download_gdrive_clips(folder_url: str, dest_dir: Path) -> tuple[list[Path],
     if not vids:
         try:
             import gdown
-            gdown.download_folder(url=folder_url.strip(), output=str(dest_dir), quiet=False, use_cookies=False, remaining_ok=True)
+            gdown.download_folder(url=folder_url.strip(), output=str(dest_dir), quiet=False, use_cookies=False)
         except Exception as gde:
             logger.warning("gdown.download_folder failed: %s", gde)
         vids = sorted(p for p in dest_dir.rglob("*") if p.is_file() and p.suffix.lower() in (".mp4", ".mov", ".mkv", ".webm") and p.stat().st_size > 10_000)
