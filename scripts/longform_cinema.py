@@ -1,0 +1,612 @@
+#!/usr/bin/env python3
+"""
+Standalone 100%-Cloud 16:9 Cinema Psychology Documentary Builder for Dopamine & Digital.
+Completely isolated from the 3x/day Shorts autopilot (manual workflow_dispatch only).
+
+Features:
+- Edge-TTS deep cinematic narration (en-US-ChristopherNeural, zero quota limits)
+- Real studio assets/dark_ambient_bg.wav gently mixed under narration
+- Side-by-side Split-Screen Comparison (LEFT vs RIGHT) or Full-Frame muted Fair-Use movie cuts from Google Drive
+- Zero Openverse / zero watermarked stock-photo fallbacks (direct Cloudflare FLUX or real movie stills)
+- Automatic 14-language localized Titles & Descriptions + custom 1280x720 thumbnail + first comment
+"""
+from __future__ import annotations
+
+import asyncio
+import base64
+import json
+import logging
+import os
+import re
+import shutil
+import subprocess
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+import edge_tts
+import requests
+from google.auth.transport.requests import Request
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
+from PIL import Image, ImageDraw, ImageEnhance, ImageFont
+
+logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)-7s | %(message)s")
+logger = logging.getLogger("longform_cinema")
+
+TARGET_LOCALIZATION_LANGS: dict[str, str] = {
+    "hi": "Hindi", "ta": "Tamil", "kn": "Kannada", "ml": "Malayalam", "te": "Telugu",
+    "zh-CN": "Chinese (Simplified)", "ko": "Korean", "ja": "Japanese", "es": "Spanish",
+    "pt-BR": "Portuguese (Brazil)", "id": "Indonesian", "fr": "French", "de": "German", "ar": "Arabic",
+}
+
+EPISODES: dict[str, dict[str, Any]] = {
+    "ep8": {
+        "slug": "how_dune_created_star_wars_1977_explained",
+        "title": "How Dune (1965) Secretly Created Star Wars (1977) & Modern Sci-Fi",
+        "split_screen_mode": True,
+        "left_keywords": ("dune", "paul", "chani", "arrakis", "fremen", "atreides", "worm", "harkonnen", "sand", "desert"),
+        "right_keywords": ("star", "wars", "luke", "vader", "jedi", "tatooine", "force", "han", "leia", "saber", "empire", "obi"),
+        "thumbnail_badge": "DUNE PART 3 OF 5",
+        "thumbnail_headline": ("DUNE", "CREATED", "STAR WARS?"),
+        "pinned_comment": "Which Dune -> Star Wars parallel blew your mind the most — Arrakis vs. Tatooine, The Voice vs. Jedi Mind Trick, or the bloodline twist? Drop your pick below!",
+        "tags": [
+            "Dune and Star Wars", "How Dune Inspired Star Wars", "Dune 1965", "Star Wars 1977",
+            "Jodorowsky Dune", "Arrakis vs Tatooine", "Paul Atreides vs Luke Skywalker",
+            "Dune History Explained", "Sci-Fi Cinema History", "Dopamine and Digital",
+        ],
+        "sources": [
+            ("Encyclopaedia Britannica — Frank Herbert & Dune (1965)", "https://www.britannica.com/topic/Dune-novel-by-Herbert"),
+            ("Encyclopaedia Britannica — Star Wars (1977, George Lucas)", "https://www.britannica.com/topic/Star-Wars-film-series"),
+            ("Encyclopaedia Britannica — Alejandro Jodorowsky", "https://www.britannica.com/biography/Alejandro-Jodorowsky"),
+        ],
+        "chapters": [
+            {
+                "chapter_no": 1, "skip_card": True,
+                "label": "The 1977 Shock — Dune or Star Wars?",
+                "card_kicker": "CHAPTER 01", "card_headline": "THE 1977 SHOCK", "card_sub": "Dune (1965) vs. Star Wars (1977)", "card_accent": (234, 179, 8),
+                "narration": (
+                    "Stop and listen to this plot summary for ten seconds. "
+                    "A young hero grows up on a harsh desert planet ruled by a ruthless Galactic Empire. "
+                    "Smugglers traffic a priceless substance called spice. Moisture farmers struggle to survive in the sand. "
+                    "An ancient mystical order teaches him how to bend minds with his voice, and in the biggest twist of the story, "
+                    "he discovers the terrifying villain of the Empire is actually his own bloodline. "
+                    "Wait — did I just describe Star Wars from 1977, or Frank Herbert's novel Dune from 1965? "
+                    "Welcome to Part Three of our five-part Dune deep-dive series. "
+                    "Today, we are putting Dune and Star Wars side by side to uncover how a single 1965 desert novel quietly built the entire blueprint of modern science fiction."
+                ),
+                "ai_scenes": [
+                    "ultra HD 8k epic sci-fi cinema still, vast golden desert dunes under glowing twin suns on the left merging into a starry galactic horizon on the right, 35mm anamorphic film aesthetic, no text, no logos, no faces",
+                    "ultra HD 8k dramatic sci-fi still, lone cloaked desert traveler silhouette standing on an amber ridge watching distant monolith starships rise into twilight clouds, no text, no logos, no faces",
+                    "ultra HD 8k retro 1977 cinema projection room still, warm glowing 35mm film beam cutting through dark theater dust toward a luminous golden desert screen, no text, no logos, no faces",
+                ],
+            },
+            {
+                "chapter_no": 2,
+                "label": "Arrakis vs. Tatooine — The Desert Blueprint",
+                "card_kicker": "CHAPTER 02 — THE DESERT", "card_headline": "ARRAKIS vs. TATOOINE", "card_sub": "Twin suns, moisture farms & giant sand beasts", "card_accent": (245, 158, 11),
+                "narration": (
+                    "Start with the most obvious visual parallel on screen: Arrakis and Tatooine. "
+                    "In 1965, Frank Herbert spent years designing Arrakis as a living ecological puzzle — windtraps harvesting moisture from dry air, "
+                    "fierce nomadic desert warriors hidden in the dunes, and colossal sandworms swallowing anything that stepped onto open sand. "
+                    "Twelve years later, George Lucas opened Star Wars on Tatooine — complete with moisture vaporators pulling water from desert air, "
+                    "hooded Sand People stalking the canyons, smugglers running spice through the Kessel Run, and eventually the giant tooth-lined Sarlacc pit buried in the dunes. "
+                    "Even the iconic image of a young dreamer staring across golden desert sands toward an impossible destiny was born right here."
+                ),
+                "ai_scenes": [
+                    "ultra HD 8k cinematic still, twin glowing orange suns setting over endless wind-rippled desert dunes and tall metallic moisture vaporator towers, warm amber haze, no text, no logos, no faces",
+                    "ultra HD 8k epic sci-fi still, colossal circular sand vortex erupting in an endless orange desert under a blazing bronze sky, immense ancient scale, no text, no logos, no faces",
+                    "ultra HD 8k moody desert still, narrow sunlit sandstone canyon walls casting deep crimson shadows across untouched sand, quiet frontier mystery, no text, no logos, no faces",
+                ],
+            },
+            {
+                "chapter_no": 3,
+                "label": "The Bene Gesserit Voice vs. The Jedi Mind Trick",
+                "card_kicker": "CHAPTER 03 — THE POWER", "card_headline": "VOICE vs. THE FORCE", "card_sub": "Mystical orders & mind control", "card_accent": (56, 189, 248),
+                "narration": (
+                    "Now compare the mystical powers at the heart of both universes. "
+                    "In Dune, the ancient Bene Gesserit sisterhood trains for centuries to master The Voice — a hypnotic vocal pitch that bypasses conscious thought "
+                    "and forces anyone who hears it to obey instantly. "
+                    "In Star Wars, the ancient Jedi Order channels the Force to perform the Jedi Mind Trick — calmly speaking a command that rewires a weak mind in seconds. "
+                    "Look even deeper: both Paul Atreides and Luke Skywalker are haunted by terrifying visions of the future that warn them about losing the people they love. "
+                    "Even the early 1974 drafts of George Lucas's Star Wars script featured a princess smuggling precious aura-spice from a desert fortress!"
+                ),
+                "ai_scenes": [
+                    "ultra HD 8k mystical sci-fi still, glowing pale cyan concentric sound ripples shimmering through golden dust inside a dark ancient stone temple, hypnotic power symbolism, no text, no logos, no faces",
+                    "ultra HD 8k atmospheric sci-fi still, dim obsidian meditation hall illuminated by a single floating sapphire light orb above carved desert marble, quiet discipline mood, no text, no logos, no faces",
+                    "ultra HD 8k poetic cinema still, luminous blue energy blade glow reflecting softly across dark wet stone pillars in midnight mist, iconic sci-fi mythos aesthetic, no text, no logos, no faces",
+                ],
+            },
+            {
+                "chapter_no": 4,
+                "label": "The Bloodline Twist — Harkonnen vs. Darth Vader",
+                "card_kicker": "CHAPTER 04 — THE TWIST", "card_headline": "THE BLOODLINE TWIST", "card_sub": "Baron Harkonnen vs. Darth Vader", "card_accent": (220, 38, 38),
+                "narration": (
+                    "Wait until you compare the biggest plot twist in both sagas. "
+                    "In Dune, Paul Atreides grows up believing House Harkonnen is the ultimate evil responsible for destroying his family — "
+                    "until his prescience reveals a shattering secret: Lady Jessica is Baron Harkonnen's secret daughter, making the Baron Paul's own grandfather. "
+                    "In The Empire Strikes Back, Luke Skywalker battles the terrifying Darth Vader — only to hear the five most famous words in cinema history: "
+                    "I am your father. "
+                    "And both stories even feature twin siblings carrying hidden mystical power — Paul's sister Alia and later his twins Leto and Ghanima, mirroring Luke and Princess Leia."
+                ),
+                "ai_scenes": [
+                    "ultra HD 8k dramatic dark cinema still, towering red-lit obsidian imperial bridge overlooking a starry void with two contrasting shadows facing each other, high tension reveal, no text, no logos, no faces",
+                    "ultra HD 8k symbolic neo-noir still, fractured crimson and silver glass mirror reflecting two opposite light silhouettes in deep shadow, hidden bloodline theme, no text, no logos, no faces",
+                    "ultra HD 8k moody sci-fi still, massive industrial catwalk suspended above a bottomless dark chasm lit by cold steel blue beams and red warning glow, classic sci-fi climax mood, no text, no logos, no faces",
+                ],
+            },
+            {
+                "chapter_no": 5,
+                "label": "Jodorowsky's Legendary Unmade 1975 Dune Movie",
+                "card_kicker": "CHAPTER 05 — 1975 SECRET", "card_headline": "THE UNMADE 1975 DUNE", "card_sub": "The giant concept book that reshaped Hollywood", "card_accent": (168, 85, 247),
+                "narration": (
+                    "Here is the wildest piece of hidden film history almost nobody knows. "
+                    "Two years before Star Wars hit theaters, visionary director Alejandro Jodorowsky spent millions assembling a dream team to film Dune in 1975 — "
+                    "recruiting legendary comic artist Moebius, surrealist painter H.R. Giger, visual effects pioneer Dan O'Bannon, and Pink Floyd for the soundtrack. "
+                    "They printed a massive, telephone-book-sized storyboard bible containing every single shot of Dune and sent it to every major Hollywood studio. "
+                    "The movie collapsed before filming — yet its artists went straight on to design Alien, Blade Runner, and influence the visual DNA of Star Wars, Terminator, and The Matrix. "
+                    "The greatest sci-fi movie never made ended up shaping almost every blockbuster we grew up loving."
+                ),
+                "ai_scenes": [
+                    "ultra HD 8k cinematic still, thick vintage leather-bound storyboard art book lying open on a dimly lit 1970s Hollywood drafting table surrounded by ink pens and glowing film slides, warm tungsten light, no text, no logos, no faces",
+                    "ultra HD 8k surreal retro-futuristic sci-fi still, monumental biomechanoid stone archway towering inside a misty indigo cavern under ethereal golden beams, 1970s concept art atmosphere, no text, no logos, no faces",
+                    "ultra HD 8k vintage film studio still, classic 1970s cinema camera on dolly tracks illuminated by smoky amber stage spotlights in an empty soundstage, nostalgic movie history mood, no text, no logos, no faces",
+                ],
+            },
+            {
+                "chapter_no": 6,
+                "label": "Frank Herbert's 1977 Reaction & Part 4 Preview",
+                "card_kicker": "CHAPTER 06 — LEGACY", "card_headline": "THE 1977 VERDICT", "card_sub": "Next: Every Dune movie ever made (1984-2026)", "card_accent": (234, 179, 8),
+                "narration": (
+                    "So what did Frank Herbert actually think when he sat in a movie theater and watched Star Wars in 1977? "
+                    "Herbert spotted more than a dozen direct parallels right away — yet instead of filing a bitter lawsuit, he laughed with fellow sci-fi writers "
+                    "and joked about founding the 'We're Too Big to Sue George Lucas Society.' "
+                    "Because great mythology always evolves: Star Wars turned Dune's dark, cautionary tragedy into a hopeful space fairytale, "
+                    "and nearly fifty years later, Denis Villeneuve finally brought Frank Herbert's darker, original vision to the big screen. "
+                    "This was Part Three of our five-part Dune series. Next up in Part Four, we are breaking down every single Dune movie and miniseries ever made — from David Lynch's wild 1984 film to Villeneuve's trilogy. "
+                    "Tell me in the comments: which Dune to Star Wars parallel surprised you the most? Subscribe to Dopamine and Digital so you don't miss Part Four!"
+                ),
+                "ai_scenes": [
+                    "ultra HD 8k epic sci-fi still, calm twilight desert horizon beneath a sweeping Milky Way galaxy shimmering with warm amber and sapphire starlight, timeless sci-fi legacy mood, no text, no logos, no faces",
+                    "ultra HD 8k classic empty movie theater aisle with a luminous golden projector beam cutting through floating dust toward a glowing widescreen horizon, documentary outro, no text, no logos, no faces",
+                    "ultra HD 8k serene night sky over silent desert dunes reflecting twin distant moons, peaceful reflective ending frame, no text, no logos, no faces",
+                ],
+            },
+        ],
+    },
+}
+
+
+def _probe_duration(path: Path) -> float:
+    p = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", str(path)],
+        capture_output=True, text=True,
+    )
+    try:
+        return max(0.5, float(p.stdout.strip()))
+    except Exception:
+        return 4.0
+
+
+async def _synth_edge_tts(text: str, out_mp3: Path, voice: str = "en-US-ChristopherNeural", rate: str = "+2%") -> float:
+    comm = edge_tts.Communicate(text=text, voice=voice, rate=rate)
+    await comm.save(str(out_mp3))
+    return _probe_duration(out_mp3)
+
+
+def _call_cf_flux_strict(prompt: str, steps: int = 4) -> bytes | None:
+    acct = os.getenv("CF_ACCOUNT_ID", "").strip()
+    tok = os.getenv("CF_API_TOKEN", "").strip()
+    if not acct or not tok:
+        return None
+    try:
+        r = requests.post(
+            f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-1-schnell",
+            headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"},
+            json={"prompt": prompt, "steps": steps, "width": 1024, "height": 576},
+            timeout=45,
+        )
+        if r.status_code != 200:
+            logger.warning("Direct CF FLUX HTTP %s (zero stock fallback)", r.status_code)
+            return None
+        b64 = (r.json().get("result") or {}).get("image")
+        return base64.b64decode(b64) if b64 else None
+    except Exception as exc:
+        logger.warning("Direct CF FLUX failed (%s)", str(exc)[:100])
+        return None
+
+
+def _download_gdrive_clips(folder_url: str, dest_dir: Path) -> tuple[list[Path], Path | None]:
+    if not folder_url.strip():
+        return [], None
+    dest_dir.mkdir(parents=True, exist_ok=True)
+    m = re.search(r"/folders/([a-zA-Z0-9_-]+)", folder_url)
+    folder_id = m.group(1) if m else folder_url.strip()
+
+    # Try gdown (works cleanly on Anyone-with-link public folders) + Drive API if service account provided
+    sa_raw = os.getenv("GOOGLE_SERVICE_ACCOUNT_JSON", "").strip()
+    if sa_raw and folder_id:
+        try:
+            from google.oauth2 import service_account
+            from googleapiclient.http import MediaIoBaseDownload
+            creds = service_account.Credentials.from_service_account_info(
+                json.loads(sa_raw), scopes=["https://www.googleapis.com/auth/drive.readonly"]
+            )
+            drive = build("drive", "v3", credentials=creds, cache_discovery=False)
+            res = drive.files().list(
+                q=f"'{folder_id}' in parents and trashed = false",
+                fields="files(id, name, size)", supportsAllDrives=True, includeItemsFromAllDrives=True, pageSize=100,
+            ).execute()
+            for fmeta in res.get("files", []):
+                fname, fid = str(fmeta.get("name", "")), str(fmeta.get("id", ""))
+                if Path(fname).suffix.lower() not in (".mp4", ".mov", ".mkv", ".webm", ".jpg", ".jpeg", ".png", ".webp"):
+                    continue
+                out_p = dest_dir / fname
+                req = drive.files().get_media(fileId=fid, supportsAllDrives=True)
+                with open(out_p, "wb") as fh:
+                    dl = MediaIoBaseDownload(fh, req, chunksize=4 * 1024 * 1024)
+                    done = False
+                    while not done:
+                        _, done = dl.next_chunk()
+                logger.info("Downloaded from Drive API: %s", fname)
+        except Exception as exc:
+            logger.warning("Drive API v3 skipped (%s); trying gdown.", str(exc)[:120])
+
+    vids = sorted(p for p in dest_dir.rglob("*") if p.is_file() and p.suffix.lower() in (".mp4", ".mov", ".mkv", ".webm") and p.stat().st_size > 10_000)
+    if not vids:
+        subprocess.run(["gdown", "--folder", "--remaining-ok", "--no-cookies", "-O", str(dest_dir), folder_url.strip()], check=False, capture_output=True, text=True, timeout=240)
+        vids = sorted(p for p in dest_dir.rglob("*") if p.is_file() and p.suffix.lower() in (".mp4", ".mov", ".mkv", ".webm") and p.stat().st_size > 10_000)
+
+    imgs = sorted(p for p in dest_dir.rglob("*") if p.is_file() and p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp") and p.stat().st_size > 5_000)
+    thumb = next((im for im in imgs if "thumb" in im.stem.lower()), imgs[0] if imgs else None)
+    logger.info("Downloaded %d Google Drive clips, thumbnail=%s", len(vids), thumb.name if thumb else "None")
+    return vids, thumb
+
+
+def _load_font(size: int, bold: bool = True) -> ImageFont.FreeTypeFont:
+    for p in (
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+    ):
+        if Path(p).exists():
+            return ImageFont.truetype(p, size)
+    return ImageFont.load_default()
+
+
+def _render_card(kicker: str, headline: str, sub: str, accent: tuple[int, int, int], out_png: Path) -> Path:
+    im = Image.new("RGB", (1920, 1080), (10, 12, 18))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, 18, 1080], fill=accent)
+    d.text((120, 340), kicker, font=_load_font(42, True), fill=accent)
+    d.text((120, 420), headline, font=_load_font(104, True), fill=(255, 255, 255))
+    d.text((120, 560), sub, font=_load_font(46, False), fill=(205, 213, 225))
+    im.save(out_png)
+    return out_png
+
+
+def _render_thumbnail(hero: Path, badge: str, lines: tuple[str, str, str], out_png: Path) -> Path:
+    im = Image.open(hero).convert("RGB")
+    sr, dr = im.width / im.height, 1280 / 720
+    if sr > dr:
+        nw = int(im.height * dr)
+        im = im.crop(((im.width - nw) // 2, 0, (im.width - nw) // 2 + nw, im.height))
+    else:
+        nh = int(im.width / dr)
+        im = im.crop((0, (im.height - nh) // 2, im.width, (im.height - nh) // 2 + nh))
+    im = ImageEnhance.Contrast(im.resize((1280, 720), Image.Resampling.LANCZOS)).enhance(1.12).convert("RGBA")
+    scrim = Image.new("RGBA", (1280, 720), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(scrim)
+    for x in range(740):
+        sd.line([(x, 0), (x, 720)], fill=(8, 10, 14, int(215 * (1.0 - (x / 740.0) ** 1.4))))
+    im = Image.alpha_composite(im, scrim)
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, 14, 720], fill=(234, 179, 8, 255))
+    bf = _load_font(30, True)
+    bb = d.textbbox((0, 0), badge, font=bf)
+    d.rounded_rectangle([54, 48, 54 + (bb[2] - bb[0]) + 36, 48 + (bb[3] - bb[1]) + 20], radius=8, fill=(220, 38, 38, 240))
+    d.text((72, 56), badge, font=bf, fill=(255, 255, 255, 255))
+    hf = _load_font(104, True)
+    colors = [(255, 255, 255, 255), (250, 204, 21, 255), (255, 255, 255, 255)]
+    y = 148
+    for text, col in zip(lines, colors):
+        for dx, dy in [(-4, -4), (4, -4), (-4, 4), (4, 4), (0, 6)]:
+            d.text((54 + dx, y + dy), text, font=hf, fill=(0, 0, 0, 240))
+        d.text((54, y), text, font=hf, fill=col)
+        y += 126
+    im.convert("RGB").save(out_png, format="PNG", optimize=True)
+    return out_png
+
+
+def _fmt_ass(sec: float) -> str:
+    cs = int(round(sec * 100))
+    h, cs = divmod(cs, 360000)
+    m, cs = divmod(cs, 6000)
+    s, cs = divmod(cs, 100)
+    return f"{h}:{m:02d}:{s:02d}.{cs:02d}"
+
+
+def _build_ass(chapters: list[dict[str, Any]], durs: list[float], ass_path: Path) -> None:
+    hdr = (
+        "[Script Info]\nScriptType: v4.00+\nPlayResX: 1920\nPlayResY: 1080\n\n"
+        "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
+        "Style: Default,DejaVu Sans,44,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,90,90,46,1\n\n"
+        "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
+    )
+    ev = []
+    cur = 0.0
+    for ch, d in zip(chapters, durs):
+        words = ch["narration"].split()
+        spoken = max(1.0, d - 0.5)
+        for i in range(0, len(words), 8):
+            chunk = " ".join(words[i : i + 8]).replace("\n", " ")
+            st = cur + (i / len(words)) * spoken
+            en = cur + (min(i + 8, len(words)) / len(words)) * spoken
+            ev.append(f"Dialogue: 0,{_fmt_ass(st)},{_fmt_ass(max(st + 0.3, en))},Default,,0,0,0,,{chunk}")
+        cur += d
+    ass_path.write_text(hdr + "\n".join(ev) + "\n", encoding="utf-8")
+
+
+def _render_ken_burns(img: Path, dur: float, idx: int, out_mp4: Path) -> Path:
+    frames = max(30, int(round(dur * 30)))
+    zp = f"zoompan=z='min(zoom+0.0005,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1920x1080:fps=30" if idx % 2 == 0 else f"zoompan=z='if(lte(zoom,1.0),1.12,max(1.0,zoom-0.0005))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1920x1080:fps=30"
+    subprocess.run(
+        ["ffmpeg", "-y", "-loop", "1", "-i", str(img), "-vf", f"scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,{zp},format=yuv420p", "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", str(out_mp4)],
+        check=True, capture_output=True, text=True, timeout=180,
+    )
+    return out_mp4
+
+
+def _overlay_split_screen(base_mp4: Path, clips: list[Path], spec: dict[str, Any], total_dur: float, work_dir: Path, out_mp4: Path) -> tuple[Path, Path | None]:
+    lkw = spec.get("left_keywords", ())
+    rkw = spec.get("right_keywords", ())
+    left, right, other = [], [], []
+    for p in clips:
+        low = p.name.lower()
+        isl = any(k in low for k in lkw)
+        isr = any(k in low for k in rkw)
+        if isl and not isr:
+            left.append(p)
+        elif isr and not isl:
+            right.append(p)
+        else:
+            other.append(p)
+    for p in other:
+        (left if len(left) <= len(right) else right).append(p)
+    if not left:
+        h = max(1, len(right) // 2)
+        left, right = right[:h], right[h:] or right[:1]
+    if not right:
+        h = max(1, len(left) // 2)
+        left, right = left[:h], left[h:] or left[:1]
+
+    num_pairs = min(24, max(len(left), len(right)))
+    usable = max(30.0, total_dur - 12.0)
+    pair_dur = round(min(4.2, max(2.4, (usable / max(1, num_pairs)) * 0.62)), 2)
+    step = usable / max(1, num_pairs)
+    slots = [round(i * step, 2) for i in range(num_pairs)]
+    slots[0] = 0.0
+
+    pdir = work_dir / "split_pairs"
+    pdir.mkdir(parents=True, exist_ok=True)
+    pairs = []
+    for i in range(num_pairs):
+        lc, rc = left[i % len(left)], right[i % len(right)]
+        ld, rd = _probe_duration(lc), _probe_duration(rc)
+        ln, rn = min(ld, pair_dur * 1.25), min(rd, pair_dur * 1.25)
+        ls, rs = max(0.5, min(1.0, pair_dur / max(0.4, ln))), max(0.5, min(1.0, pair_dur / max(0.4, rn)))
+        pm = pdir / f"pair_{i+1:02d}.mp4"
+        fc = (
+            f"[0:v]fps=30,scale=876:876:force_original_aspect_ratio=increase,crop=876:876,setsar=1,setpts={ls:.3f}*(PTS-STARTPTS),tpad=stop_mode=clone:stop_duration={pair_dur:.2f},trim=0:{pair_dur:.2f},setpts=PTS-STARTPTS[lv];"
+            f"[1:v]fps=30,scale=876:876:force_original_aspect_ratio=increase,crop=876:876,setsar=1,setpts={rs:.3f}*(PTS-STARTPTS),tpad=stop_mode=clone:stop_duration={pair_dur:.2f},trim=0:{pair_dur:.2f},setpts=PTS-STARTPTS[rv];"
+            f"[lv]pad=880:876:0:0:color=0xEAB308[lvp];[lvp][rv]hstack=inputs=2,pad=1764:884:4:4:color=0xEAB308,format=yuv420p[outv]"
+        )
+        try:
+            subprocess.run(["ffmpeg", "-y", "-t", f"{ln:.2f}", "-i", str(lc), "-t", f"{rn:.2f}", "-i", str(rc), "-filter_complex", fc, "-map", "[outv]", "-an", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "22", str(pm)], check=True, capture_output=True, timeout=60)
+            pairs.append((pm, slots[i], pair_dur))
+        except Exception as e:
+            logger.warning("Pair %d skipped: %s", i + 1, str(e)[:100])
+    if not pairs:
+        return base_mp4, None
+
+    hero = work_dir / "split_hero.png"
+    subprocess.run(["ffmpeg", "-y", "-ss", "1.0", "-i", str(pairs[0][0]), "-frames:v", "1", str(hero)], check=False, capture_output=True)
+    cur_in = base_mp4
+    for b in range(0, len(pairs), 8):
+        batch = pairs[b : b + 8]
+        cur_out = out_mp4 if b + 8 >= len(pairs) else work_dir / f"pass_{b}.mp4"
+        cmd = ["ffmpeg", "-y", "-i", str(cur_in)]
+        for pf, _, _ in batch:
+            cmd.extend(["-i", str(pf)])
+        fp = [f"[{k}:v]setpts=PTS-STARTPTS+{tl:.2f}/TB[p{k}]" for k, (_, tl, _) in enumerate(batch, 1)]
+        prev = "[0:v]"
+        for k, (_, tl, dur) in enumerate(batch, 1):
+            nxt = "[vout]" if k == len(batch) else f"[v{k}]"
+            fp.append(f"{prev}[p{k}]overlay=x=(W-w)/2:y=36:eof_action=pass:enable='between(t,{tl:.2f},{tl+dur:.2f})'{nxt}")
+            prev = nxt
+        cmd.extend(["-filter_complex", ";".join(fp), "-map", "[vout]", "-map", "0:a:0", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "copy", "-movflags", "+faststart", str(cur_out)])
+        subprocess.run(cmd, check=True, capture_output=True, timeout=600)
+        cur_in = cur_out
+    logger.info("Split-screen overlaid %d pairs (%d total clips)!", len(pairs), len(clips))
+    return out_mp4, (hero if hero.exists() and hero.stat().st_size > 5000 else None)
+
+
+def _generate_14_localizations(title: str, desc: str) -> dict[str, dict[str, str]]:
+    api_key = os.getenv("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        return {}
+    try:
+        from google import genai
+        from google.genai import types
+        client = genai.Client(api_key=api_key)
+        langs = ", ".join(f'"{k}" ({v})' for k, v in TARGET_LOCALIZATION_LANGS.items())
+        prompt = f"Translate this YouTube Title (<92 chars) and Description naturally into JSON mapping {langs} to {{\"title\":\"...\",\"description\":\"...\"}}.\nTITLE: {title}\nDESCRIPTION: {desc[:1200]}"
+        raw = ""
+        for m in ("gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.8-flash"):
+            try:
+                resp = client.models.generate_content(model=m, contents=prompt, config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0.2))
+                if (resp.text or "").strip():
+                    raw = resp.text.strip()
+                    break
+            except Exception as me:
+                logger.warning("Localization model %s failed: %s", m, str(me)[:120])
+        if not raw:
+            return {}
+        data, _ = json.JSONDecoder().raw_decode(raw.lstrip())
+        out = {k: {"title": str(data[k]["title"]).strip()[:98], "description": str(data[k].get("description") or desc).strip()[:4800]} for k in TARGET_LOCALIZATION_LANGS if isinstance(data.get(k), dict) and data[k].get("title")}
+        logger.info("Generated %d localized Titles & Descriptions.", len(out))
+        return out
+    except Exception as exc:
+        logger.warning("Localization skipped: %s", exc)
+        return {}
+
+
+def main() -> None:
+    ep_id = os.getenv("EPISODE_ID", "ep8").strip().lower()
+    spec = EPISODES[ep_id]
+    privacy = os.getenv("PRIVACY_STATUS", "public").strip().lower()
+    gdrive_url = os.getenv("GDRIVE_CLIPS_URL", "").strip()
+
+    out_root = Path("output/longform_cinema")
+    work = out_root / "_work"
+    for d in (out_root, work, work / "voice", work / "img", work / "clips"):
+        d.mkdir(parents=True, exist_ok=True)
+
+    # 1. Pre-fetch Google Drive real clips
+    gd_clips, gd_thumb = _download_gdrive_clips(gdrive_url, work / "gdrive")
+
+    # 2. Synthesize Edge-TTS per chapter (0 quota limits!)
+    chapters = spec["chapters"]
+    ch_mp3s, ch_durs = [], []
+    for ch in chapters:
+        mp3 = work / "voice" / f"ch_{ch['chapter_no']:02d}.mp3"
+        d = asyncio.run(_synth_edge_tts(ch["narration"], mp3))
+        ch_mp3s.append(mp3)
+        ch_durs.append(round(d + 0.5, 3))
+        logger.info("Ch %d Edge-TTS: %.2fs", ch["chapter_no"], d)
+    total_dur = round(sum(ch_durs), 2)
+
+    # 3. Render 16:9 scenes (Direct CF FLUX -> Real Clip Frame -> Dark Chapter Card; ZERO Openverse!)
+    ch_vids = []
+    hero_ai = None
+    g_idx = 0
+    for ch, mp3, cdur in zip(chapters, ch_mp3s, ch_durs):
+        cno = ch["chapter_no"]
+        skip_card = bool(ch.get("skip_card", False))
+        card_d = 0.0 if skip_card else 3.4
+        rem = max(4.0, cdur - card_d)
+        prompts = ch["ai_scenes"]
+        seg_durs = [round(rem / len(prompts), 3) for _ in range(len(prompts) - 1)]
+        seg_durs.append(round(cdur - card_d - sum(seg_durs), 3))
+        segs = []
+        if not skip_card:
+            cp = _render_card(ch["card_kicker"], ch["card_headline"], ch["card_sub"], ch["card_accent"], work / "img" / f"c{cno}_card.png")
+            segs.append(_render_ken_burns(cp, card_d, 0, work / "clips" / f"c{cno}_card.mp4"))
+        for idx, (pr, sd) in enumerate(zip(prompts, seg_durs), 1):
+            ip = work / "img" / f"c{cno}_{idx}.png"
+            raw_b = _call_cf_flux_strict(pr, steps=4)
+            if raw_b:
+                ip.write_bytes(raw_b)
+            elif gd_clips:
+                cl = gd_clips[g_idx % len(gd_clips)]
+                ts = round(min(max(0.5, _probe_duration(cl) - 0.5), 0.8 + (g_idx * 1.3) % max(0.5, _probe_duration(cl) - 1.0)), 2)
+                subprocess.run(["ffmpeg", "-y", "-ss", f"{ts:.2f}", "-i", str(cl), "-frames:v", "1", "-vf", "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,eq=brightness=-0.08:contrast=1.08", str(ip)], check=False, capture_output=True)
+            if not ip.exists() or ip.stat().st_size < 3000:
+                _render_card(ch["card_kicker"], ch["card_headline"], ch["card_sub"], ch["card_accent"], ip)
+            if hero_ai is None and cno == 1 and idx == 1:
+                hero_ai = ip
+            segs.append(_render_ken_burns(ip, sd, g_idx, work / "clips" / f"c{cno}_{idx}.mp4"))
+            g_idx += 1
+
+        clist = work / f"c{cno}_list.txt"
+        clist.write_text("\n".join(f"file '{p.resolve().as_posix()}'" for p in segs) + "\n", encoding="utf-8")
+        sil = work / "clips" / f"c{cno}_sil.mp4"
+        subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(clist), "-c", "copy", str(sil)], check=True, capture_output=True)
+        mux = work / "clips" / f"c{cno}_mux.mp4"
+        subprocess.run(["ffmpeg", "-y", "-i", str(sil), "-i", str(mp3), "-filter_complex", f"[1:a]apad=whole_dur={cdur:.3f},atrim=0:{cdur:.3f},asetpts=PTS-STARTPTS[aout]", "-map", "0:v:0", "-map", "[aout]", "-t", f"{cdur:.3f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", str(mux)], check=True, capture_output=True)
+        ch_vids.append(mux)
+
+    flist = work / "full_list.txt"
+    flist.write_text("\n".join(f"file '{p.resolve().as_posix()}'" for p in ch_vids) + "\n", encoding="utf-8")
+    pre = work / "pre_sub.mp4"
+    subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(flist), "-c", "copy", str(pre)], check=True, capture_output=True)
+
+    ass = work / "captions.ass"
+    _build_ass(chapters, ch_durs, ass)
+    final_mp4 = out_root / f"{spec['slug']}.mp4"
+    amb_wav = Path("assets/dark_ambient_bg.wav")
+    ass_esc = ass.resolve().as_posix().replace(":", "\\:")
+    if amb_wav.exists():
+        fc = f"[0:v]ass='{ass_esc}'[vout];[1:a]aloop=loop=-1:size=2e+09,atrim=0:{total_dur:.2f},volume=0.10,afade=t=in:st=0:d=2,afade=t=out:st={max(1.0,total_dur-4):.2f}:d=4[bed];[0:a:0][bed]amix=inputs=2:duration=first:normalize=0[aout]"
+        subprocess.run(["ffmpeg", "-y", "-i", str(pre), "-i", str(amb_wav), "-filter_complex", fc, "-map", "[vout]", "-map", "[aout]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(final_mp4)], check=True, capture_output=True, timeout=600)
+    else:
+        subprocess.run(["ffmpeg", "-y", "-i", str(pre), "-vf", f"ass='{ass_esc}'", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(final_mp4)], check=True, capture_output=True, timeout=600)
+
+    # 4. Split-screen overlay if Google Drive clips present
+    if gd_clips and spec.get("split_screen_mode"):
+        hyb = work / "hybrid.mp4"
+        _, sp_thumb = _overlay_split_screen(final_mp4, gd_clips, spec, total_dur, work, hyb)
+        shutil.move(str(hyb), str(final_mp4))
+        if gd_thumb is None and sp_thumb is not None:
+            gd_thumb = sp_thumb
+
+    # 5. Build custom 1280x720 thumbnail
+    thumb_png = out_root / f"{spec['slug']}_thumb.png"
+    _render_thumbnail(gd_thumb or hero_ai, spec["thumbnail_badge"], spec["thumbnail_headline"], thumb_png)
+
+    # 6. Build chapters description + 14-language localization + YouTube Upload + Thumbnail + Pinned Comment
+    ch_lines = []
+    cur = 0.0
+    for ch, d in zip(chapters, ch_durs):
+        mm, ss = divmod(int(cur), 60)
+        ch_lines.append(f"{mm}:{ss:02d} {ch['label']}")
+        cur += d
+    src_lines = "\n".join(f"- {t}: {u}" for t, u in spec["sources"])
+    desc = f"{spec['title']} — Cinema Psychology Deep-Dive on Dopamine & Digital.\n\nChapters:\n" + "\n".join(ch_lines) + f"\n\nSources:\n{src_lines}\n\nVisuals: AI-generated cinema illustrations combined with brief muted film commentary excerpts under Fair Use.\n\n#Dune #StarWars #MoviePsychology #DopamineAndDigital"
+
+    locs = _generate_14_localizations(spec["title"], desc)
+    creds = Credentials.from_authorized_user_file("data/youtube_token.json")
+    if creds.expired and creds.refresh_token:
+        creds.refresh(Request())
+    yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+    body: dict[str, Any] = {
+        "snippet": {
+            "title": spec["title"][:98], "description": desc[:4900], "tags": spec["tags"],
+            "categoryId": "24", "defaultLanguage": "en", "defaultAudioLanguage": "en",
+        },
+        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True},
+    }
+    part = "snippet,status"
+    if locs:
+        body["localizations"] = locs
+        part = "snippet,status,localizations"
+
+    media = MediaFileUpload(str(final_mp4), mimetype="video/mp4", chunksize=4 * 1024 * 1024, resumable=True)
+    req = yt.videos().insert(part=part, body=body, media_body=media)
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk()
+    vid = resp["id"]
+    url = f"https://www.youtube.com/watch?v={vid}"
+    logger.info("PUBLISHED LONG-FORM CINEMA VIDEO: %s (locs=%d)", url, len(locs))
+
+    try:
+        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb_png), mimetype="image/png")).execute()
+        logger.info("Uploaded custom 1280x720 thumbnail to %s", vid)
+    except Exception as te:
+        logger.warning("Thumbnail upload skipped (non-fatal): %s", str(te)[:160])
+
+    try:
+        yt.commentThreads().insert(
+            part="snippet",
+            body={"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": spec["pinned_comment"]}}}},
+        ).execute()
+        logger.info("Posted first discussion comment on %s", vid)
+    except Exception as ce:
+        logger.warning("Comment skipped (non-fatal): %s", str(ce)[:160])
+
+
+if __name__ == "__main__":
+    main()
