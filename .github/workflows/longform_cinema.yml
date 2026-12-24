@@ -1,0 +1,67 @@
+name: Long-Form Cinema Psychology (Manual Cloud)
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode ID to build (e.g. ep8)"
+        type: string
+        required: true
+        default: "ep8"
+      gdrive_clips_url:
+        description: "Public Google Drive folder URL with real movie clips + optional thumbnail.jpg"
+        type: string
+        required: false
+        default: ""
+      privacy:
+        description: "YouTube privacy status"
+        type: choice
+        options:
+          - public
+          - private
+          - unlisted
+        required: false
+        default: "public"
+
+jobs:
+  produce-cinema-longform:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg and DejaVu fonts
+        run: |
+          for i in 1 2 3; do
+            sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core && break
+            sleep 5
+          done
+
+      - name: Install Python dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install --quiet gdown edge-tts requests
+
+      - name: Restore YouTube OAuth token
+        env:
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+        run: |
+          mkdir -p data
+          printf '%s' "$YOUTUBE_TOKEN_JSON" > data/youtube_token.json
+
+      - name: Run 100%-Cloud Long-Form Cinema Builder
+        env:
+          EPISODE_ID: ${{ github.event.inputs.episode || 'ep8' }}
+          GDRIVE_CLIPS_URL: ${{ github.event.inputs.gdrive_clips_url || '' }}
+          PRIVACY_STATUS: ${{ github.event.inputs.privacy || 'public' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          python scripts/longform_cinema.py
