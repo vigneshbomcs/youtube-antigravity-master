@@ -4762,7 +4762,6 @@
       "slug": "why_tired_doing_nothing_decision_fatigue",
       "topic": "Why You Feel Exhausted Even When You Did Nothing All Day (Decision Fatigue)",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4770,13 +4769,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_081",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "why_phone_7am_ruins_focus_dopamine",
       "topic": "Why Checking Your Phone at 7 AM Ruins Your Focus All Day (Morning Dopamine Baseline)",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4784,13 +4785,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_082",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "why_rewatch_old_shows_anxiety_relief",
       "topic": "Why You Rewatch Old Shows Instead of Starting New Ones (Predictability & Anxiety Relief)",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4798,13 +4801,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_083",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "why_music_hits_harder_2am_dmn",
       "topic": "Why Music Sounds 10x Better at 2 AM (Default Mode Network & Cortisol Drop)",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4812,13 +4817,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_084",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "spotlight_effect_nobody_judging",
       "topic": "The Spotlight Effect: Why Nobody Notices Your Mistakes as Much as You Think",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4826,13 +4833,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_085",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "zeigarnik_effect_unfinished_2am",
       "topic": "The Zeigarnik Effect: Why Your Brain Obsesses Over Unfinished Things at Night",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4840,13 +4849,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_086",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "pratfall_effect_flaws_likeable",
       "topic": "The Pratfall Effect: Why Making Small Mistakes Actually Makes People Like You More",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4854,13 +4865,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_087",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "why_time_feels_faster_after_20",
       "topic": "Why Time Feels Faster Every Year After Age 20 (Novelty & Memory Compression)",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4868,13 +4881,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_088",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "why_brain_replays_embarrassing_before_sleep",
       "topic": "Why Your Brain Replays Embarrassing Moments Right Before Sleep",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4882,13 +4897,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_089",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "why_2am_thoughts_feel_deeper_darker",
       "topic": "Why 2 AM Thoughts Feel So Much Deeper and Darker Than 2 PM Thoughts",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4896,13 +4913,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_090",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "why_best_ideas_in_shower_alpha_waves",
       "topic": "Why You Always Get Your Best Ideas in the Shower (Alpha Waves & Mind Wandering)",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4910,13 +4929,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_091",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "why_being_ignored_hurts_like_physical_pain",
       "topic": "Why Being Ignored Activates the Exact Same Brain Area as Physical Pain",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4924,13 +4945,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_092",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "why_act_different_around_different_friends",
       "topic": "Why You Act Like a Different Person Around Different Friends (Chameleon Effect)",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4938,13 +4961,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_093",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "why_people_who_say_im_fine_burn_out",
       "topic": "Why People Who Always Say 'I'm Fine' Burn Out the Hardest (Emotional Suppression)",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4952,13 +4977,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_094",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "why_sad_movie_endings_stay_longer",
       "topic": "Why Sad Movie Endings Stay in Your Brain Longer Than Happy Ones (Zeigarnik & Catharsis)",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4966,13 +4993,15 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_095",
+      "mode": "auto_discover",
+      "format": "short"
     },
     {
       "slug": "why_lonely_movie_characters_feel_comforting",
       "topic": "Why Lonely Characters in Movies Feel So Comforting Late at Night (Parasocial Validation)",
       "status": "queued",
-      "auto_discover": true,
       "discovery_parameters": {
         "topic_pillars": [
           "Modern Burnout & Dopamine Traps",
@@ -4980,7 +5009,10 @@
           "Late-Night Sleep & Brain Science",
           "Silent Social & Cinema Psychology"
         ]
-      }
+      },
+      "id": "item_096",
+      "mode": "auto_discover",
+      "format": "short"
     }
   ]
 }
