@@ -5142,6 +5142,65 @@
       "completed_at": "2026-12-24T20:06:51.488131+00:00",
       "output_dir": "output/2026-12-24_contrast_effect_social_comparison",
       "youtube_url": "https://youtube.com/shorts/wvs_SH137C8"
+    },
+    {
+      "id": "item_084",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "planning_fallacy_time_underestimation",
+      "topic": "The Planning Fallacy: Why You Always Underestimate How Long Tasks Take (Older Days vs. Today)",
+      "psych_principle": "The Planning Fallacy",
+      "title_variants": [
+        "The Planning Fallacy: Why Your Quick Task Takes All Night",
+        "Why You Always Underestimate How Long Things Take",
+        "The Planning Fallacy: The Brain Trick Ruining Your Schedule"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You sit down thinking that one simple project will take you thirty minutes...",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Three hours later, your coffee is completely cold, the task is only half-done, and you are left wondering where the entire evening vanished.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In a famous study, psychologists asked students to predict when they would finish their thesis. Even in their absolute worst-case scenario... students still took almost two weeks longer.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In the older days, daylight created an unforgiving natural deadline. But in today's open-ended digital world, your brain automatically pictures a fantasy timeline where zero distractions happen.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Planning Fallacy... our brain's habit of underestimating the time and effort needed for future tasks, while assuming everything will go perfectly.",
+          "definition_title": "THE PLANNING FALLACY",
+          "definition_text": "The cognitive bias that causes us to underestimate task completion times, even when past experience proves otherwise.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time you plan, add a fifty percent buffer upfront. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-25T10:49:38.679112+00:00",
+      "output_dir": "output/2026-12-25_planning_fallacy_time_underestimation",
+      "youtube_url": "https://youtube.com/shorts/y05_jZzFKV8"
     }
   ]
 }
