@@ -5260,6 +5260,65 @@
       "completed_at": "2026-12-25T16:12:18.964497+00:00",
       "output_dir": "output/2026-12-25_attention_residue_phone_glance",
       "youtube_url": "https://youtube.com/shorts/xHDPD_nQBG8"
+    },
+    {
+      "id": "item_086",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "hedonic_hunger_ghrelin_food_reels",
+      "topic": "Ghrelin & Hedonic Hunger: Why Food Videos Make You Hungry Even When Full (Older Days vs. Today)",
+      "psych_principle": "Hedonic Hunger & Visual Ghrelin Spike",
+      "title_variants": [
+        "Why Food Videos Make You Hungry Even When You're Full",
+        "The Hormone Trick Behind Midnight Snack Cravings",
+        "Hedonic Hunger: How Screens Hijack Your Survival Hormones"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You just finished a big dinner... you're completely full... then a sizzling burger reel pops up at midnight.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Suddenly, your stomach growls. You weren't hungry five seconds ago... so how can a glowing screen create real hunger?",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In a German study, simply showing people food photos spiked ghrelin... the hormone that tells your brain to eat.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In the older days, seeing food meant calories were right there. Today, endless feeds hijack that ancient survival signal.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Hedonic Hunger... cravings triggered by cues like photos, not actual energy need. Put the phone down for ten minutes, and the false signal fades.",
+          "definition_title": "HEDONIC HUNGER",
+          "definition_text": "Cravings triggered by tempting cues rather than real energy need.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Remember, midnight cravings are often just pixels fooling your hormones. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-25T20:15:51.650307+00:00",
+      "output_dir": "output/2026-12-25_hedonic_hunger_ghrelin_food_reels",
+      "youtube_url": "https://youtube.com/shorts/0mmgXnzvXbY"
     }
   ]
 }
