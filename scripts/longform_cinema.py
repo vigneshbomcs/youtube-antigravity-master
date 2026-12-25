@@ -176,6 +176,126 @@ EPISODES: dict[str, dict[str, Any]] = {
             },
         ],
     },
+    "ep9": {
+        "slug": "dark_netflix_explained_33_year_time_loop_psychology",
+        "title": "DARK (Netflix) Explained: Why Your Brain Cannot Escape the 33-Year Time Loop",
+        "split_screen_mode": False,
+        "ai_video_clips_mode": True,
+        "thumbnail_badge": "CINEMA PSYCHOLOGY",
+        "thumbnail_headline": ("DARK", "THE 33-YEAR", "MIND LOOP"),
+        "hashtags": "#DARKNetflix #DARKExplained #CinemaPsychology #TimeLoop #DopamineAndDigital",
+        "pinned_comment": "Which DARK twist broke your brain the most — the Bootstrap Paradox, Jonas becoming Adam, or the Origin World reveal? Drop your pick below!",
+        "tags": [
+            "DARK Netflix Explained", "DARK Ending Explained", "DARK Time Loop Explained",
+            "Bootstrap Paradox DARK", "Jonas and Martha Explained", "Adam and Eva DARK",
+            "Origin World DARK", "Cinema Psychology", "Movie Psychology Breakdown",
+            "Dopamine and Digital", "Late Night Video Essay", "Sleep Video Essay",
+        ],
+        "sources": [
+            ("Netflix — DARK (Created by Baran bo Odar & Jantje Friese, 2017-2020)", "https://www.netflix.com/title/80100172"),
+            ("Arthur Schopenhauer — On the Freedom of the Will (1839)", "https://plato.stanford.edu/entries/schopenhauer/"),
+            ("Bluma Zeigarnik — Memory of Unfinished Tasks (Zeigarnik Effect)", "https://www.britannica.com/science/Zeigarnik-effect"),
+        ],
+        "chapters": [
+            {
+                "chapter_no": 1, "skip_card": True,
+                "label": "The Question Is Not Where — It Is When",
+                "card_kicker": "CHAPTER 01", "card_headline": "NOT WHERE. WHEN.", "card_sub": "The 33-Year Winden Cycle", "card_accent": (234, 179, 8),
+                "narration": (
+                    "Most shows make you ask who did it. Netflix's DARK rewires your brain with a far more terrifying question: "
+                    "not where someone disappeared, not how they vanished, but when. "
+                    "Everything in the small rain-soaked town of Winden is chained to the number thirty-three. "
+                    "Every thirty-three years, the lunar and solar calendars align in exact mathematical harmony, opening a wormhole inside the caves beneath the forest that links 1953, 1986, and 2019. "
+                    "Once you understand the psychology hidden inside that thirty-three-year loop, you realize DARK is not really a show about time travel. "
+                    "It is a mirror of why human beings keep repeating the exact pain they swear they will escape."
+                ),
+                "ai_scenes": [
+                    "cinematic dark misty German pine forest at night in heavy rain, lone figure in bright yellow raincoat standing before a shadowed stone cave entrance, cold teal and emerald grading, 35mm film grain, no text",
+                    "dark damp underground stone cave tunnel, rusted ancient iron door illuminated by warm flickering amber lantern light, swirling mist on wet stone, eerie cinema atmosphere, no text",
+                ],
+            },
+            {
+                "chapter_no": 2,
+                "label": "The Nuclear Shadow & The Bootstrap Paradox",
+                "card_kicker": "CHAPTER 02 — THE PARADOX", "card_headline": "EFFECT WITHOUT CAUSE", "card_sub": "The Bootstrap Paradox Explained", "card_accent": (56, 189, 248),
+                "narration": (
+                    "Looming behind every quiet breakfast table in Winden are two giant nuclear cooling towers pouring grey steam into a bruised sky. "
+                    "Psychologically, the power plant represents the unspoken secret every family buries underground — the toxic truth everyone pretends not to see until it leaks out and poisons the next generation. "
+                    "And inside that shadow lies the concept that breaks the human brain: the Bootstrap Paradox. "
+                    "Imagine someone hands you a blueprint for a time machine, you build it, travel back in time, and hand that exact blueprint to your younger self. "
+                    "Who actually invented it? Nobody. It is an effect with no original cause — and in DARK, even human beings become Bootstrap Paradoxes."
+                ),
+                "ai_scenes": [
+                    "wide aerial cinematic shot over a dense dark misty pine forest toward two massive concrete nuclear cooling towers releasing slow white steam into a stormy grey sky, Nordic noir color palette, no text",
+                    "macro cinematic shot of an intricate antique brass mechanical time machine with spinning golden gears and glowing blue energy rings in a dark candlelit wooden workshop, chiaroscuro lighting, no text",
+                ],
+            },
+            {
+                "chapter_no": 3,
+                "label": "Schopenhauer & The Illusion of Free Will",
+                "card_kicker": "CHAPTER 03 — FREE WILL", "card_headline": "YOU CANNOT WANT WHAT YOU WANT", "card_sub": "Jonas, The Stranger & Adam", "card_accent": (245, 158, 11),
+                "narration": (
+                    "The show opens with a chilling quote from philosopher Arthur Schopenhauer: a man can do what he wants, but he cannot want what he wants. "
+                    "Every character in Winden believes they are fighting fate. Yet their very desperation to change the past is the exact gear that forces the past to happen. "
+                    "Watch Jonas. He begins as the purest soul in Winden — a boy simply trying to save his father and the girl he loves. "
+                    "Thirty-three years of grief turn him into the Stranger, convinced one more calculation will break the knot. "
+                    "Sixty-six years of heartbreak turn him into Adam — a man so consumed by loss that he wants to erase time itself."
+                ),
+                "ai_scenes": [
+                    "close-up cinematic shot of a vintage brass pocket watch on a rain-soaked dark wooden windowsill at night, cold blue moonlight and faint warm amber reflection, shallow depth of field, 35mm film, no text",
+                    "moody cinematic shot of a solitary figure in a wet yellow raincoat walking along a fog-covered empty forest road at twilight, tall dark pine trees, melancholic teal and amber grading, no text",
+                ],
+            },
+            {
+                "chapter_no": 4,
+                "label": "Adam vs. Eva & Generational Trauma",
+                "card_kicker": "CHAPTER 04 — TWO WORLDS", "card_headline": "ADAM vs. EVA", "card_sub": "The Red Thread of Generational Trauma", "card_accent": (220, 38, 38),
+                "narration": (
+                    "Eventually the story splits reality in two. Adam's world wants to destroy the knot to end all suffering. "
+                    "Eva's world wants to preserve the knot forever so her child survives. "
+                    "That is not just sci-fi world-building — it is the ultimate psychological battle inside every grieving mind: the urge to erase what hurt us versus the terror of letting go. "
+                    "And notice the single crimson thread tied through the caves and across the bunker walls. "
+                    "In real psychology, we call that generational trauma. Unhealed wounds do not vanish when a decade ends — they travel forward through silence and fear, turning children into the exact parents they swore never to become."
+                ),
+                "ai_scenes": [
+                    "surreal symmetrical wide shot of a misty forest road split into two mirrored reflections, left side cold midnight blue rain and right side eerie golden twilight fog, 70mm cinema look, no text",
+                    "cinematic tracking shot following a single taut crimson red thread tied along dark wet underground cave rock walls illuminated by a flickering flashlight beam, psychological thriller mood, no text",
+                ],
+            },
+            {
+                "chapter_no": 5,
+                "label": "Why Your Brain Obsesses Over DARK at 2 AM",
+                "card_kicker": "CHAPTER 05 — THE OBSESSION", "card_headline": "WHY IT HAUNTS YOU", "card_sub": "The Zeigarnik Effect & The Origin World", "card_accent": (168, 85, 247),
+                "narration": (
+                    "Why do viewers finish DARK and still lie awake at two in the morning mapping timelines in their head? "
+                    "Psychologists call it the Zeigarnik Effect combined with pattern hunger. Your brain is wired to close unfinished loops. "
+                    "When a story proves that the beginning is the end and the end is the beginning, your mind keeps spinning long after the credits fade. "
+                    "And then comes the final revelation: neither Adam's world nor Eva's world was ever meant to exist. "
+                    "Both fractured universes were born from one single broken father — H.G. Tannhaus — who built a machine in 1986 because he could not bear losing his family on a rainy night."
+                ),
+                "ai_scenes": [
+                    "dimly lit nocturnal study room at 2 AM, old wooden desk covered in vintage yellowed photographs and circular timeline maps, faint rain outside tall window, moody blue-green and warm lamp light, no text",
+                    "glowing sphere of swirling golden and sapphire cosmic light hovering inside a dark concrete underground chamber, shimmering light fracturing into two parallel energy ripples, 70mm IMAX look, no text",
+                ],
+            },
+            {
+                "chapter_no": 6,
+                "label": "The Only Way to Break the Knot",
+                "card_kicker": "CHAPTER 06 — THE EXIT", "card_headline": "THE BEGINNING IS THE END", "card_sub": "Letting go breaks the loop", "card_accent": (234, 179, 8),
+                "narration": (
+                    "For three seasons, everyone tried to defeat the loop with more control, more violence, more time travel — and every attempt only tightened the knot. "
+                    "The loop finally breaks only when Jonas and Martha do the one thing nobody else could: they let go of their own existence to save a family they will never meet, on a rain-slicked bridge in the Origin World. "
+                    "As their worlds dissolve into golden dust, DARK leaves us with one unforgettable truth: what we know is a drop, what we do not know is an ocean. "
+                    "The loops in our own lives never break when we fight the past harder. They break the moment we accept what happened, release the grip, and step out of the cave into a new timeline. "
+                    "Which twist in DARK stayed with you the longest? Drop it in the comments, and subscribe to Dopamine and Digital for more late-night cinema psychology."
+                ),
+                "ai_scenes": [
+                    "quiet stone bridge in a misty European town at night during gentle silver rain, warm streetlamps reflecting on wet cobblestones, glowing golden dust particles drifting upward into the night sky, no text",
+                    "peaceful rising aerial shot above a misty German pine forest at dawn, first soft golden sunlight breaking through stormy clouds over wet treetops, serene cathartic ending, 70mm IMAX look, no text",
+                ],
+            },
+        ],
+    },
 }
 
 
@@ -352,6 +472,21 @@ def _build_ass(chapters: list[dict[str, Any]], durs: list[float], ass_path: Path
     ass_path.write_text(hdr + "\n".join(ev) + "\n", encoding="utf-8")
 
 
+def _render_ai_video_clip(clip_path: Path, dur: float, out_mp4: Path) -> Path:
+    """Scale and loop a Wan2GP moving AI cinema .mp4 clip smoothly to 1920x1080 24fps."""
+    vf = "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=24,eq=contrast=1.06:saturation=1.05,format=yuv420p"
+    subprocess.run(
+        [
+            "ffmpeg", "-y", "-stream_loop", "-1", "-i", str(clip_path),
+            "-t", f"{dur:.3f}", "-vf", vf,
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+            "-pix_fmt", "yuv420p", "-r", "24", "-an", str(out_mp4),
+        ],
+        check=True, capture_output=True,
+    )
+    return out_mp4
+
+
 def _render_ken_burns(img: Path, dur: float, idx: int, out_mp4: Path) -> Path:
     frames = max(30, int(round(dur * 30)))
     zp = f"zoompan=z='min(zoom+0.0005,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1920x1080:fps=30" if idx % 2 == 0 else f"zoompan=z='if(lte(zoom,1.0),1.12,max(1.0,zoom-0.0005))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1920x1080:fps=30"
@@ -508,6 +643,18 @@ def main() -> None:
             cp = _render_card(ch["card_kicker"], ch["card_headline"], ch["card_sub"], ch["card_accent"], work / "img" / f"c{cno}_card.png")
             segs.append(_render_ken_burns(cp, card_d, 0, work / "clips" / f"c{cno}_card.mp4"))
         for idx, (pr, sd) in enumerate(zip(prompts, seg_durs), 1):
+            if spec.get("ai_video_clips_mode") and gd_clips:
+                cl = gd_clips[g_idx % len(gd_clips)]
+                seg_out = work / "clips" / f"c{cno}_{idx}.mp4"
+                _render_ai_video_clip(cl, sd, seg_out)
+                if hero_ai is None and cno == 1 and idx == 1:
+                    hero_p = work / "img" / "hero_ai_clip_frame.png"
+                    subprocess.run(["ffmpeg", "-y", "-ss", "0.8", "-i", str(cl), "-frames:v", "1", "-vf", "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720", str(hero_p)], check=False, capture_output=True)
+                    if hero_p.exists() and hero_p.stat().st_size > 3000:
+                        hero_ai = hero_p
+                segs.append(seg_out)
+                g_idx += 1
+                continue
             ip = work / "img" / f"c{cno}_{idx}.png"
             raw_b = _call_cf_flux_strict(pr, steps=4)
             if raw_b:
@@ -567,7 +714,9 @@ def main() -> None:
         ch_lines.append(f"{mm}:{ss:02d} {ch['label']}")
         cur += d
     src_lines = "\n".join(f"- {t}: {u}" for t, u in spec["sources"])
-    desc = f"{spec['title']} — Cinema Psychology Deep-Dive on Dopamine & Digital.\n\nChapters:\n" + "\n".join(ch_lines) + f"\n\nSources:\n{src_lines}\n\nVisuals: AI-generated cinema illustrations combined with brief muted film commentary excerpts under Fair Use.\n\n#Dune #StarWars #MoviePsychology #DopamineAndDigital"
+    hashtags = spec.get("hashtags", "#CinemaPsychology #MoviePsychology #DopamineAndDigital")
+    vis_note = "100% original AI cinema visuals crafted with Wan2GP." if spec.get("ai_video_clips_mode") else "AI-generated cinema illustrations combined with brief muted film commentary excerpts under Fair Use."
+    desc = f"{spec['title']} — Cinema Psychology Deep-Dive on Dopamine & Digital.\n\nChapters:\n" + "\n".join(ch_lines) + f"\n\nSources:\n{src_lines}\n\nVisuals: {vis_note}\n\n{hashtags}"
 
     locs = _generate_14_localizations(spec["title"], desc)
     creds = Credentials.from_authorized_user_file("data/youtube_token.json")
