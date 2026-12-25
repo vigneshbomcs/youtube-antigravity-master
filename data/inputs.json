@@ -5201,6 +5201,65 @@
       "completed_at": "2026-12-25T10:49:38.679112+00:00",
       "output_dir": "output/2026-12-25_planning_fallacy_time_underestimation",
       "youtube_url": "https://youtube.com/shorts/y05_jZzFKV8"
+    },
+    {
+      "id": "item_085",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "attention_residue_phone_glance",
+      "topic": "Attention Residue: Why A Two-Second Phone Glance Ruins Twenty Minutes Of Focus (Older Days vs. Today)",
+      "psych_principle": "Attention Residue",
+      "title_variants": [
+        "Why A 2-Second Phone Glance Ruins 20 Minutes Of Focus",
+        "The Hidden Brain Lag Nobody Talks About (Attention Residue)",
+        "Why Your Brain Feels Foggy Even With Your Phone Face Down"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You put your phone face down to focus... yet for twenty minutes, your brain feels weirdly foggy.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In older days, once a conversation ended, your mind moved on. Today, you glance at one text for two seconds... and go right back to work.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Researcher Sophie Leroy tested why that tiny peek kills your flow... and discovered your brain cannot snap cleanly between tasks.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Like a hidden tab draining your battery, part of your memory stays stuck on that message... slowing down the work right in front of you.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Attention Residue... when part of your focus stays stuck on a previous task, weakening whatever you do next.",
+          "definition_title": "ATTENTION RESIDUE",
+          "definition_text": "When part of your focus stays stuck on a previous task, slowing down your next one.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Before deep work, leave your phone in another room for thirty minutes. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-25T16:12:18.964497+00:00",
+      "output_dir": "output/2026-12-25_attention_residue_phone_glance",
+      "youtube_url": "https://youtube.com/shorts/xHDPD_nQBG8"
     }
   ]
 }
