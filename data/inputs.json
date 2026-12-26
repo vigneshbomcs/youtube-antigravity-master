@@ -5437,6 +5437,65 @@
       "completed_at": "2026-12-26T15:53:11.605472+00:00",
       "output_dir": "output/2026-12-26_mere_exposure_effect_repetition_trap",
       "youtube_url": "https://youtube.com/shorts/Fm0Qo4ZJDZg"
+    },
+    {
+      "id": "item_089",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "pygmalion_effect_hidden_genius_study",
+      "topic": "The Pygmalion Effect: Why People Become What You Expect Them To Be",
+      "psych_principle": "The Pygmalion Effect",
+      "title_variants": [
+        "How A Fake Test Raised Real IQ Scores",
+        "The Psychology Trick That Quietly Unlocks Potential",
+        "Why Other People's Expectations Rewire Your Performance"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Picture picking five kids out of a hat and whispering to their teacher... these five are secret geniuses.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In 1968, psychologist Robert Rosenthal actually ran this test. He ignored the real scores and named twenty percent of students at random...",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "He told teachers those kids were about to bloom. Eight months later, those random kids actually scored higher on real IQ tests.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Expecting brilliance made teachers smile more, ask tougher questions, and wait an extra second for answers... giving those kids room to thrive.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Pygmalion Effect... when someone's belief in you subtly changes how they treat you, lifting your performance to match.",
+          "definition_title": "THE PYGMALION EFFECT",
+          "definition_text": "Higher expectations subtly change how others treat you, causing you to perform better.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Choose people who expect your best, and pass that belief on. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-26T19:26:52.491549+00:00",
+      "output_dir": "output/2026-12-26_pygmalion_effect_hidden_genius_study",
+      "youtube_url": "https://youtube.com/shorts/JWAsJNdeS-s"
     }
   ]
 }
