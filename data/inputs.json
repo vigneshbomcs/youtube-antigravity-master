@@ -5378,6 +5378,65 @@
       "completed_at": "2026-12-26T10:50:50.601050+00:00",
       "output_dir": "output/2026-12-26_bystander_effect_intercom_seizure_study",
       "youtube_url": "https://youtube.com/shorts/5fnW6I_6hTM"
+    },
+    {
+      "id": "item_088",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "mere_exposure_effect_repetition_trap",
+      "topic": "The Mere Exposure Effect: Why Repetition Tricks Your Brain Into Liking Things (Older Days vs. Today)",
+      "psych_principle": "The Mere Exposure Effect",
+      "title_variants": [
+        "Why You Start Liking Songs You Used To Hate",
+        "The Psychology Trick Algorithms Use To Make You Buy Things",
+        "Why Seeing Something 10 Times Tricks Your Brain"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Last week, you hated a new song. Today, you're humming it in the shower.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "The song didn't change... your brain did. In a classic study, people saw random symbols... some once, others twenty times.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "The symbols meant nothing. Yet people rated the repeated ones way more likable... just because they looked familiar.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In older days, familiar meant safe... if something appeared near your tribe without harm, you trusted it. Today, feeds repeat ads and trends until familiar feels like favorite.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Mere Exposure Effect... your brain automatically prefers whatever it sees repeatedly. Before you buy into viral hype, ask... do I actually like this, or did I just see it ten times?",
+          "definition_title": "MERE EXPOSURE EFFECT",
+          "definition_text": "Your brain naturally likes things more simply because it sees them repeatedly.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "That one pause breaks the spell. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-26T15:53:11.605472+00:00",
+      "output_dir": "output/2026-12-26_mere_exposure_effect_repetition_trap",
+      "youtube_url": "https://youtube.com/shorts/Fm0Qo4ZJDZg"
     }
   ]
 }
