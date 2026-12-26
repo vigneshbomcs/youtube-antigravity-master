@@ -5319,6 +5319,65 @@
       "completed_at": "2026-12-25T20:15:51.650307+00:00",
       "output_dir": "output/2026-12-25_hedonic_hunger_ghrelin_food_reels",
       "youtube_url": "https://youtube.com/shorts/0mmgXnzvXbY"
+    },
+    {
+      "id": "item_087",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "bystander_effect_intercom_seizure_study",
+      "topic": "The Bystander Effect: Why Crowds Freeze When Someone Needs Help",
+      "psych_principle": "The Bystander Effect (Diffusion of Responsibility)",
+      "title_variants": [
+        "Why Crowds Freeze When Someone Needs Help",
+        "The 1968 Seizure Study: The Bystander Effect",
+        "Why Nobody Answers In A Crowded Group Chat"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You hear someone in the next room collapse and gasp for help. You'd sprint to save them immediately... right?",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In 1968, researchers tested this exact scenario. They placed students in isolated booths to talk over an intercom. Suddenly... an actor faked a violent medical seizure, crying out that he was dying.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "When a student believed they were the only person listening, eighty-five percent bolted out of the room to rescue him within seconds.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "But when students were told four other people were also listening... only thirty-one percent moved. Most sat completely paralyzed, quietly assuming someone else had already handled it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Bystander Effect... a psychological glitch where the larger the crowd or group chat, the less personal responsibility each individual feels to take action.",
+          "definition_title": "THE BYSTANDER EFFECT",
+          "definition_text": "A psychological bias where people fail to help because they assume others will act.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time you need urgent help, never shout to a crowd. Point directly at one person. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-26T10:50:50.601050+00:00",
+      "output_dir": "output/2026-12-26_bystander_effect_intercom_seizure_study",
+      "youtube_url": "https://youtube.com/shorts/5fnW6I_6hTM"
     }
   ]
 }
