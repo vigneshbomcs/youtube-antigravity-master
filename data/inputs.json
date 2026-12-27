@@ -5614,6 +5614,65 @@
       "completed_at": "2026-12-27T16:27:21.566443+00:00",
       "output_dir": "output/2026-12-27_sunk_cost_fallacy_bad_movie_trap",
       "youtube_url": "https://youtube.com/shorts/jWTQ1MPsgMk"
+    },
+    {
+      "id": "item_092",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "mere_urgency_effect_inbox_trap",
+      "topic": "The Mere-Urgency Effect: Why Tiny Pings Hijack Your Whole Morning (Older Days vs. Today)",
+      "psych_principle": "The Mere-Urgency Effect",
+      "title_variants": [
+        "Why You Answer Tiny Emails Instead of Doing Real Work",
+        "The Mere-Urgency Effect: How Pings Hijack Your Brain",
+        "Why Urgent Tasks Trick You Into Ignoring Important Ones"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You plan a productive morning... then spend two hours answering tiny, pointless emails.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In the older days, urgent meant survival... a sudden storm, or real danger. So your brain evolved to drop everything for a countdown.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In a 2018 study, people chose between two simple tasks... one paid more with no rush, while the other paid less with a ten-minute timer.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Shockingly, people picked the smaller payout... just to beat the clock. Today, red badges and pings hijack that exact same alarm.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Mere-Urgency Effect... chasing tasks with a ticking clock instead of tasks that actually matter. Try doing one important thing before opening your inbox.",
+          "definition_title": "THE MERE-URGENCY EFFECT",
+          "definition_text": "Choosing tasks with urgent deadlines over tasks that bring bigger rewards.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Don't let fake urgency steal your best focus. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-27T19:22:51.882000+00:00",
+      "output_dir": "output/2026-12-27_mere_urgency_effect_inbox_trap",
+      "youtube_url": "https://youtube.com/shorts/5MvhOWg4RrI"
     }
   ]
 }
