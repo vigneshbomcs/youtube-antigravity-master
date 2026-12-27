@@ -5555,6 +5555,65 @@
       "completed_at": "2026-12-27T10:48:27.360746+00:00",
       "output_dir": "output/2026-12-27_foot_in_the_door_billboard_study",
       "youtube_url": "https://youtube.com/shorts/DTiom1ESOI4"
+    },
+    {
+      "id": "item_091",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "sunk_cost_fallacy_bad_movie_trap",
+      "topic": "The Sunk Cost Fallacy: Why You Refuse To Quit Things You Already Hate",
+      "psych_principle": "Sunk Cost Fallacy",
+      "title_variants": [
+        "Why Your Brain Refuses To Quit Things You Hate",
+        "The Hidden Trap Keeping You In Bad Choices",
+        "Why You Finish Terrible Movies (Sunk Cost Fallacy)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You\u2019re forty minutes into an awful movie... completely bored... yet you still refuse to leave.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Why? You already bought the ticket... and walking out feels like wasting your money.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In a 1985 study, people chose between two overlapping ski trips... a fun fifty-dollar trip, or a dull hundred-dollar one. Most picked the miserable trip... just because it cost more.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your brain hates admitting a loss... so it burns extra hours trying to rescue a bad deal, even though that money is gone either way.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Sunk Cost Fallacy... sticking with a bad choice just because you already invested in it. Ask yourself... would I start this fresh today?",
+          "definition_title": "SUNK COST FALLACY",
+          "definition_text": "Sticking with a bad choice just because you already invested time, money, or effort.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Stop paying twice for one mistake. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-27T16:27:21.566443+00:00",
+      "output_dir": "output/2026-12-27_sunk_cost_fallacy_bad_movie_trap",
+      "youtube_url": "https://youtube.com/shorts/jWTQ1MPsgMk"
     }
   ]
 }
