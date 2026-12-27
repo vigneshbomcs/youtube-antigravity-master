@@ -5496,6 +5496,65 @@
       "completed_at": "2026-12-26T19:26:52.491549+00:00",
       "output_dir": "output/2026-12-26_pygmalion_effect_hidden_genius_study",
       "youtube_url": "https://youtube.com/shorts/JWAsJNdeS-s"
+    },
+    {
+      "id": "item_090",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "foot_in_the_door_billboard_study",
+      "topic": "The Foot-in-the-Door Technique: Why Small Favors Trap You Into Big Demands",
+      "psych_principle": "Foot-in-the-Door Technique",
+      "title_variants": [
+        "Why One Tiny 'Yes' Traps You Into Big Demands",
+        "The 1966 Billboard Experiment That Tricked Everyone",
+        "How Apps Trick Your Brain With The Foot-in-the-Door Technique"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "In 1966, researchers knocked on suburban doors, asking homeowners to plant a massive, ugly billboard right on their front lawn.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "It completely blocked their front window. Naturally... over eighty percent slammed the door in disgust.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Yet on another street, seventy-six percent happily agreed to the exact same eyesore. The twist? Two weeks earlier, researchers had only asked them to place a tiny, three-inch paper sticker in their window.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Because they agreed to that harmless micro-step... their brain silently adopted a new identity. Rejecting the giant billboard suddenly felt contradictory to who they were.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Foot-in-the-Door Technique... the psychological rule where agreeing to a small initial request makes you far more likely to accept a massive demand later. It's why apps ask for a quick free login... right before pitching an expensive subscription.",
+          "definition_title": "FOOT-IN-THE-DOOR TECHNIQUE",
+          "definition_text": "A compliance trap where saying yes to a tiny favor primes your brain to agree to a much larger demand.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Guard your boundaries, beware the micro-yes... and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-27T10:48:27.360746+00:00",
+      "output_dir": "output/2026-12-27_foot_in_the_door_billboard_study",
+      "youtube_url": "https://youtube.com/shorts/DTiom1ESOI4"
     }
   ]
 }
