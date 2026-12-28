@@ -303,6 +303,13 @@ EPISODES: dict[str, dict[str, Any]] = {
         "split_screen_mode": False,
         "ai_video_clips_mode": False,
         "real_clips_overlay_mode": True,
+        "chapter_clip_sequence": {
+            "1": [("irandu", "vaanam"), ("irandu", "vaanam"), ("irandu", "vaanam"), ("irandu", "vaanam"), ("irandu", "vaanam"), ("irandu", "vaanam")],
+            "2": [("time traveler", "wife"), ("time traveler", "wife"), ("dark",), ("dark",), ("time traveler", "wife"), ("irandu", "vaanam"), ("irandu", "vaanam")],
+            "3": [("your name",), ("your name",), ("your name",), ("interstellar",), ("interstellar",), ("interstellar",), ("your name",)],
+            "4": [("time traveler", "wife"), ("dark",), ("irandu", "vaanam"), ("interstellar",), ("your name",), ("dark",)],
+            "5": [("irandu", "vaanam"), ("irandu", "vaanam"), ("time traveler", "wife"), ("your name",), ("irandu", "vaanam")],
+        },
         "thumbnail_badge": "IRANDU VAANAM EXPLAINED",
         "thumbnail_headline": [
             "TWO SKIES,",
@@ -713,55 +720,116 @@ def _overlay_split_screen(base_mp4: Path, clips: list[Path], spec: dict[str, Any
     return out_mp4, (hero if hero.exists() and hero.stat().st_size > 5000 else None)
 
 
-def _overlay_real_clips_fullframe(base_mp4: Path, gd_clips: list[Path], total_dur: float, work: Path, out_mp4: Path) -> Path:
-    """Overlay crisp muted 3.5-4.0s Fair-Use full-frame movie clips at 0:00 hook + evenly across the documentary."""
+def _overlay_real_clips_fullframe(
+    base_mp4: Path, gd_clips: list[Path], spec: dict[str, Any], ch_durs: list[float], total_dur: float, work: Path, out_mp4: Path
+) -> tuple[Path, Path | None]:
+    """Chapter-synced Fair-Use full-frame movie cutter: extracts crisp muted 3.6s cuts per movie at the exact chapter discussing it."""
     usable = [p for p in gd_clips if _probe_duration(p) >= 2.0]
     if not usable:
         shutil.copy2(base_mp4, out_mp4)
-        return out_mp4
-    # Place 0:00 instant hook + evenly spaced 3.8s commentary cuts (~12-16 cuts max)
-    n_cuts = min(max(len(usable), 10), 16)
-    slots = [0.5]
-    if n_cuts > 1 and total_dur > 25:
-        step = (total_dur - 16.0) / float(n_cuts - 1)
-        for i in range(1, n_cuts):
-            slots.append(round(10.0 + i * step, 2))
-    inputs = ["-i", str(base_mp4)]
-    fc_parts = []
-    cur = "[0:v]"
-    for idx, st in enumerate(slots):
-        cl = usable[idx % len(usable)]
-        cdur = _probe_duration(cl)
-        cut_d = min(3.8, max(2.2, cdur - 0.3))
-        # Smart auto-cutter: for long trailers/videos (>20s), skip intro logos & outro cards and sample evenly across the middle 80%!
+        return out_mp4, None
+
+    def _find_clip(kws: tuple[str, ...]) -> Path:
+        for kw in kws:
+            for p in usable:
+                if kw.lower() in p.name.lower():
+                    return p
+        return usable[0]
+
+    # Build chapter-synced schedule: (start_time_in_doc, source_clip_path, occurrence_index_for_that_clip)
+    plan: list[tuple[float, Path]] = []
+    ch_kw_map: dict[int, list[tuple[str, ...]]] = spec.get("chapter_clip_sequence") or {}
+    cur_t = 0.0
+    for ch_idx, cdur in enumerate(ch_durs, 1):
+        seq = ch_kw_map.get(ch_idx) or ch_kw_map.get(str(ch_idx))
+        if seq:
+            # Place cuts evenly across this chapter (skipping chapter card first 3.6s except Ch 1 which starts at 0.3s!)
+            first_offset = 0.3 if ch_idx == 1 else 3.8
+            usable_span = max(4.0, cdur - first_offset - 2.0)
+            n = len(seq)
+            for i, kws in enumerate(seq):
+                st = round(cur_t + first_offset + (usable_span * i / float(max(1, n))), 2)
+                plan.append((st, _find_clip(tuple(kws))))
+        else:
+            st = round(cur_t + (0.3 if ch_idx == 1 else 4.0), 2)
+            plan.append((st, usable[(ch_idx - 1) % len(usable)]))
+        cur_t += cdur
+
+    # Count total occurrences per clip so we sample evenly across middle 80% of trailers/movies!
+    clip_totals: dict[Path, int] = {}
+    for _, cp in plan:
+        clip_totals[cp] = clip_totals.get(cp, 0) + 1
+    clip_seen: dict[Path, int] = {}
+
+    # Pre-extract tiny 3.6s 1080p muted cuts using fast input-side -ss seeking (low RAM even on full movies!)
+    cut_dir = work / "real_cuts"
+    cut_dir.mkdir(parents=True, exist_ok=True)
+    extracted: list[tuple[float, float, Path]] = []
+    hero_thumb: Path | None = None
+
+    for idx, (st, cp) in enumerate(plan):
+        cdur = _probe_duration(cp)
+        cut_d = min(3.6, max(2.2, cdur - 0.5))
+        occ = clip_seen.get(cp, 0)
+        clip_seen[cp] = occ + 1
+        tot = max(1, clip_totals[cp])
         if cdur > 20.0:
-            occ = idx // len(usable)
-            total_occ = max(1, (n_cuts + len(usable) - 1) // len(usable))
-            frac = 0.14 + (0.72 * (occ + 0.5) / float(total_occ))
+            # Skip studio logos (first 12%) & end credits/cards (last 14%)
+            frac = 0.12 + (0.74 * (occ + 0.5) / float(tot))
             ss = round(min(cdur - cut_d - 0.5, max(3.0, cdur * frac)), 2)
         else:
-            ss = round(min(max(0.0, cdur - cut_d - 0.1), (idx * 1.1) % max(0.2, cdur - cut_d)), 2)
-        in_idx = idx + 1
-        inputs += ["-ss", f"{ss:.2f}", "-t", f"{cut_d:.2f}", "-i", str(cl)]
-        v_lbl = f"rc{idx}"
-        nxt = f"v{idx}"
-        fc_parts.append(
-            f"[{in_idx}:v]scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=24,"
-            f"eq=contrast=1.05:saturation=1.05,fade=t=in:st=0:d=0.25,fade=t=out:st={max(0.1, cut_d-0.25):.2f}:d=0.25,"
-            f"setpts=PTS-STARTPTS+{st:.2f}/TB[{v_lbl}]"
+            ss = round(min(max(0.0, cdur - cut_d - 0.1), (occ * 1.3) % max(0.2, cdur - cut_d)), 2)
+
+        seg_p = cut_dir / f"cut_{idx:02d}.mp4"
+        vf = (
+            f"scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=24,"
+            f"eq=contrast=1.05:saturation=1.06,fade=t=in:st=0:d=0.2,fade=t=out:st={max(0.1, cut_d-0.2):.2f}:d=0.2,format=yuv420p"
         )
-        fc_parts.append(f"{cur}[{v_lbl}]overlay=0:0:enable='between(t,{st:.2f},{st+cut_d:.2f})':eof_action=pass[{nxt}]")
-        cur = f"[{nxt}]"
-    fc = ";".join(fc_parts)
-    cmd = [
-        "ffmpeg", "-y", *inputs, "-filter_complex", fc,
-        "-map", cur, "-map", "0:a:0",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
-        "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(out_mp4),
-    ]
-    subprocess.run(cmd, check=True, capture_output=True, timeout=600)
-    logger.info("Overlaid %d crisp muted Fair-Use real movie cuts across %.1fs video.", len(slots), total_dur)
-    return out_mp4
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-ss", f"{ss:.2f}", "-i", str(cp), "-t", f"{cut_d:.2f}",
+                "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-an", str(seg_p)
+            ],
+            check=True, capture_output=True, timeout=90,
+        )
+        extracted.append((st, cut_d, seg_p))
+        if hero_thumb is None and idx == 1:
+            tp = work / "img" / "hero_real_thumb.png"
+            subprocess.run(["ffmpeg", "-y", "-ss", "1.2", "-i", str(seg_p), "-frames:v", "1", "-vf", "scale=1280:720", str(tp)], check=False, capture_output=True)
+            if tp.exists() and tp.stat().st_size > 4000:
+                hero_thumb = tp
+
+    # Overlay pre-extracted cuts cleanly in chunks of 10 to keep FFmpeg memory super light
+    cur_base = base_mp4
+    chunk_size = 10
+    for c_i in range(0, len(extracted), chunk_size):
+        batch = extracted[c_i : c_i + chunk_size]
+        step_out = work / f"overlay_pass_{c_i}.mp4"
+        inputs = ["-i", str(cur_base)]
+        fc_parts = []
+        v_cur = "[0:v]"
+        for j, (st, cut_d, seg_p) in enumerate(batch):
+            inputs += ["-i", str(seg_p)]
+            in_idx = j + 1
+            lbl = f"s{j}"
+            nxt = f"v{j}"
+            fc_parts.append(f"[{in_idx}:v]setpts=PTS-STARTPTS+{st:.2f}/TB[{lbl}]")
+            fc_parts.append(f"{v_cur}[{lbl}]overlay=0:0:enable='between(t,{st:.2f},{st+cut_d:.2f})':eof_action=pass[{nxt}]")
+            v_cur = f"[{nxt}]"
+        subprocess.run(
+            [
+                "ffmpeg", "-y", *inputs, "-filter_complex", ";".join(fc_parts),
+                "-map", v_cur, "-map", "0:a:0",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+                "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(step_out),
+            ],
+            check=True, capture_output=True, timeout=600,
+        )
+        cur_base = step_out
+
+    shutil.move(str(cur_base), str(out_mp4))
+    logger.info("Overlaid %d chapter-synced Fair-Use movie cuts across %.1fs video.", len(extracted), total_dur)
+    return out_mp4, hero_thumb
 
 
 def _generate_14_localizations(title: str, desc: str) -> dict[str, dict[str, str]]:
@@ -904,8 +972,10 @@ def main() -> None:
             gd_thumb = sp_thumb
     elif gd_clips and spec.get("real_clips_overlay_mode"):
         hyb = work / "hybrid_real.mp4"
-        _overlay_real_clips_fullframe(final_mp4, gd_clips, total_dur, work, hyb)
+        _, real_thumb = _overlay_real_clips_fullframe(final_mp4, gd_clips, spec, ch_durs, total_dur, work, hyb)
         shutil.move(str(hyb), str(final_mp4))
+        if gd_thumb is None and real_thumb is not None:
+            gd_thumb = real_thumb
 
     # 5. Build custom 1280x720 thumbnail
     thumb_png = out_root / f"{spec['slug']}_thumb.png"
