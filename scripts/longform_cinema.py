@@ -733,7 +733,14 @@ def _overlay_real_clips_fullframe(base_mp4: Path, gd_clips: list[Path], total_du
         cl = usable[idx % len(usable)]
         cdur = _probe_duration(cl)
         cut_d = min(3.8, max(2.2, cdur - 0.3))
-        ss = round(min(max(0.0, cdur - cut_d - 0.1), (idx * 1.1) % max(0.2, cdur - cut_d)), 2)
+        # Smart auto-cutter: for long trailers/videos (>20s), skip intro logos & outro cards and sample evenly across the middle 80%!
+        if cdur > 20.0:
+            occ = idx // len(usable)
+            total_occ = max(1, (n_cuts + len(usable) - 1) // len(usable))
+            frac = 0.14 + (0.72 * (occ + 0.5) / float(total_occ))
+            ss = round(min(cdur - cut_d - 0.5, max(3.0, cdur * frac)), 2)
+        else:
+            ss = round(min(max(0.0, cdur - cut_d - 0.1), (idx * 1.1) % max(0.2, cdur - cut_d)), 2)
         in_idx = idx + 1
         inputs += ["-ss", f"{ss:.2f}", "-t", f"{cut_d:.2f}", "-i", str(cl)]
         v_lbl = f"rc{idx}"
