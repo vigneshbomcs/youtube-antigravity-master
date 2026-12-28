@@ -5673,6 +5673,65 @@
       "completed_at": "2026-12-27T19:22:51.882000+00:00",
       "output_dir": "output/2026-12-27_mere_urgency_effect_inbox_trap",
       "youtube_url": "https://youtube.com/shorts/5MvhOWg4RrI"
+    },
+    {
+      "id": "item_093",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "halo_effect_attractive_bias",
+      "topic": "Why You Think Attractive People Are Smarter (The Halo Effect)",
+      "psych_principle": "The Halo Effect",
+      "title_variants": [
+        "Why You Think Attractive People Are Smarter (The Halo Effect)",
+        "Why Sharp Dressers Always Win Job Interviews (The Halo Effect)",
+        "The Hidden Brain Bias That Tricks You Into Trusting Charm"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "In 1972, researchers gave experienced teachers the exact same fifth-grade essay... identical handwriting, identical spelling mistakes.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "The only difference was the photo clipped to the top. One showed an adorable, neat kid... the other showed a scruffy, untidy kid.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "The result was wild. Teachers overwhelmingly scored the attractive kid higher, predicting they were genuinely more intelligent and destined for greater success.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In ancestral times, neat symmetry signaled vitality and health. Today, your brain still takes one visible positive trait\u2014like charm or sharp clothes\u2014and blindly assumes that person is also trustworthy, competent, and kind.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Halo Effect... a mental shortcut where your brain lets one standout quality glow so brightly, it blinds you to who someone really is.",
+          "definition_title": "THE HALO EFFECT",
+          "definition_text": "A cognitive bias where one positive trait makes you assume someone excels at everything else.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Separate personal charm from actual competence. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-28T12:07:18.630420+00:00",
+      "output_dir": "output/2026-12-28_halo_effect_attractive_bias",
+      "youtube_url": "https://youtube.com/shorts/e_9GKGL2QPM"
     }
   ]
 }
