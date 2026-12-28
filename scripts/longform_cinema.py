@@ -181,6 +181,7 @@ EPISODES: dict[str, dict[str, Any]] = {
         "title": "DARK (Netflix) Explained: Why Your Brain Cannot Escape the 33-Year Time Loop",
         "split_screen_mode": False,
         "ai_video_clips_mode": True,
+        "clip_filename_prefix": "2026-12-28",
         "thumbnail_badge": "CINEMA PSYCHOLOGY",
         "thumbnail_headline": ("DARK", "THE 33-YEAR", "MIND LOOP"),
         "hashtags": "#DARKNetflix #DARKExplained #CinemaPsychology #TimeLoop #DopamineAndDigital",
@@ -614,6 +615,14 @@ def main() -> None:
 
     # 1. Pre-fetch Google Drive real clips
     gd_clips, gd_thumb = _download_gdrive_clips(gdrive_url, work / "gdrive")
+    prefix = str(spec.get("clip_filename_prefix") or "").strip()
+    if prefix and gd_clips:
+        filtered = sorted([p for p in gd_clips if prefix in p.name], key=lambda p: p.name)
+        if filtered:
+            logger.info("Filtered Google Drive clips by '%s': %d -> %d clips (in scene order)", prefix, len(gd_clips), len(filtered))
+            gd_clips = filtered
+    else:
+        gd_clips = sorted(gd_clips, key=lambda p: p.name)
 
     # 2. Synthesize Edge-TTS per chapter (0 quota limits!)
     chapters = spec["chapters"]
