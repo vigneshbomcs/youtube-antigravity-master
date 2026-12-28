@@ -297,6 +297,147 @@ EPISODES: dict[str, dict[str, Any]] = {
             },
         ],
     },
+    "ep10": {
+        "slug": "irandu_vaanam_explained_time_theory_vs_time_travelers_wife_dark",
+        "title": "I Just Watched Irandu Vaanam \u2014 And Its Time Theory Broke Me (vs. The Time Traveler's Wife & DARK)",
+        "split_screen_mode": False,
+        "ai_video_clips_mode": False,
+        "real_clips_overlay_mode": True,
+        "thumbnail_badge": "IRANDU VAANAM EXPLAINED",
+        "thumbnail_headline": [
+            "TWO SKIES,",
+            "TWO LAWS",
+            "OF TIME"
+        ],
+        "hashtags": "#IranduVaanam #IranduVaanamExplained #TimeTravelTheories #TheTimeTravelersWife #DARKNetflix #YourName #DopamineAndDigital",
+        "pinned_comment": "If you could send one 10-second radio message back to yourself 5 years ago, what would you say? And which law of time do you believe \u2014 Fixed Fate (The Time Traveler's Wife) or Changeable Future (Irandu Vaanam)? Drop it below!",
+        "tags": [
+            "Irandu Vaanam Explained",
+            "Irandu Vaanam Ending Explained",
+            "Irandu Vaanam Time Theory",
+            "Irandu Vaanam Review",
+            "Vishnu Vishal Mamitha Baiju",
+            "Ram Kumar Irandu Vaanam",
+            "The Time Travelers Wife Explained",
+            "Novikov Self Consistency Principle",
+            "Fixed Timeline vs Mutable Timeline",
+            "Butterfly Effect Movies",
+            "Your Name Time Theory",
+            "DARK Netflix Time Loop",
+            "Dopamine and Digital"
+        ],
+        "sources": [
+            [
+                "Irandu Vaanam (2026) \u2014 Directed by Ram Kumar, starring Vishnu Vishal & Mamitha Baiju",
+                "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+            ],
+            [
+                "Igor Novikov \u2014 Novikov Self-Consistency Principle (Fixed Timeline Physics)",
+                "https://en.wikipedia.org/wiki/Novikov_self-consistency_principle"
+            ],
+            [
+                "Edward Lorenz \u2014 The Butterfly Effect & Chaos Theory",
+                "https://www.britannica.com/science/butterfly-effect"
+            ],
+            [
+                "The Time Traveler's Wife (2009) & Your Name (2016) \u2014 Cross-Timeline Cinema Analysis",
+                "https://www.britannica.com/art/science-fiction-film"
+            ]
+        ],
+        "chapters": [
+            {
+                "chapter_no": 1,
+                "skip_card": True,
+                "label": "Why Irandu Vaanam Stayed Stuck in My Head",
+                "card_kicker": "CHAPTER 01",
+                "card_headline": "TWO SKIES, ONE SOUL",
+                "card_sub": "Irandu Vaanam (2017 vs. 2022)",
+                "card_accent": [
+                    56,
+                    189,
+                    248
+                ],
+                "narration": "I recently watched the new Tamil movie Irandu Vaanam \u2014 and honestly, I did not expect a love story to stay stuck in my head for days. I went in expecting a simple romantic drama set in misty Kodaikanal. Instead, I walked out completely rethinking how small moments in our past quietly shape our future. The movie follows Jeeva, played by Vishnu Vishal, living in 2017, and Kayal, played by Mamitha Baiju, living in the exact same village five years later in 2022. They walk the same foggy streets and look up at the same sky \u2014 yet they are separated by an invisible wall of five years. And the moments that genuinely gave me goosebumps were the smallest ones: a tiny sapling Jeeva plants in 2017 growing into the massive tree Kayal leans on in 2022, and a young schoolboy Jeeva helps educate returning five years later as the engineer who saves her. That single scene hit me so deeply \u2014 because it makes you realize that the smallest act of kindness you show today might silently rescue someone years from now.",
+                "ai_scenes": [
+                    "ultra HD 8k cinematic still, misty Kodaikanal mountain village road at twilight with warm glowing vintage radio tower in soft fog, emotional Tamil cinema aesthetic, teal and warm amber lighting, no text, no faces",
+                    "ultra HD 8k poetic cinema still, a small green sapling on the left morphing into a towering sunlit ancient banyan tree on the right across misty hills, timeless ripple of kindness, no text, no faces",
+                    "ultra HD 8k atmospheric cinema still, vintage wooden community radio studio microphone glowing with warm tungsten light beside rain-streaked mountain window, nostalgic emotional mood, no text, no faces"
+                ]
+            },
+            {
+                "chapter_no": 2,
+                "label": "The Mind-Blowing Contrast \u2014 Irandu Vaanam vs. The Time Traveler's Wife & DARK",
+                "card_kicker": "CHAPTER 02 \u2014 TWO LAWS",
+                "card_headline": "FIXED vs. CHANGEABLE",
+                "card_sub": "Novikov Principle vs. The Butterfly Effect",
+                "card_accent": [
+                    234,
+                    179,
+                    8
+                ],
+                "narration": "While watching Irandu Vaanam, one huge question hit me immediately \u2014 because it follows the exact opposite rule of two other famous time-travel stories I love. Think about The Time Traveler's Wife, or Netflix's DARK. In The Time Traveler's Wife, no matter how many times Henry travels back in time, no matter how desperately he tries, he cannot change the future. In physics, that rule has an official name: the Novikov Self-Consistency Principle \u2014 also known as the Fixed Timeline Theory. Under a Fixed Timeline, whatever happened, happened. Your trip to the past was already part of how the future unfolded, so fate is locked in stone. Now look at why Irandu Vaanam feels so emotionally healing in comparison. Irandu Vaanam runs on the Mutable Timeline \u2014 powered by the Butterfly Effect. If Jeeva chooses kindness in 2017, it actually reflects in 2022 and rewrites Kayal's destiny. Where Fixed Timeline movies break your heart with helplessness, Irandu Vaanam gives you hope that empathy can genuinely bend fate.",
+                "ai_scenes": [
+                    "ultra HD 8k dramatic cinema still, antique brass pocket watch frozen inside cracked dark ice on the left contrasting with warm golden flowing hourglass sand on the right, fixed fate vs changeable future, no text, no faces",
+                    "ultra HD 8k moody neo-noir still, glowing circular golden clockwork loop suspended inside a dark misty cavern symbolizing locked predestination, 70mm film look, no text, no faces",
+                    "ultra HD 8k uplifting cinematic still, delicate golden butterfly wings glowing in rain-soaked mountain mist sending shimmering ripples across still dark water, butterfly effect symbolism, no text, no faces"
+                ]
+            },
+            {
+                "chapter_no": 3,
+                "label": "Iconic Movies That Share the Same DNA as Irandu Vaanam",
+                "card_kicker": "CHAPTER 03 \u2014 CONNECTIONS",
+                "card_headline": "CINEMA THAT BRIDGES TIME",
+                "card_sub": "Your Name, The Lake House, Frequency & Interstellar",
+                "card_accent": [
+                    168,
+                    85,
+                    247
+                ],
+                "narration": "If Irandu Vaanam gave you that warm, bittersweet ache in your chest, you will immediately see how it connects to four iconic cross-timeline masterpieces around the world. First, the anime masterpiece Your Name \u2014 two souls separated by three years in the exact same world, rewriting disaster through an invisible thread called Musubi. Second, The Lake House \u2014 two people living in the exact same home two years apart, leaving letters across time just like Kodaikanal's radio link. Third, the 2000 sci-fi thriller Frequency \u2014 where a mysterious radio wave anomaly lets a son in the present talk to his father thirty years in the past to stop a tragedy. And fourth, Interstellar \u2014 which famously argued that love is the one force capable of transcending dimensions of time and space. Even inside Tamil cinema, look at how far we have come \u2014 from fun sci-fi time machines in Indru Netru Naalai and Suriya's 24 to Ram Kumar turning time travel into pure, quiet human healing in Irandu Vaanam.",
+                "ai_scenes": [
+                    "ultra HD 8k breathtaking twilight sky split by a glowing comet streak above misty mountain silhouettes, dreamy magical realism cinema lighting, warm magenta and indigo dusk, no text, no faces",
+                    "ultra HD 8k atmospheric still, solitary glass lakeside house glowing warmly at dusk in gentle rain beside a weathered wooden mailbox on a quiet pier, melancholic romance mood, no text, no faces",
+                    "ultra HD 8k epic sci-fi cinema still, glowing golden light waves rippling through a dark cosmic library tesseract symbolizing love transcending time and space, IMAX 70mm look, no text, no faces"
+                ]
+            },
+            {
+                "chapter_no": 4,
+                "label": "5 Quick Time Theories Every Movie Lover Should Know",
+                "card_kicker": "CHAPTER 04 \u2014 5 THEORIES",
+                "card_headline": "5 LAWS OF TIME",
+                "card_sub": "The Mini-Theories List Behind Your Favorite Films",
+                "card_accent": [
+                    245,
+                    158,
+                    11
+                ],
+                "narration": "To make every time-travel movie you ever watch ten times more fun, here are the five core theories behind all of them in sixty seconds. Number one: the Novikov Self-Consistency Principle \u2014 seen in The Time Traveler's Wife and DARK \u2014 where nothing you do can alter a locked future. Number two: the Butterfly Effect \u2014 seen in Irandu Vaanam and Frequency \u2014 where one tiny action in the past ripples forward to rewrite someone's life. Number three: the Many-Worlds or Branching Theory \u2014 seen in Avengers Endgame \u2014 where changing the past splits reality into a brand-new parallel timeline. Number four: the Block Universe Theory \u2014 the idea in physics that 2017, 2022, and 2026 all exist simultaneously, and our human brain simply reads time one frame at a time. And number five: the Psychological Five-Year Self Theory \u2014 the deeply human truth that you are not the same person you were five years ago, and deep down, every one of us wishes our wiser future self could reach back and comfort who we used to be.",
+                "ai_scenes": [
+                    "ultra HD 8k cosmic physics cinema still, luminous golden river of time splitting into multiple glowing parallel starry branches against deep midnight space, branching timelines visualization, no text, no faces",
+                    "ultra HD 8k surreal cinematic still, glowing transparent glass film frames floating in midair inside a dark hall, past present and future illuminated side by side, block universe concept, no text, no faces",
+                    "ultra HD 8k emotional moody still, rain-streaked window at night reflecting two glowing warm streetlamps in misty darkness, quiet introspection and healing mood, 35mm film grain, no text, no faces"
+                ]
+            },
+            {
+                "chapter_no": 5,
+                "label": "Why You Should Watch Irandu Vaanam (My Final Take)",
+                "card_kicker": "CHAPTER 05 \u2014 FINAL TAKE",
+                "card_headline": "WATCH THIS MOVIE",
+                "card_sub": "Healing across two skies",
+                "card_accent": [
+                    56,
+                    189,
+                    248
+                ],
+                "narration": "That is honestly why I loved Irandu Vaanam so much, and why I genuinely recommend watching it with a quiet mind. It is not trying to confuse you with complicated physics equations. It uses a five-year gap to remind us that trauma isolates us as if we are living under a completely different sky \u2014 and that sometimes, the kindness you put out into the world without expecting anything back is the exact thing that saves someone else on their darkest day. Now I really want to hear from you in the comments: if you could send one ten-second radio message back to yourself five years ago, what would you say? And which theory do you believe in real life \u2014 Fixed Fate like The Time Traveler's Wife, or a Changeable Future like Irandu Vaanam? Subscribe to Dopamine and Digital, and let's keep exploring the stories that stay with us long after the credits roll.",
+                "ai_scenes": [
+                    "ultra HD 8k serene golden sunrise breaking over misty green Kodaikanal mountain valleys after night rain, warm hopeful light beams piercing soft clouds, uplifting documentary ending, no text, no faces",
+                    "ultra HD 8k cozy late-night movie theater silhouette with warm golden projector light beaming onto a starry mountain horizon screen, cinema love letter mood, no text, no faces",
+                    "ultra HD 8k calm deep twilight sky over twin misty peaks with first stars glowing softly above the clouds, peaceful reflective outro, no text, no faces"
+                ]
+            }
+        ]
+    },
 }
 
 
@@ -572,6 +713,50 @@ def _overlay_split_screen(base_mp4: Path, clips: list[Path], spec: dict[str, Any
     return out_mp4, (hero if hero.exists() and hero.stat().st_size > 5000 else None)
 
 
+def _overlay_real_clips_fullframe(base_mp4: Path, gd_clips: list[Path], total_dur: float, work: Path, out_mp4: Path) -> Path:
+    """Overlay crisp muted 3.5-4.0s Fair-Use full-frame movie clips at 0:00 hook + evenly across the documentary."""
+    usable = [p for p in gd_clips if _probe_duration(p) >= 2.0]
+    if not usable:
+        shutil.copy2(base_mp4, out_mp4)
+        return out_mp4
+    # Place 0:00 instant hook + evenly spaced 3.8s commentary cuts (~12-16 cuts max)
+    n_cuts = min(max(len(usable), 10), 16)
+    slots = [0.5]
+    if n_cuts > 1 and total_dur > 25:
+        step = (total_dur - 16.0) / float(n_cuts - 1)
+        for i in range(1, n_cuts):
+            slots.append(round(10.0 + i * step, 2))
+    inputs = ["-i", str(base_mp4)]
+    fc_parts = []
+    cur = "[0:v]"
+    for idx, st in enumerate(slots):
+        cl = usable[idx % len(usable)]
+        cdur = _probe_duration(cl)
+        cut_d = min(3.8, max(2.2, cdur - 0.3))
+        ss = round(min(max(0.0, cdur - cut_d - 0.1), (idx * 1.1) % max(0.2, cdur - cut_d)), 2)
+        in_idx = idx + 1
+        inputs += ["-ss", f"{ss:.2f}", "-t", f"{cut_d:.2f}", "-i", str(cl)]
+        v_lbl = f"rc{idx}"
+        nxt = f"v{idx}"
+        fc_parts.append(
+            f"[{in_idx}:v]scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=24,"
+            f"eq=contrast=1.05:saturation=1.05,fade=t=in:st=0:d=0.25,fade=t=out:st={max(0.1, cut_d-0.25):.2f}:d=0.25,"
+            f"setpts=PTS-STARTPTS+{st:.2f}/TB[{v_lbl}]"
+        )
+        fc_parts.append(f"{cur}[{v_lbl}]overlay=0:0:enable='between(t,{st:.2f},{st+cut_d:.2f})':eof_action=pass[{nxt}]")
+        cur = f"[{nxt}]"
+    fc = ";".join(fc_parts)
+    cmd = [
+        "ffmpeg", "-y", *inputs, "-filter_complex", fc,
+        "-map", cur, "-map", "0:a:0",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+        "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(out_mp4),
+    ]
+    subprocess.run(cmd, check=True, capture_output=True, timeout=600)
+    logger.info("Overlaid %d crisp muted Fair-Use real movie cuts across %.1fs video.", len(slots), total_dur)
+    return out_mp4
+
+
 def _generate_14_localizations(title: str, desc: str) -> dict[str, dict[str, str]]:
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
@@ -710,6 +895,10 @@ def main() -> None:
         shutil.move(str(hyb), str(final_mp4))
         if gd_thumb is None and sp_thumb is not None:
             gd_thumb = sp_thumb
+    elif gd_clips and spec.get("real_clips_overlay_mode"):
+        hyb = work / "hybrid_real.mp4"
+        _overlay_real_clips_fullframe(final_mp4, gd_clips, total_dur, work, hyb)
+        shutil.move(str(hyb), str(final_mp4))
 
     # 5. Build custom 1280x720 thumbnail
     thumb_png = out_root / f"{spec['slug']}_thumb.png"
