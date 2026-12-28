@@ -98,6 +98,8 @@ def generate_auto_script(
         "- Scenes 2-4 (story build-up & twist): Calm, natural 'friend telling a story' vibe with natural pauses (...), leading to the real-world twist or study.\n"
         "- Scene 5 (named reveal + definition): Explicitly say 'This is called [Term Name]...' and explain its 1-sentence definition clearly. Include 'definition_title' and 'definition_text' on this scene so it displays visually on screen.\n"
         "- Scene 6 (cta): Warm, complete closing takeaway + follow CTA.\n\n"
+        "TITLE RULE (CRITICAL FOR YOUTUBE SEARCH):\n"
+        "- Title A MUST keep the curiosity hook AND explicitly include the named effect/theory/hormone in parentheses at the end, e.g.: 'Why You Answer Tiny Emails Instead of Real Work (The Mere Urgency Effect)'. Keep Title A under 95 characters.\n\n"
         "Return ONLY valid JSON with keys:\n"
         '{"slug": "short_snake_case_slug", "topic": "...", "psych_principle": "...", '
         '"title_variants": ["Title A", "Title B", "Title C"], '
@@ -127,15 +129,37 @@ def generate_auto_script(
     return merged
 
 
+def _ensure_term_in_title(title: str, script_data: Dict[str, Any]) -> str:
+    """Ensures the published YouTube title includes the named effect/theory/hormone for Search SEO."""
+    term = (script_data.get("psych_principle") or "").strip()
+    if not term or term.lower() in ("behavioral psychology", "psychology"):
+        for sc in script_data.get("scenes", []):
+            dt = (sc.get("definition_title") or "").strip()
+            if dt:
+                term = dt.title()
+                break
+    if term and term.lower() not in title.lower():
+        suffix = f" ({term})"
+        max_base = 100 - len(suffix)
+        if max_base > 25:
+            base = title[:max_base].rstrip(" .:-–—")
+            return f"{base}{suffix}"
+    return title[:100]
+
+
 def write_metadata_txt(script_data: Dict[str, Any], outdir: Path, channel_profile: Dict[str, Any]) -> None:
     meta_path = outdir / "metadata.txt"
     if meta_path.exists():
         return
 
     titles = script_data.get("title_variants") or [script_data.get("topic", "Dopamine & Digital Short")]
-    t1 = titles[0]
+    t1 = _ensure_term_in_title(titles[0], script_data)
     t2 = titles[1] if len(titles) > 1 else t1
     t3 = titles[2] if len(titles) > 2 else t1
+    term = (script_data.get("psych_principle") or "").strip()
+    term_tag = re.sub(r"[^a-zA-Z0-9]+", "", term).lower()
+    extra_hash = f" #{term_tag}" if term_tag else ""
+    extra_tag = f", {term.lower()}" if term else ""
     hook = (script_data.get("scenes") or [{}])[0].get("narration", "")
     lead_url = channel_profile.get("primary_lead_magnet_url", "")
 
@@ -157,11 +181,11 @@ YOUTUBE UPLOAD & PACKAGING METADATA (SHORT FORMAT)
 
 Free Resource: {lead_url}
 
-#shorts #psychology #dopamine #brainscience #mindset #dopamineanddigital
+#shorts #psychology #dopamine #brainscience #mindset #dopamineanddigital{extra_hash}
 
 3. YOUTUBE STUDIO TAGS (COMMA-SEPARATED)
 --------------------------------------------------------------------
-dopamine and digital, psychology facts, brain science, neuroscience, mindset, human behavior, mental health
+dopamine and digital, psychology facts, brain science, neuroscience, mindset, human behavior, mental health{extra_tag}
 
 4. READY-TO-PASTE PINNED COMMENT (POST IMMEDIATELY AFTER UPLOAD)
 --------------------------------------------------------------------
