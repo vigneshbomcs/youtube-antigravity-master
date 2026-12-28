@@ -551,6 +551,7 @@ def _load_font(size: int, bold: bool = True) -> ImageFont.FreeTypeFont:
 def _render_card(kicker: str, headline: str, sub: str, accent: tuple[int, int, int], out_png: Path) -> Path:
     im = Image.new("RGB", (1920, 1080), (10, 12, 18))
     d = ImageDraw.Draw(im)
+    accent = tuple(accent)
     d.rectangle([0, 0, 18, 1080], fill=accent)
     d.text((120, 340), kicker, font=_load_font(42, True), fill=accent)
     d.text((120, 420), headline, font=_load_font(104, True), fill=(255, 255, 255))
