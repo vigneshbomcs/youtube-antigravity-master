@@ -5732,6 +5732,65 @@
       "completed_at": "2026-12-28T12:07:18.630420+00:00",
       "output_dir": "output/2026-12-28_halo_effect_attractive_bias",
       "youtube_url": "https://youtube.com/shorts/e_9GKGL2QPM"
+    },
+    {
+      "id": "item_094",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "loss_aversion_pain_of_losing",
+      "topic": "Loss Aversion: Why Losing $20 Hurts Twice As Much As Finding $20 (Older Days vs. Today)",
+      "psych_principle": "Loss Aversion (Kahneman & Tversky)",
+      "title_variants": [
+        "Why Losing $20 Hurts Way More Than Finding $20 (Loss Aversion)",
+        "The Brain Glitch That Makes Losing Hurt Twice As Much",
+        "Why Your Brain Fears Losses More Than It Loves Winning"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Find a twenty-dollar bill on the sidewalk, and you\u2019ll feel happy for maybe five minutes...",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "But drop that exact same twenty through a hole in your pocket? You\u2019ll literally replay it all weekend...",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Logically, they should cancel out. But Nobel Prize-winning research proved that losing hurts roughly twice as much as winning feels good. Fifty thousand years ago, this kept you alive... Gaining extra food was nice, but losing your only meal meant death.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Today, that ancient wiring traps us... It\u2019s why you hoard old clutter, refuse to cut losses on bad investments, and avoid big career leaps. Your brain isn\u2019t playing to win... it\u2019s terrified of losing.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Loss Aversion... our brain's tendency to feel the pain of a loss twice as intensely as the joy of an equal gain.",
+          "definition_title": "LOSS AVERSION",
+          "definition_text": "A cognitive bias where the pain of losing is twice as powerful as the pleasure of gaining.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time you hesitate, ask: are you protecting real value, or just dreading a temporary sting? Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-29T07:51:04.884679+00:00",
+      "output_dir": "output/2026-12-29_loss_aversion_pain_of_losing",
+      "youtube_url": "https://youtube.com/shorts/CG2TttnyfPc"
     }
   ]
 }
