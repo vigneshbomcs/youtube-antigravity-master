@@ -5791,6 +5791,65 @@
       "completed_at": "2026-12-29T07:51:04.884679+00:00",
       "output_dir": "output/2026-12-29_loss_aversion_pain_of_losing",
       "youtube_url": "https://youtube.com/shorts/CG2TttnyfPc"
+    },
+    {
+      "id": "item_095",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "hot_cold_empathy_gap_snooze_trap",
+      "topic": "The Hot-Cold Empathy Gap: Why You Set a 6 AM Alarm Then Hit Snooze",
+      "psych_principle": "Hot-Cold Empathy Gap",
+      "title_variants": [
+        "Why You Set a 6 AM Alarm Then Hit Snooze (The Hot-Cold Empathy Gap)",
+        "Why Midnight-You Makes Promises Morning-You Breaks (Hot-Cold Empathy Gap)",
+        "Stop Trusting Midnight Willpower: The Hot-Cold Empathy Gap Explained"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "At midnight, you confidently set a 6 AM gym alarm... by 6:01, you're hitting snooze.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "It feels like pure laziness... But in a famous study, full office workers picked next week's snack, and most chose a healthy apple.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Next week, when that afternoon arrived and they were actually hungry... those same people ditched the apple and grabbed chocolate.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "When you're cozy and rested, your brain literally can't feel how tired or tempted you'll be later... so midnight-you writes checks morning-you won't cash.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Hot-Cold Empathy Gap... where a calm brain misjudges how you'll act under stress, hunger, or fatigue. So skip morning willpower\u2014set your gym shoes by the door tonight.",
+          "definition_title": "HOT-COLD EMPATHY GAP",
+          "definition_text": "A calm brain misjudges how tired, hungry, or emotional states drive choices.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Always plan for the tired version of you. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-29T11:10:27.810579+00:00",
+      "output_dir": "output/2026-12-29_hot_cold_empathy_gap_snooze_trap",
+      "youtube_url": "https://youtube.com/shorts/UxhT3B6RxqA"
     }
   ]
 }
