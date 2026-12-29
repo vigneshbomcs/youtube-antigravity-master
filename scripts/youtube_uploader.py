@@ -326,6 +326,7 @@ def upload_video(
     post_comment: bool = True,
     secrets_path: Optional[Path] = None,
     playlist_title: Optional[str] = DEFAULT_PLAYLIST_TITLE,
+    publish_at: Optional[str] = None,
 ) -> str:
     """Uploads final_video.mp4 with metadata and optional comment to YouTube."""
     video_path = outdir / "final_video.mp4"
@@ -341,6 +342,13 @@ def upload_video(
     creds = get_credentials(secrets_path)
     youtube = build("youtube", "v3", credentials=creds)
 
+    status_obj: Dict[str, Any] = {
+        "privacyStatus": "private" if publish_at else privacy,
+        "selfDeclaredMadeForKids": False,
+    }
+    if publish_at:
+        status_obj["publishAt"] = publish_at
+
     body = {
         "snippet": {
             "title": meta["title"],
@@ -349,10 +357,7 @@ def upload_video(
             "categoryId": category_id,
             "defaultLanguage": "en",
         },
-        "status": {
-            "privacyStatus": privacy,
-            "selfDeclaredMadeForKids": False,
-        },
+        "status": status_obj,
     }
 
     media = MediaFileUpload(str(video_path), mimetype="video/mp4", chunksize=4 * 1024 * 1024, resumable=True)
@@ -366,8 +371,14 @@ def upload_video(
             print(f"[UPLOAD] {int(status.progress() * 100)}%")
 
     video_id = response["id"]
-    video_url = f"https://youtube.com/shorts/{video_id}"
-    print(f"[OK] Video uploaded: {video_url} (privacy={privacy})")
+    video_url = (
+        f"https://www.youtube.com/watch?v={video_id}"
+        if publish_at
+        else f"https://youtube.com/shorts/{video_id}"
+    )
+    actual_privacy = status_obj["privacyStatus"]
+    sched_note = f", publishAt={publish_at}" if publish_at else ""
+    print(f"[OK] Video uploaded: {video_url} (privacy={actual_privacy}{sched_note})")
 
     if set_thumbnail and thumbnail_path.exists():
         try:
@@ -426,6 +437,7 @@ def main() -> None:
     parser.add_argument("--no-comment", action="store_true", help="Skip posting the first comment")
     parser.add_argument("--secrets", default=None, help="Path to OAuth client_secrets.json")
     parser.add_argument("--playlist", default=DEFAULT_PLAYLIST_TITLE, help="Playlist title to add uploaded video into")
+    parser.add_argument("--publish-at", default=None, help="ISO-8601 UTC timestamp to schedule publish (e.g. 2026-12-30T12:30:00Z)")
     parser.add_argument("--auth-only", action="store_true", help="Only run OAuth login and cache token")
     args = parser.parse_args()
 
@@ -444,6 +456,7 @@ def main() -> None:
         post_comment=not args.no_comment,
         secrets_path=secrets_path,
         playlist_title=args.playlist,
+        publish_at=args.publish_at,
     )
 
 
