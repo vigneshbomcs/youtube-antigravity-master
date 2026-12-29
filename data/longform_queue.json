@@ -1,0 +1,43 @@
+{
+  "channel": "Dopamine & Digital",
+  "format": "longform_16x9",
+  "recipe": "1 Seedance 2.6 Flash hook (7.5 cr) + 9 Nano Banana 3 1K scenes (4.5 cr) = 12 credits/video",
+  "queue": [
+    {
+      "id": "lf_001",
+      "status": "queued",
+      "slug": "why_nothing_feels_fun_anymore_anhedonia",
+      "title": "Why Nothing Feels Fun Anymore (Anhedonia & Dopamine Addiction)"
+    },
+    {
+      "id": "lf_002",
+      "status": "queued",
+      "slug": "reset_mood_hormones_in_7_days",
+      "title": "How to Naturally Reset Your Mood Hormones in 7 Days"
+    },
+    {
+      "id": "lf_003",
+      "status": "queued",
+      "slug": "how_your_phone_hijacks_your_hormones",
+      "title": "How Your Phone Hijacks Your Hormones (Dopamine & Cortisol Explained)"
+    },
+    {
+      "id": "lf_004",
+      "status": "queued",
+      "slug": "four_brain_chemicals_controlling_mood",
+      "title": "The 4 Brain Chemicals Controlling Your Mood (Dopamine, Serotonin, Oxytocin, Endorphins)"
+    },
+    {
+      "id": "lf_005",
+      "status": "queued",
+      "slug": "quit_scrolling_cure_brain_rot_guide",
+      "title": "How to Quit Scrolling and Cure 'Brain Rot' (Digital Detox Guide)"
+    },
+    {
+      "id": "lf_006",
+      "status": "queued",
+      "slug": "dopamine_detox_thibaut_meurisse_summary",
+      "title": "Dopamine Detox by Thibaut Meurisse — Full Book Summary & Action Plan"
+    }
+  ]
+}
