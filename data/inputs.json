@@ -5909,6 +5909,65 @@
       "completed_at": "2026-12-29T17:02:01.964367+00:00",
       "output_dir": "output/2026-12-29_adenosine_caffeine_crash_hormone_trap",
       "youtube_url": "https://youtube.com/shorts/yLgFd_JA8jM"
+    },
+    {
+      "id": "item_097",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "supernormal_stimuli_dopamine_trap",
+      "topic": "Supernormal Stimuli: Why Real Life Feels Dull After Scrolling (Older Days vs. Today)",
+      "psych_principle": "Supernormal Stimuli",
+      "title_variants": [
+        "Why Real Life Feels Dull After Scrolling (Supernormal Stimuli)",
+        "Why Your Brain Chooses Fake Rewards Over Real Life (Older Days vs. Today)",
+        "The Strange Bird Experiment That Explains Modern Screen Addiction"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "A biologist once slipped a giant fake egg into a bird's nest.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Right beside her real eggs sat this oversized plaster decoy. Strangely, she abandoned her own eggs... and kept trying to sit on the giant fake.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In nature, bigger eggs meant healthier chicks. Her brain followed one simple rule... and couldn't spot a man-made trick.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Today, your brain faces the same trap. In older days, sugar and social praise were rare. Now, junk food, filters, and endless reels spike dopamine... making normal life feel dull.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Supernormal Stimuli... when an exaggerated, artificial trigger hijacks your brain more than the real thing.",
+          "definition_title": "SUPERNORMAL STIMULI",
+          "definition_text": "When an exaggerated, artificial trigger hijacks your brain's reward system harder than reality.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Spot the fake eggs stealing your focus today, and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-29T21:30:06.803692+00:00",
+      "output_dir": "output/2026-12-29_supernormal_stimuli_dopamine_trap",
+      "youtube_url": "https://youtube.com/shorts/T-D1K8KHYtQ"
     }
   ]
 }
