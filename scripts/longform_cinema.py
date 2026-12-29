@@ -863,6 +863,150 @@ def _generate_14_localizations(title: str, desc: str) -> dict[str, dict[str, str
         return {}
 
 
+def _find_human_voice(gdrive_dir: Path) -> Path | None:
+    """Locate a user-recorded voiceover file (voice.mp3 / voice.m4a / voice.wav / etc.) inside downloaded Drive dir."""
+    if not gdrive_dir.exists():
+        return None
+    audio_exts = {".mp3", ".m4a", ".wav", ".ogg", ".aac", ".flac", ".opus"}
+    cands = [p for p in gdrive_dir.rglob("*") if p.is_file() and p.suffix.lower() in audio_exts]
+    if not cands:
+        return None
+    # Prefer a file with 'voice' or 'audio' or 'narration' in the name, otherwise largest audio file
+    for p in sorted(cands, key=lambda x: x.stat().st_size, reverse=True):
+        if any(k in p.name.lower() for k in ("voice", "narration", "audio", "record", "mic")):
+            return p
+    return max(cands, key=lambda x: x.stat().st_size)
+
+
+def _polish_human_voice(src_audio: Path, out_wav: Path) -> float:
+    """Studio-clean a phone/laptop human voice recording: denoise, vocal EQ, compression & -15 LUFS loudness."""
+    af = (
+        "highpass=f=85,lowpass=f=12500,afftdn=nf=-24,"
+        "equalizer=f=220:t=q:w=1.2:g=2,equalizer=f=3200:t=q:w=1.4:g=2.5,"
+        "acompressor=threshold=-18dB:ratio=3:attack=5:release=60,"
+        "loudnorm=I=-15:TP=-1.5:LRA=9"
+    )
+    subprocess.run(
+        ["ffmpeg", "-y", "-i", str(src_audio), "-af", af, "-ar", "44100", "-ac", "2", str(out_wav)],
+        check=True, capture_output=True, timeout=300,
+    )
+    return _probe_duration(out_wav)
+
+
+def _build_continuous_real_cuts_video(
+    polished_voice: Path, voice_dur: float, gd_clips: list[Path], spec: dict[str, Any], work: Path, final_mp4: Path
+) -> tuple[Path, Path | None]:
+    """Assemble continuous back-to-back muted 3.6s Fair-Use movie cuts synced proportionally to the full human voiceover."""
+    usable = [p for p in gd_clips if _probe_duration(p) >= 2.0]
+    if not usable:
+        raise RuntimeError("No usable video clips found for continuous real-cuts human voice build.")
+
+    def _find_clip(kws: tuple[str, ...]) -> Path:
+        for kw in kws:
+            for p in usable:
+                if kw.lower() in p.name.lower():
+                    return p
+        return usable[0]
+
+    # Build proportional chapter sequence covering 100% of voice_dur with ~3.8s crisp cuts (zero boring static gaps!)
+    ch_kw_map: dict[int, list[tuple[str, ...]]] = spec.get("chapter_clip_sequence") or {}
+    chapters = spec["chapters"]
+    n_ch = max(1, len(chapters))
+    cut_target = 3.8
+    total_cuts = max(12, int(voice_dur / cut_target) + 1)
+
+    seq_paths: list[Path] = []
+    for c_i in range(total_cuts):
+        ch_num = min(n_ch, int((c_i / float(total_cuts)) * n_ch) + 1)
+        kw_list = ch_kw_map.get(ch_num) or ch_kw_map.get(str(ch_num))
+        if kw_list:
+            kws = kw_list[c_i % len(kw_list)]
+            seq_paths.append(_find_clip(tuple(kws)))
+        else:
+            seq_paths.append(usable[c_i % len(usable)])
+
+    # Count occurrences per clip so we sample evenly across the middle 76% of every trailer/movie
+    totals: dict[Path, int] = {}
+    for p in seq_paths:
+        totals[p] = totals.get(p, 0) + 1
+    seen: dict[Path, int] = {}
+
+    cut_dir = work / "voice_cuts"
+    cut_dir.mkdir(parents=True, exist_ok=True)
+    seg_files: list[Path] = []
+    hero_thumb: Path | None = None
+    rem = voice_dur
+
+    for idx, cp in enumerate(seq_paths):
+        if rem <= 0.25:
+            break
+        cdur = _probe_duration(cp)
+        seg_d = min(rem, min(cut_target, max(2.2, cdur - 0.5)))
+        occ = seen.get(cp, 0)
+        seen[cp] = occ + 1
+        tot = max(1, totals[cp])
+        if cdur > 20.0:
+            frac = 0.11 + (0.76 * (occ + 0.5) / float(tot))
+            ss = round(min(cdur - seg_d - 0.4, max(2.5, cdur * frac)), 2)
+        else:
+            ss = round(min(max(0.0, cdur - seg_d - 0.1), (occ * 1.3) % max(0.2, cdur - seg_d)), 2)
+
+        seg_p = cut_dir / f"seg_{idx:03d}.mp4"
+        vf = (
+            "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,"
+            "crop=1920:1080,fps=24,eq=contrast=1.05:saturation=1.06,format=yuv420p"
+        )
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-ss", f"{ss:.2f}", "-i", str(cp), "-t", f"{seg_d:.3f}",
+                "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                "-pix_fmt", "yuv420p", "-r", "24", "-an", str(seg_p),
+            ],
+            check=True, capture_output=True, timeout=90,
+        )
+        seg_files.append(seg_p)
+        if hero_thumb is None and idx == 1:
+            tp = work / "img" / "hero_real_thumb.png"
+            subprocess.run(["ffmpeg", "-y", "-ss", "1.0", "-i", str(seg_p), "-frames:v", "1", "-vf", "scale=1280:720", str(tp)], check=False, capture_output=True)
+            if tp.exists() and tp.stat().st_size > 4000:
+                hero_thumb = tp
+        rem -= seg_d
+
+    clist = work / "voice_cuts_list.txt"
+    clist.write_text("\n".join(f"file '{p.resolve().as_posix()}'" for p in seg_files) + "\n", encoding="utf-8")
+    concat_vid = work / "voice_concat.mp4"
+    subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(clist), "-c", "copy", str(concat_vid)], check=True, capture_output=True)
+
+    amb_wav = Path("assets/dark_ambient_bg.wav")
+    if amb_wav.exists():
+        fc = (
+            f"[2:a]aloop=loop=-1:size=2e+09,atrim=0:{voice_dur:.2f},volume=0.085,"
+            f"afade=t=in:st=0:d=2,afade=t=out:st={max(1.0, voice_dur-4):.2f}:d=4[bed];"
+            f"[1:a][bed]amix=inputs=2:duration=first:normalize=0[aout]"
+        )
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-i", str(concat_vid), "-i", str(polished_voice), "-i", str(amb_wav),
+                "-filter_complex", fc, "-map", "0:v:0", "-map", "[aout]",
+                "-t", f"{voice_dur:.2f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                "-movflags", "+faststart", str(final_mp4),
+            ],
+            check=True, capture_output=True, timeout=600,
+        )
+    else:
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-i", str(concat_vid), "-i", str(polished_voice),
+                "-map", "0:v:0", "-map", "1:a:0",
+                "-t", f"{voice_dur:.2f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                "-movflags", "+faststart", str(final_mp4),
+            ],
+            check=True, capture_output=True, timeout=600,
+        )
+    logger.info("Built continuous human-voice documentary: %d real cuts across %.1fs.", len(seg_files), voice_dur)
+    return final_mp4, hero_thumb
+
+
 def main() -> None:
     ep_id = os.getenv("EPISODE_ID", "ep8").strip().lower()
     spec = EPISODES[ep_id]
@@ -885,98 +1029,115 @@ def main() -> None:
     else:
         gd_clips = sorted(gd_clips, key=lambda p: p.name)
 
-    # 2. Synthesize Edge-TTS per chapter (0 quota limits!)
+    # 1b. Check if user uploaded their own REAL HUMAN VOICE (voice.mp3 / voice.m4a / voice.wav) in Google Drive!
     chapters = spec["chapters"]
-    ch_mp3s, ch_durs = [], []
-    for ch in chapters:
-        mp3 = work / "voice" / f"ch_{ch['chapter_no']:02d}.mp3"
-        d = asyncio.run(_synth_edge_tts(ch["narration"], mp3))
-        ch_mp3s.append(mp3)
-        ch_durs.append(round(d + 0.5, 3))
-        logger.info("Ch %d Edge-TTS: %.2fs", ch["chapter_no"], d)
-    total_dur = round(sum(ch_durs), 2)
-
-    # 3. Render 16:9 scenes (Direct CF FLUX -> Real Clip Frame -> Dark Chapter Card; ZERO Openverse!)
-    ch_vids = []
-    hero_ai = None
-    g_idx = 0
-    for ch, mp3, cdur in zip(chapters, ch_mp3s, ch_durs):
-        cno = ch["chapter_no"]
-        skip_card = bool(ch.get("skip_card", False))
-        card_d = 0.0 if skip_card else 3.4
-        rem = max(4.0, cdur - card_d)
-        prompts = ch["ai_scenes"]
-        seg_durs = [round(rem / len(prompts), 3) for _ in range(len(prompts) - 1)]
-        seg_durs.append(round(cdur - card_d - sum(seg_durs), 3))
-        segs = []
-        if not skip_card:
-            cp = _render_card(ch["card_kicker"], ch["card_headline"], ch["card_sub"], ch["card_accent"], work / "img" / f"c{cno}_card.png")
-            segs.append(_render_ken_burns(cp, card_d, 0, work / "clips" / f"c{cno}_card.mp4"))
-        for idx, (pr, sd) in enumerate(zip(prompts, seg_durs), 1):
-            if spec.get("ai_video_clips_mode") and gd_clips:
-                cl = gd_clips[g_idx % len(gd_clips)]
-                seg_out = work / "clips" / f"c{cno}_{idx}.mp4"
-                _render_ai_video_clip(cl, sd, seg_out)
-                if hero_ai is None and cno == 1 and idx == 1:
-                    hero_p = work / "img" / "hero_ai_clip_frame.png"
-                    subprocess.run(["ffmpeg", "-y", "-ss", "0.8", "-i", str(cl), "-frames:v", "1", "-vf", "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720", str(hero_p)], check=False, capture_output=True)
-                    if hero_p.exists() and hero_p.stat().st_size > 3000:
-                        hero_ai = hero_p
-                segs.append(seg_out)
-                g_idx += 1
-                continue
-            ip = work / "img" / f"c{cno}_{idx}.png"
-            raw_b = _call_cf_flux_strict(pr, steps=4)
-            if raw_b:
-                ip.write_bytes(raw_b)
-            elif gd_clips:
-                cl = gd_clips[g_idx % len(gd_clips)]
-                ts = round(min(max(0.5, _probe_duration(cl) - 0.5), 0.8 + (g_idx * 1.3) % max(0.5, _probe_duration(cl) - 1.0)), 2)
-                subprocess.run(["ffmpeg", "-y", "-ss", f"{ts:.2f}", "-i", str(cl), "-frames:v", "1", "-vf", "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,eq=brightness=-0.08:contrast=1.08", str(ip)], check=False, capture_output=True)
-            if not ip.exists() or ip.stat().st_size < 3000:
-                _render_card(ch["card_kicker"], ch["card_headline"], ch["card_sub"], ch["card_accent"], ip)
-            if hero_ai is None and cno == 1 and idx == 1:
-                hero_ai = ip
-            segs.append(_render_ken_burns(ip, sd, g_idx, work / "clips" / f"c{cno}_{idx}.mp4"))
-            g_idx += 1
-
-        clist = work / f"c{cno}_list.txt"
-        clist.write_text("\n".join(f"file '{p.resolve().as_posix()}'" for p in segs) + "\n", encoding="utf-8")
-        sil = work / "clips" / f"c{cno}_sil.mp4"
-        subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(clist), "-c", "copy", str(sil)], check=True, capture_output=True)
-        mux = work / "clips" / f"c{cno}_mux.mp4"
-        subprocess.run(["ffmpeg", "-y", "-i", str(sil), "-i", str(mp3), "-filter_complex", f"[1:a]apad=whole_dur={cdur:.3f},atrim=0:{cdur:.3f},asetpts=PTS-STARTPTS[aout]", "-map", "0:v:0", "-map", "[aout]", "-t", f"{cdur:.3f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", str(mux)], check=True, capture_output=True)
-        ch_vids.append(mux)
-
-    flist = work / "full_list.txt"
-    flist.write_text("\n".join(f"file '{p.resolve().as_posix()}'" for p in ch_vids) + "\n", encoding="utf-8")
-    pre = work / "pre_sub.mp4"
-    subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(flist), "-c", "copy", str(pre)], check=True, capture_output=True)
-
-    ass = work / "captions.ass"
-    _build_ass(chapters, ch_durs, ass)
     final_mp4 = out_root / f"{spec['slug']}.mp4"
-    amb_wav = Path("assets/dark_ambient_bg.wav")
-    ass_esc = ass.resolve().as_posix().replace(":", "\\:")
-    if amb_wav.exists():
-        fc = f"[0:v]ass='{ass_esc}'[vout];[1:a]aloop=loop=-1:size=2e+09,atrim=0:{total_dur:.2f},volume=0.10,afade=t=in:st=0:d=2,afade=t=out:st={max(1.0,total_dur-4):.2f}:d=4[bed];[0:a:0][bed]amix=inputs=2:duration=first:normalize=0[aout]"
-        subprocess.run(["ffmpeg", "-y", "-i", str(pre), "-i", str(amb_wav), "-filter_complex", fc, "-map", "[vout]", "-map", "[aout]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(final_mp4)], check=True, capture_output=True, timeout=600)
-    else:
-        subprocess.run(["ffmpeg", "-y", "-i", str(pre), "-vf", f"ass='{ass_esc}'", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(final_mp4)], check=True, capture_output=True, timeout=600)
+    human_voice_src = _find_human_voice(work / "gdrive")
+    using_human_voice = False
+    hero_ai = None
 
-    # 4. Split-screen overlay if Google Drive clips present
-    if gd_clips and spec.get("split_screen_mode"):
-        hyb = work / "hybrid.mp4"
-        _, sp_thumb = _overlay_split_screen(final_mp4, gd_clips, spec, total_dur, work, hyb)
-        shutil.move(str(hyb), str(final_mp4))
-        if gd_thumb is None and sp_thumb is not None:
-            gd_thumb = sp_thumb
-    elif gd_clips and spec.get("real_clips_overlay_mode"):
-        hyb = work / "hybrid_real.mp4"
-        _, real_thumb = _overlay_real_clips_fullframe(final_mp4, gd_clips, spec, ch_durs, total_dur, work, hyb)
-        shutil.move(str(hyb), str(final_mp4))
-        if gd_thumb is None and real_thumb is not None:
-            gd_thumb = real_thumb
+    if human_voice_src and gd_clips:
+        using_human_voice = True
+        logger.info("REAL HUMAN VOICE DETECTED: %s — skipping Edge-TTS and building continuous real-cuts edit!", human_voice_src.name)
+        polished = work / "voice" / "human_voice_polished.wav"
+        total_dur = round(_polish_human_voice(human_voice_src, polished), 2)
+        ch_durs = [round(total_dur / float(len(chapters)), 2) for _ in chapters]
+        _, hv_thumb = _build_continuous_real_cuts_video(polished, total_dur, gd_clips, spec, work, final_mp4)
+        if gd_thumb is None and hv_thumb is not None:
+            gd_thumb = hv_thumb
+    else:
+        # 2. Synthesize Edge-TTS per chapter (0 quota limits!)
+        ch_mp3s, ch_durs = [], []
+        for ch in chapters:
+            mp3 = work / "voice" / f"ch_{ch['chapter_no']:02d}.mp3"
+            d = asyncio.run(_synth_edge_tts(ch["narration"], mp3))
+            ch_mp3s.append(mp3)
+            ch_durs.append(round(d + 0.5, 3))
+            logger.info("Ch %d Edge-TTS: %.2fs", ch["chapter_no"], d)
+        total_dur = round(sum(ch_durs), 2)
+
+        # 3. Render 16:9 scenes (Direct CF FLUX -> Real Clip Frame -> Dark Chapter Card; ZERO Openverse!)
+        ch_vids = []
+        hero_ai = None
+        g_idx = 0
+        for ch, mp3, cdur in zip(chapters, ch_mp3s, ch_durs):
+            cno = ch["chapter_no"]
+            skip_card = bool(ch.get("skip_card", False))
+            card_d = 0.0 if skip_card else 3.4
+            rem = max(4.0, cdur - card_d)
+            prompts = ch["ai_scenes"]
+            seg_durs = [round(rem / len(prompts), 3) for _ in range(len(prompts) - 1)]
+            seg_durs.append(round(cdur - card_d - sum(seg_durs), 3))
+            segs = []
+            if not skip_card:
+                cp = _render_card(ch["card_kicker"], ch["card_headline"], ch["card_sub"], ch["card_accent"], work / "img" / f"c{cno}_card.png")
+                segs.append(_render_ken_burns(cp, card_d, 0, work / "clips" / f"c{cno}_card.mp4"))
+            for idx, (pr, sd) in enumerate(zip(prompts, seg_durs), 1):
+                if spec.get("ai_video_clips_mode") and gd_clips:
+                    cl = gd_clips[g_idx % len(gd_clips)]
+                    seg_out = work / "clips" / f"c{cno}_{idx}.mp4"
+                    _render_ai_video_clip(cl, sd, seg_out)
+                    if hero_ai is None and cno == 1 and idx == 1:
+                        hero_p = work / "img" / "hero_ai_clip_frame.png"
+                        subprocess.run(["ffmpeg", "-y", "-ss", "0.8", "-i", str(cl), "-frames:v", "1", "-vf", "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720", str(hero_p)], check=False, capture_output=True)
+                        if hero_p.exists() and hero_p.stat().st_size > 3000:
+                            hero_ai = hero_p
+                    segs.append(seg_out)
+                    g_idx += 1
+                    continue
+                ip = work / "img" / f"c{cno}_{idx}.png"
+                raw_b = _call_cf_flux_strict(pr, steps=4)
+                if raw_b:
+                    ip.write_bytes(raw_b)
+                elif gd_clips:
+                    cl = gd_clips[g_idx % len(gd_clips)]
+                    ts = round(min(max(0.5, _probe_duration(cl) - 0.5), 0.8 + (g_idx * 1.3) % max(0.5, _probe_duration(cl) - 1.0)), 2)
+                    subprocess.run(["ffmpeg", "-y", "-ss", f"{ts:.2f}", "-i", str(cl), "-frames:v", "1", "-vf", "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,eq=brightness=-0.08:contrast=1.08", str(ip)], check=False, capture_output=True)
+                if not ip.exists() or ip.stat().st_size < 3000:
+                    _render_card(ch["card_kicker"], ch["card_headline"], ch["card_sub"], ch["card_accent"], ip)
+                if hero_ai is None and cno == 1 and idx == 1:
+                    hero_ai = ip
+                segs.append(_render_ken_burns(ip, sd, g_idx, work / "clips" / f"c{cno}_{idx}.mp4"))
+                g_idx += 1
+
+            clist = work / f"c{cno}_list.txt"
+            clist.write_text("\n".join(f"file '{p.resolve().as_posix()}'" for p in segs) + "\n", encoding="utf-8")
+            sil = work / "clips" / f"c{cno}_sil.mp4"
+            subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(clist), "-c", "copy", str(sil)], check=True, capture_output=True)
+            mux = work / "clips" / f"c{cno}_mux.mp4"
+            subprocess.run(["ffmpeg", "-y", "-i", str(sil), "-i", str(mp3), "-filter_complex", f"[1:a]apad=whole_dur={cdur:.3f},atrim=0:{cdur:.3f},asetpts=PTS-STARTPTS[aout]", "-map", "0:v:0", "-map", "[aout]", "-t", f"{cdur:.3f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", str(mux)], check=True, capture_output=True)
+            ch_vids.append(mux)
+
+        flist = work / "full_list.txt"
+        flist.write_text("\n".join(f"file '{p.resolve().as_posix()}'" for p in ch_vids) + "\n", encoding="utf-8")
+        pre = work / "pre_sub.mp4"
+        subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(flist), "-c", "copy", str(pre)], check=True, capture_output=True)
+
+        ass = work / "captions.ass"
+        _build_ass(chapters, ch_durs, ass)
+        final_mp4 = out_root / f"{spec['slug']}.mp4"
+        amb_wav = Path("assets/dark_ambient_bg.wav")
+        ass_esc = ass.resolve().as_posix().replace(":", "\\:")
+        if amb_wav.exists():
+            fc = f"[0:v]ass='{ass_esc}'[vout];[1:a]aloop=loop=-1:size=2e+09,atrim=0:{total_dur:.2f},volume=0.10,afade=t=in:st=0:d=2,afade=t=out:st={max(1.0,total_dur-4):.2f}:d=4[bed];[0:a:0][bed]amix=inputs=2:duration=first:normalize=0[aout]"
+            subprocess.run(["ffmpeg", "-y", "-i", str(pre), "-i", str(amb_wav), "-filter_complex", fc, "-map", "[vout]", "-map", "[aout]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(final_mp4)], check=True, capture_output=True, timeout=600)
+        else:
+            subprocess.run(["ffmpeg", "-y", "-i", str(pre), "-vf", f"ass='{ass_esc}'", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(final_mp4)], check=True, capture_output=True, timeout=600)
+
+        # 4. Split-screen overlay if Google Drive clips present
+        if gd_clips and spec.get("split_screen_mode"):
+            hyb = work / "hybrid.mp4"
+            _, sp_thumb = _overlay_split_screen(final_mp4, gd_clips, spec, total_dur, work, hyb)
+            shutil.move(str(hyb), str(final_mp4))
+            if gd_thumb is None and sp_thumb is not None:
+                gd_thumb = sp_thumb
+        elif gd_clips and spec.get("real_clips_overlay_mode"):
+            hyb = work / "hybrid_real.mp4"
+            _, real_thumb = _overlay_real_clips_fullframe(final_mp4, gd_clips, spec, ch_durs, total_dur, work, hyb)
+            shutil.move(str(hyb), str(final_mp4))
+            if gd_thumb is None and real_thumb is not None:
+                gd_thumb = real_thumb
+
 
     # 5. Build custom 1280x720 thumbnail
     thumb_png = out_root / f"{spec['slug']}_thumb.png"
@@ -1005,7 +1166,7 @@ def main() -> None:
             "title": spec["title"][:98], "description": desc[:4900], "tags": spec["tags"],
             "categoryId": "24", "defaultLanguage": "en", "defaultAudioLanguage": "en",
         },
-        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True},
+        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": (not using_human_voice)},
     }
     part = "snippet,status"
     if locs:
