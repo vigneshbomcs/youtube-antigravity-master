@@ -5,13 +5,17 @@
   "queue": [
     {
       "id": "lf_001",
-      "status": "queued",
+      "status": "scheduled",
+      "publish_at": "2026-12-30T12:30:00Z",
+      "youtube_url": "https://www.youtube.com/watch?v=1-3tnA05bYE",
       "slug": "why_nothing_feels_fun_anymore_anhedonia",
       "title": "Why Nothing Feels Fun Anymore (Anhedonia & Dopamine Addiction)"
     },
     {
       "id": "lf_002",
-      "status": "queued",
+      "status": "scheduled",
+      "publish_at": "2027-01-03T12:30:00Z",
+      "youtube_url": "https://www.youtube.com/watch?v=XpeBywGnlow",
       "slug": "reset_mood_hormones_in_7_days",
       "title": "How to Naturally Reset Your Mood Hormones in 7 Days"
     },
