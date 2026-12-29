@@ -5850,6 +5850,65 @@
       "completed_at": "2026-12-29T11:10:27.810579+00:00",
       "output_dir": "output/2026-12-29_hot_cold_empathy_gap_snooze_trap",
       "youtube_url": "https://youtube.com/shorts/UxhT3B6RxqA"
+    },
+    {
+      "id": "item_096",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "adenosine_caffeine_crash_hormone_trap",
+      "topic": "Human Hormones (Older Days vs. Today) & Real-World Psychological Terms",
+      "psych_principle": "Adenosine Accumulation & The Caffeine Crash",
+      "title_variants": [
+        "Why Afternoon Coffee Makes You Crash Harder (Adenosine & Caffeine)",
+        "The 2 PM Coffee Trap That Ruins Your Energy (Adenosine Rebound)",
+        "Why Coffee Doesn't Actually Give You Energy (The Caffeine Crash)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You chug an iced coffee at 2 PM to cure that afternoon slump... but an hour later, you feel twice as exhausted.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "In ancient times, as our ancestors moved and hunted, a calming chemical called adenosine steadily built up in their brains... like sand slowly filling an hourglass to signal rest.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Today, caffeine doesn't create any new energy. It simply parks inside your adenosine receptors... putting tape over the check-engine light while the tiredness keeps piling up behind the wall.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "The exact second that caffeine metabolizes... all that trapped adenosine rushes in all at once.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Caffeine Crash... where artificially blocking your brain's natural sleep chemical causes an overwhelming tidal wave of fatigue later.",
+          "definition_title": "THE CAFFEINE CRASH",
+          "definition_text": "Sudden fatigue caused when accumulated adenosine floods unblocked brain receptors.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "When the 2 PM wall hits, try a five-minute sunlight walk before grabbing a mug. Follow Dopamine & Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-29T17:02:01.964367+00:00",
+      "output_dir": "output/2026-12-29_adenosine_caffeine_crash_hormone_trap",
+      "youtube_url": "https://youtube.com/shorts/yLgFd_JA8jM"
     }
   ]
 }
