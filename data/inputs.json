@@ -6027,6 +6027,65 @@
       "completed_at": "2026-12-30T11:01:44.404925+00:00",
       "output_dir": "output/2026-12-30_peak_end_rule_bad_ending_trap",
       "youtube_url": "https://youtube.com/shorts/wrhDRPRZV5E"
+    },
+    {
+      "id": "item_099",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "anchoring_effect_discount_price_trap",
+      "topic": "The Anchoring Effect: Why Fake Discounts Trick Your Brain Into Buying",
+      "psych_principle": "The Anchoring Effect",
+      "title_variants": [
+        "Why Fake Discounts Trick Your Brain Into Buying (The Anchoring Effect)",
+        "The First-Number Trap: Why $99 Feels Cheap After $300 (Anchoring Effect)",
+        "How One Crossed-Out Price Hijacks Your Brain"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You spot a jacket marked down from three hundred dollars to ninety-nine... and suddenly it feels like a steal.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "You didn't even want one... yet your brain thinks you just won two hundred bucks.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Psychologists once spun a rigged wheel to land on ten or sixty-five... then asked a totally unrelated trivia question. People who saw sixty-five guessed nearly double.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Even when a number means nothing, your brain locks onto that first figure... and judges every price or offer against it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Anchoring Effect... a bias where your brain clings to the very first number or detail it sees.",
+          "definition_title": "THE ANCHORING EFFECT",
+          "definition_text": "Relying too heavily on the first number or detail you see when making decisions.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time a huge discount tempts you, ignore the crossed-out price. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-30T16:56:22.739030+00:00",
+      "output_dir": "output/2026-12-30_anchoring_effect_discount_price_trap",
+      "youtube_url": "https://youtube.com/shorts/mC7YIokEy-s"
     }
   ]
 }
