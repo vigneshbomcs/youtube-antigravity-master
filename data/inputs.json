@@ -6086,6 +6086,65 @@
       "completed_at": "2026-12-30T16:56:22.739030+00:00",
       "output_dir": "output/2026-12-30_anchoring_effect_discount_price_trap",
       "youtube_url": "https://youtube.com/shorts/mC7YIokEy-s"
+    },
+    {
+      "id": "item_100",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "pratfall_effect_coffee_spill_study",
+      "topic": "The Pratfall Effect: Why Small Mistakes Make Capable People More Likable",
+      "psych_principle": "The Pratfall Effect",
+      "title_variants": [
+        "Why Making a Small Mistake Makes People Like You More (The Pratfall Effect)",
+        "The Coffee Spill Study: Why Perfection Pushes People Away",
+        "Why Your Awkward Moments Actually Make You More Likable"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You're crushing a big presentation... and suddenly you knock your water bottle right onto the floor.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Your stomach drops... because in today's filtered world, we think one tiny slip ruins everything.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In 1966, psychologist Elliot Aronson played recordings of quiz contestants... where one brilliant scorer clumsily spilled coffee on himself at the end.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "The twist? Listeners liked the flawless genius less... and rated the coffee-spiller far warmer. Once you show real skill, a tiny flaw makes you relatable.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Pratfall Effect... when a competent person becomes even more likable after making a small, human mistake.",
+          "definition_title": "THE PRATFALL EFFECT",
+          "definition_text": "Capable people become more likable after making a small, relatable mistake.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "So drop the robotic perfection... own your awkward moments, and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-30T21:14:58.781675+00:00",
+      "output_dir": "output/2026-12-30_pratfall_effect_coffee_spill_study",
+      "youtube_url": "https://youtube.com/shorts/sR5szouYZaM"
     }
   ]
 }
