@@ -5968,6 +5968,65 @@
       "completed_at": "2026-12-29T21:30:06.803692+00:00",
       "output_dir": "output/2026-12-29_supernormal_stimuli_dopamine_trap",
       "youtube_url": "https://youtube.com/shorts/T-D1K8KHYtQ"
+    },
+    {
+      "id": "item_098",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "peak_end_rule_bad_ending_trap",
+      "topic": "The Peak-End Rule: Why One Bad Ending Ruins The Whole Memory",
+      "psych_principle": "The Peak-End Rule",
+      "title_variants": [
+        "Why One Bad Ending Ruins The Whole Memory (The Peak-End Rule)",
+        "Why Your Brain Forgets A Great Day Over One Bad Minute",
+        "The Weird Memory Glitch Behind Ruined Nights (Peak-End Rule)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You have an amazing two-hour dinner... until one rude comment at the bill ruins it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Driving home, you forget the great laughs... Those last thirty seconds somehow erase the whole night.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Psychologist Daniel Kahneman tested this... People held one hand in freezing water for sixty seconds... then ninety seconds, slightly warmer at the end.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Most chose to repeat the longer pain... Because your brain isn't a calculator averaging every minute... it only snapshots the peak and the ending.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Peak-End Rule... Your memory judges any experience by its emotional peak and final moment, ignoring the length.",
+          "definition_title": "THE PEAK-END RULE",
+          "definition_text": "Memory judges experiences by their emotional peak and ending, not their total length.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "So end stressful days with one small win... and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-30T11:01:44.404925+00:00",
+      "output_dir": "output/2026-12-30_peak_end_rule_bad_ending_trap",
+      "youtube_url": "https://youtube.com/shorts/wrhDRPRZV5E"
     }
   ]
 }
