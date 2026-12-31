@@ -6145,6 +6145,65 @@
       "completed_at": "2026-12-30T21:14:58.781675+00:00",
       "output_dir": "output/2026-12-30_pratfall_effect_coffee_spill_study",
       "youtube_url": "https://youtube.com/shorts/sR5szouYZaM"
+    },
+    {
+      "id": "item_101",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "spotlight_effect_embarrassing_shirt_study",
+      "topic": "The Spotlight Effect: Why You Think Everyone Notices Your Mistakes (Older Days vs. Today)",
+      "psych_principle": "The Spotlight Effect",
+      "title_variants": [
+        "Why You Feel Like Everyone Is Staring at Your Mistakes (The Spotlight Effect)",
+        "Nobody Actually Notices Your Awkward Moments\u2014Here's Why",
+        "The Brain Glitch That Makes You Feel Watched Everywhere"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You spill coffee on your shirt... and suddenly feel like the whole room is staring.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Psychologist Thomas Gilovich tested this by having students walk into a room wearing an embarrassing T-shirt... then guess how many noticed.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "The students swore half the room saw it. The twist? Barely one in four people even noticed the shirt.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In older days, standing out in a tiny tribe risked survival. Today, your brain still keeps you on stage... even though everyone else is busy worrying about themselves.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Spotlight Effect... our habit of overestimating how much people notice our appearance or mistakes. Next time you cringe, relax\u2014nobody is looking that closely.",
+          "definition_title": "THE SPOTLIGHT EFFECT",
+          "definition_text": "Overestimating how much other people notice your appearance, flaws, or mistakes.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Let go of that spotlight, and follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-31T11:11:26.769496+00:00",
+      "output_dir": "output/2026-12-31_spotlight_effect_embarrassing_shirt_study",
+      "youtube_url": "https://youtube.com/shorts/BlyG5DK0Fg8"
     }
   ]
 }
