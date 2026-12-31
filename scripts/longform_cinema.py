@@ -1511,14 +1511,14 @@ def _build_continuous_real_cuts_video(
 
     bgm_name = spec.get("bgm_path", "assets/curiosity_mystery_bgm.wav")
     amb_wav = Path(bgm_name) if Path(bgm_name).exists() else Path("assets/dark_ambient_bg.wav")
-    bgm_vol = float(spec.get("bgm_volume", 0.28))
+    bgm_vol = float(spec.get("bgm_volume", 0.42))
     if amb_wav.exists():
         # Audible curiosity BGM with dynamic sidechain ducking: music swells in pauses & tucks cleanly behind voice!
         fc = (
             f"[1:a]asplit=2[v_main][v_sc];"
             f"[2:a]aloop=loop=-1:size=2e+09,atrim=0:{voice_dur:.2f},volume={bgm_vol:.3f},"
             f"afade=t=in:st=0:d=1.5,afade=t=out:st={max(1.0, voice_dur-3.5):.2f}:d=3.5[bed_raw];"
-            f"[bed_raw][v_sc]sidechaincompress=threshold=0.04:ratio=3.5:attack=15:release=260:makeup=1[bed_ducked];"
+            f"[bed_raw][v_sc]sidechaincompress=threshold=0.045:ratio=2.8:attack=15:release=220:makeup=1[bed_ducked];"
             f"[v_main][bed_ducked]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[aout]"
         )
         subprocess.run(
