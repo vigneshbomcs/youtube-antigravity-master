@@ -1363,7 +1363,9 @@ def _generate_14_localizations(title: str, desc: str) -> dict[str, dict[str, str
         if not raw:
             return {}
         data, _ = json.JSONDecoder().raw_decode(raw.lstrip())
-        out = {k: {"title": str(data[k]["title"]).strip()[:98], "description": str(data[k].get("description") or desc).strip()[:4800]} for k in TARGET_LOCALIZATION_LANGS if isinstance(data.get(k), dict) and data[k].get("title")}
+        def _clean_yt(s: str, lim: int) -> str:
+            return re.sub(r"[<>]", "", str(s)).strip()[:lim]
+        out = {k: {"title": _clean_yt(data[k]["title"], 95), "description": _clean_yt(data[k].get("description") or desc, 4700)} for k in TARGET_LOCALIZATION_LANGS if isinstance(data.get(k), dict) and _clean_yt(data[k].get("title", ""), 95)}
         logger.info("Generated %d localized Titles & Descriptions.", len(out))
         return out
     except Exception as exc:
