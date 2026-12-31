@@ -445,6 +445,273 @@ EPISODES: dict[str, dict[str, Any]] = {
             }
         ]
     },
+    "ep10_tamil": {
+        "slug": "irandu_vaanam_explained_tamil_time_theories_real_voice",
+        "title": "Irandu Vaanam (இரண்டு வானம்) Explained in Tamil | Time Travel Theories vs DARK & Time Traveler's Wife",
+        "default_language": "ta",
+        "local_voice_path": "assets/voice_ep10_tamil_raw.mp3",
+        "voice_keep_segments": [
+            [
+                2.0,
+                20.4
+            ],
+            [
+                24.3,
+                106.8
+            ],
+            [
+                110.6,
+                177.0
+            ],
+            [
+                184.8,
+                429.2
+            ],
+            [
+                436.2,
+                440.2
+            ],
+            [
+                453.2,
+                473.0
+            ]
+        ],
+        "split_screen_mode": False,
+        "ai_video_clips_mode": False,
+        "real_clips_overlay_mode": True,
+        "chapter_clip_sequence": {
+            "1": [
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ]
+            ],
+            "2": [
+                [
+                    "time traveler",
+                    "wife"
+                ],
+                [
+                    "time traveler",
+                    "wife"
+                ],
+                [
+                    "dark"
+                ],
+                [
+                    "dark"
+                ],
+                [
+                    "time traveler",
+                    "wife"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ]
+            ],
+            "3": [
+                [
+                    "your name"
+                ],
+                [
+                    "your name"
+                ],
+                [
+                    "your name"
+                ],
+                [
+                    "interstellar"
+                ],
+                [
+                    "interstellar"
+                ],
+                [
+                    "interstellar"
+                ],
+                [
+                    "your name"
+                ]
+            ],
+            "4": [
+                [
+                    "time traveler",
+                    "wife"
+                ],
+                [
+                    "dark"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "interstellar"
+                ],
+                [
+                    "your name"
+                ],
+                [
+                    "dark"
+                ]
+            ],
+            "5": [
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "time traveler",
+                    "wife"
+                ],
+                [
+                    "your name"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ]
+            ]
+        },
+        "thumbnail_badge": "TAMIL EXPLAINED",
+        "thumbnail_headline": [
+            "IRANDU VAANAM",
+            "TIME THEORY",
+            "EXPLAINED"
+        ],
+        "hashtags": "#IranduVaanam #IranduVaanamTamil #TamilMovieExplained #TimeTravelTheories #TheTimeTravelersWife #DARKNetflix #YourName #Interstellar #DopamineAndDigital",
+        "pinned_comment": "இரண்டு வானம் படத்துல உங்களை ரொம்ப பாதிச்ச சீன் எது? Fixed Timeline (The Time Traveler's Wife) இல்லனா Butterfly Effect (இரண்டு வானம்) — நீங்க எதை நம்புறீங்க? கமெண்ட்ல சொல்லுங்க!",
+        "tags": [
+            "Irandu Vaanam Explained in Tamil",
+            "Irandu Vaanam Review Tamil",
+            "Irandu Vaanam Ending Explained Tamil",
+            "Irandu Vaanam Time Theory Tamil",
+            "Vishnu Vishal Mamitha Baiju",
+            "Ram Kumar Irandu Vaanam",
+            "Time Travel Theories Explained in Tamil",
+            "The Time Travelers Wife Tamil",
+            "DARK Series Theory Tamil",
+            "Your Name Explained Tamil",
+            "Interstellar Tamil",
+            "Butterfly Effect Tamil",
+            "Dopamine and Digital"
+        ],
+        "sources": [
+            [
+                "Irandu Vaanam (2026) — Directed by Ram Kumar, starring Vishnu Vishal & Mamitha Baiju",
+                "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+            ],
+            [
+                "Novikov Self-Consistency Principle (Fixed Timeline Theory)",
+                "https://en.wikipedia.org/wiki/Novikov_self-consistency_principle"
+            ],
+            [
+                "The Butterfly Effect & Many-Worlds Interpretation",
+                "https://www.britannica.com/science/butterfly-effect"
+            ]
+        ],
+        "chapters": [
+            {
+                "chapter_no": 1,
+                "skip_card": True,
+                "label": "Irandu Vaanam (2017 vs 2022) & Butterfly Effect",
+                "card_kicker": "CHAPTER 01",
+                "card_headline": "IRANDU VAANAM",
+                "card_sub": "2017 vs 2022",
+                "card_accent": [
+                    56,
+                    189,
+                    248
+                ],
+                "narration": "",
+                "ai_scenes": []
+            },
+            {
+                "chapter_no": 2,
+                "label": "Fixed Timeline (Time Traveler's Wife & DARK) vs Mutable Timeline",
+                "card_kicker": "CHAPTER 02",
+                "card_headline": "FIXED vs MUTABLE",
+                "card_sub": "Novikov Principle vs Butterfly Effect",
+                "card_accent": [
+                    234,
+                    179,
+                    8
+                ],
+                "narration": "",
+                "ai_scenes": []
+            },
+            {
+                "chapter_no": 3,
+                "label": "Your Name, The Lake House, Frequency & Interstellar Connections",
+                "card_kicker": "CHAPTER 03",
+                "card_headline": "GLOBAL CONNECTIONS",
+                "card_sub": "Your Name & Interstellar",
+                "card_accent": [
+                    168,
+                    85,
+                    247
+                ],
+                "narration": "",
+                "ai_scenes": []
+            },
+            {
+                "chapter_no": 4,
+                "label": "5 Mind-Bending Time Travel Theories Explained in Tamil",
+                "card_kicker": "CHAPTER 04",
+                "card_headline": "5 TIME THEORIES",
+                "card_sub": "Novikov, Butterfly, Many-Worlds, Block Universe, 5-Year Self",
+                "card_accent": [
+                    245,
+                    158,
+                    11
+                ],
+                "narration": "",
+                "ai_scenes": []
+            },
+            {
+                "chapter_no": 5,
+                "label": "Final Thoughts & Subscribe to Dopamine & Digital",
+                "card_kicker": "CHAPTER 05",
+                "card_headline": "FINAL TAKE",
+                "card_sub": "Dopamine & Digital",
+                "card_accent": [
+                    56,
+                    189,
+                    248
+                ],
+                "narration": "",
+                "ai_scenes": []
+            }
+        ]
+    },
 }
 
 
@@ -878,19 +1145,43 @@ def _find_human_voice(gdrive_dir: Path) -> Path | None:
     return max(cands, key=lambda x: x.stat().st_size)
 
 
-def _polish_human_voice(src_audio: Path, out_wav: Path) -> float:
-    """Studio-clean a phone/laptop human voice recording: denoise, vocal EQ, compression & -15 LUFS loudness."""
+def _polish_human_voice(src_audio: Path, out_wav: Path, keep_segments: list[tuple[float, float]] | None = None) -> float:
+    """Studio-clean a human voice recording: surgical stumble/sigh cuts, silence tightening, denoise, vocal EQ, compression & -15 LUFS."""
+    work_in = src_audio
+    if keep_segments:
+        # Cut exact clean speech segments with tiny 40ms micro-fades to eliminate clicks/stumbles/sighs
+        parts = []
+        lbls = []
+        for idx, (s_t, e_t) in enumerate(keep_segments):
+            dur = max(0.2, e_t - s_t)
+            f_out = max(0.0, dur - 0.04)
+            parts.append(f"[0:a]atrim=start={s_t:.2f}:end={e_t:.2f},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st={f_out:.2f}:d=0.04[a{idx}]")
+            lbls.append(f"[a{idx}]")
+        fc = ";".join(parts) + f";{''.join(lbls)}concat=n={len(lbls)}:v=0:a=1[aout]"
+        trimmed = out_wav.parent / "voice_trimmed.wav"
+        subprocess.run(
+            ["ffmpeg", "-y", "-i", str(src_audio), "-filter_complex", fc, "-map", "[aout]", "-ar", "44100", "-ac", "2", str(trimmed)],
+            check=True, capture_output=True, timeout=300,
+        )
+        work_in = trimmed
+        logger.info("Applied %d surgical voice cuts -> %.1fs", len(keep_segments), _probe_duration(trimmed))
+
+    # Remove long empty silences (>0.70s) while keeping natural short breaths, then apply studio podcast mastering chain
     af = (
-        "highpass=f=85,lowpass=f=12500,afftdn=nf=-24,"
+        "highpass=f=85,lowpass=f=12500,afftdn=nf=-25,"
+        "silenceremove=start_periods=1:start_duration=0.1:start_threshold=-38dB:"
+        "stop_periods=-1:stop_duration=0.70:stop_threshold=-36dB:detection=peak,"
         "equalizer=f=220:t=q:w=1.2:g=2,equalizer=f=3200:t=q:w=1.4:g=2.5,"
         "acompressor=threshold=-18dB:ratio=3:attack=5:release=60,"
         "loudnorm=I=-15:TP=-1.5:LRA=9"
     )
     subprocess.run(
-        ["ffmpeg", "-y", "-i", str(src_audio), "-af", af, "-ar", "44100", "-ac", "2", str(out_wav)],
+        ["ffmpeg", "-y", "-i", str(work_in), "-af", af, "-ar", "44100", "-ac", "2", str(out_wav)],
         check=True, capture_output=True, timeout=300,
     )
-    return _probe_duration(out_wav)
+    final_d = _probe_duration(out_wav)
+    logger.info("Studio-polished & silence-cleaned human voice: %.1fs", final_d)
+    return final_d
 
 
 def _build_continuous_real_cuts_video(
@@ -1032,7 +1323,8 @@ def main() -> None:
     # 1b. Check if user uploaded their own REAL HUMAN VOICE (voice.mp3 / voice.m4a / voice.wav) in Google Drive!
     chapters = spec["chapters"]
     final_mp4 = out_root / f"{spec['slug']}.mp4"
-    human_voice_src = _find_human_voice(work / "gdrive")
+    local_vp = Path(spec["local_voice_path"]) if spec.get("local_voice_path") else None
+    human_voice_src = local_vp if (local_vp and local_vp.exists()) else _find_human_voice(work / "gdrive")
     using_human_voice = False
     hero_ai = None
 
@@ -1040,7 +1332,8 @@ def main() -> None:
         using_human_voice = True
         logger.info("REAL HUMAN VOICE DETECTED: %s — skipping Edge-TTS and building continuous real-cuts edit!", human_voice_src.name)
         polished = work / "voice" / "human_voice_polished.wav"
-        total_dur = round(_polish_human_voice(human_voice_src, polished), 2)
+        keep_segs = spec.get("voice_keep_segments")
+        total_dur = round(_polish_human_voice(human_voice_src, polished, keep_segments=keep_segs), 2)
         ch_durs = [round(total_dur / float(len(chapters)), 2) for _ in chapters]
         _, hv_thumb = _build_continuous_real_cuts_video(polished, total_dur, gd_clips, spec, work, final_mp4)
         if gd_thumb is None and hv_thumb is not None:
@@ -1164,7 +1457,7 @@ def main() -> None:
     body: dict[str, Any] = {
         "snippet": {
             "title": spec["title"][:98], "description": desc[:4900], "tags": spec["tags"],
-            "categoryId": "24", "defaultLanguage": "en", "defaultAudioLanguage": "en",
+            "categoryId": "24", "defaultLanguage": spec.get("default_language", "en"), "defaultAudioLanguage": spec.get("default_language", "en"),
         },
         "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": (not using_human_voice)},
     }
