@@ -6204,6 +6204,65 @@
       "completed_at": "2026-12-31T11:11:26.769496+00:00",
       "output_dir": "output/2026-12-31_spotlight_effect_embarrassing_shirt_study",
       "youtube_url": "https://youtube.com/shorts/BlyG5DK0Fg8"
+    },
+    {
+      "id": "item_102",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "bdnf_deficit_sedentary_brain_fog",
+      "topic": "Human Hormones (Older Days vs. Today) & Real-World Psychological Terms",
+      "psych_principle": "The BDNF Deficit (Brain-Derived Neurotrophic Factor)",
+      "title_variants": [
+        "Why Sitting All Day Destroys Your Memory (The BDNF Deficit)",
+        "Why Your Brain Feels Foggy After Sitting Still",
+        "The Hormone Secret That Fertilizes Your Brain Cells"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You sit at your desk for four hours... and suddenly your brain feels foggy, slow, and completely stuck.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Thousands of years ago... humans walked miles every day. That constant physical movement triggered a chemical called BDNF...",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Neuroscientists call BDNF 'Miracle-Gro for the brain' because it literally grows new brain cells and sharpens memory.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "But today... we sit completely motionless staring at screens. Without physical movement, your brain's BDNF levels plunge... causing heavy mental fatigue.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the BDNF Deficit... when a sedentary digital life starves your brain of the key protein needed for focus and memory.",
+          "definition_title": "THE BDNF DEFICIT",
+          "definition_text": "A drop in Brain-Derived Neurotrophic Factor from sitting still, causing brain fog and memory decline.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Take a quick ten-minute walk to reset your mind. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2026-12-31T17:06:55.275239+00:00",
+      "output_dir": "output/2026-12-31_bdnf_deficit_sedentary_brain_fog",
+      "youtube_url": "https://youtube.com/shorts/3L2ZHT825iM"
     }
   ]
 }
