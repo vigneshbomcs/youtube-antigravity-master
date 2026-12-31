@@ -712,6 +712,247 @@ EPISODES: dict[str, dict[str, Any]] = {
             }
         ]
     },
+    "ep10_english": {
+        "slug": "5_time_travel_theories_in_cinema_explained_real_voice",
+        "title": "5 Time Travel Theories in Cinema Explained (The Time Traveler's Wife, DARK, Irandu Vaanam & Interstellar)",
+        "default_language": "en",
+        "local_voice_path": "assets/voice_ep10_english_raw.mp4",
+        "split_screen_mode": False,
+        "ai_video_clips_mode": False,
+        "real_clips_overlay_mode": True,
+        "chapter_clip_sequence": {
+            "1": [
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ]
+            ],
+            "2": [
+                [
+                    "time traveler",
+                    "wife"
+                ],
+                [
+                    "time traveler",
+                    "wife"
+                ],
+                [
+                    "dark"
+                ],
+                [
+                    "dark"
+                ],
+                [
+                    "time traveler",
+                    "wife"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ]
+            ],
+            "3": [
+                [
+                    "your name"
+                ],
+                [
+                    "your name"
+                ],
+                [
+                    "your name"
+                ],
+                [
+                    "interstellar"
+                ],
+                [
+                    "interstellar"
+                ],
+                [
+                    "interstellar"
+                ],
+                [
+                    "your name"
+                ]
+            ],
+            "4": [
+                [
+                    "time traveler",
+                    "wife"
+                ],
+                [
+                    "dark"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "interstellar"
+                ],
+                [
+                    "your name"
+                ],
+                [
+                    "dark"
+                ]
+            ],
+            "5": [
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ],
+                [
+                    "time traveler",
+                    "wife"
+                ],
+                [
+                    "your name"
+                ],
+                [
+                    "irandu",
+                    "vaanam"
+                ]
+            ]
+        },
+        "thumbnail_badge": "5 LAWS OF TIME",
+        "thumbnail_headline": [
+            "5 TIME TRAVEL",
+            "THEORIES",
+            "EXPLAINED"
+        ],
+        "hashtags": "#TimeTravelTheories #TheTimeTravelersWife #DARKNetflix #IranduVaanam #Interstellar #YourName #CinemaPsychology #DopamineAndDigital",
+        "pinned_comment": "Which time-travel law do you believe in real life — Fixed Fate (Novikov Principle in The Time Traveler's Wife & DARK), or Changeable Future (Butterfly Effect in Irandu Vaanam)? Drop your pick below!",
+        "tags": [
+            "5 Time Travel Theories Explained",
+            "Time Travel Movies Explained",
+            "Novikov Self Consistency Principle",
+            "Fixed Timeline vs Mutable Timeline",
+            "The Time Travelers Wife Explained",
+            "DARK Netflix Time Loop",
+            "Irandu Vaanam Explained",
+            "Butterfly Effect Movies",
+            "Many Worlds Theory Movies",
+            "Block Universe Theory Explained",
+            "Your Name Time Theory",
+            "Interstellar Time Theory",
+            "Dopamine and Digital"
+        ],
+        "sources": [
+            [
+                "Igor Novikov — Novikov Self-Consistency Principle (Fixed Timeline)",
+                "https://en.wikipedia.org/wiki/Novikov_self-consistency_principle"
+            ],
+            [
+                "Edward Lorenz — The Butterfly Effect & Chaos Theory",
+                "https://www.britannica.com/science/butterfly-effect"
+            ],
+            [
+                "Irandu Vaanam (2026) — Directed by Ram Kumar",
+                "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+            ]
+        ],
+        "chapters": [
+            {
+                "chapter_no": 1,
+                "skip_card": True,
+                "label": "Irandu Vaanam & The 5-Year Time Ripple",
+                "card_kicker": "CHAPTER 01",
+                "card_headline": "TWO SKIES",
+                "card_sub": "Irandu Vaanam (2017 vs 2022)",
+                "card_accent": [
+                    56,
+                    189,
+                    248
+                ],
+                "narration": "",
+                "ai_scenes": []
+            },
+            {
+                "chapter_no": 2,
+                "label": "Fixed Timeline (The Time Traveler's Wife & DARK) vs Mutable Timeline",
+                "card_kicker": "CHAPTER 02",
+                "card_headline": "FIXED vs MUTABLE",
+                "card_sub": "Novikov Principle vs Butterfly Effect",
+                "card_accent": [
+                    234,
+                    179,
+                    8
+                ],
+                "narration": "",
+                "ai_scenes": []
+            },
+            {
+                "chapter_no": 3,
+                "label": "Your Name, The Lake House, Frequency & Interstellar",
+                "card_kicker": "CHAPTER 03",
+                "card_headline": "CINEMA CONNECTIONS",
+                "card_sub": "Your Name & Interstellar",
+                "card_accent": [
+                    168,
+                    85,
+                    247
+                ],
+                "narration": "",
+                "ai_scenes": []
+            },
+            {
+                "chapter_no": 4,
+                "label": "The 5 Core Time Travel Theories Explained",
+                "card_kicker": "CHAPTER 04",
+                "card_headline": "5 TIME THEORIES",
+                "card_sub": "Novikov, Butterfly, Many-Worlds, Block Universe, 5-Year Self",
+                "card_accent": [
+                    245,
+                    158,
+                    11
+                ],
+                "narration": "",
+                "ai_scenes": []
+            },
+            {
+                "chapter_no": 5,
+                "label": "Final Take & Question for Viewers",
+                "card_kicker": "CHAPTER 05",
+                "card_headline": "FINAL TAKE",
+                "card_sub": "Dopamine & Digital",
+                "card_accent": [
+                    56,
+                    189,
+                    248
+                ],
+                "narration": "",
+                "ai_scenes": []
+            }
+        ]
+    },
 }
 
 
