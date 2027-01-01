@@ -450,6 +450,39 @@ EPISODES: dict[str, dict[str, Any]] = {
         "title": "Irandu Vaanam (இரண்டு வானம்) Explained in Tamil | Time Travel Theories vs DARK & Time Traveler's Wife",
         "default_language": "ta",
         "local_voice_path": "assets/voice_ep10_tamil_raw.mp3",
+        "manual_visual_cues": [
+            [0.0, 12.0, "irandu vaanam"],
+            [12.0, 18.0, "kodaikanal sky cloud"],
+            [18.0, 36.0, "irandu vaanam jeeva kayal"],
+            [36.0, 44.0, "radio signal"],
+            [44.0, 54.0, "sky cloud vaanam"],
+            [54.0, 64.0, "irandu vaanam"],
+            [64.0, 76.0, "tree sapling"],
+            [76.0, 86.0, "butterfly ripple"],
+            [86.0, 98.0, "irandu vaanam"],
+            [98.0, 122.0, "time traveler wife"],
+            [122.0, 134.0, "dark netflix"],
+            [134.0, 146.0, "clock fixed novikov"],
+            [146.0, 168.0, "time traveler wife"],
+            [168.0, 182.0, "irandu vaanam"],
+            [182.0, 192.0, "butterfly ripple"],
+            [192.0, 206.0, "irandu vaanam"],
+            [206.0, 244.0, "your name anime"],
+            [244.0, 258.0, "lake house letter"],
+            [258.0, 272.0, "radio frequency signal"],
+            [272.0, 294.0, "interstellar"],
+            [294.0, 310.0, "irandu vaanam"],
+            [310.0, 326.0, "time traveler wife"],
+            [326.0, 336.0, "clock fixed novikov"],
+            [336.0, 344.0, "dark netflix"],
+            [344.0, 354.0, "butterfly ripple"],
+            [354.0, 364.0, "irandu vaanam"],
+            [364.0, 376.0, "branch parallel loki"],
+            [376.0, 386.0, "dark netflix"],
+            [386.0, 400.0, "block universe frame brain"],
+            [400.0, 412.0, "sky cloud vaanam"],
+            [412.0, 435.0, "irandu vaanam"],
+        ],
         "voice_keep_segments": [
             [
                 2.0,
@@ -1550,11 +1583,17 @@ def _build_continuous_real_cuts_video(
                     return p
         return usable[0]
 
-    # 1. Transcribe voice with Whisper & auto-trim any "ok i will start" prep intro!
-    lang_hint = str(spec.get("default_language", "en"))
-    segs = _transcribe_with_whisper(polished_voice, lang_hint=lang_hint)
-    if segs:
-        voice_dur, segs = _trim_prep_intro_if_detected(polished_voice, segs)
+    # 1. Use exact manual_visual_cues if provided (instant, 100% accurate for Tamil!), otherwise transcribe with Whisper!
+    manual_cues = spec.get("manual_visual_cues") or []
+    segs: list[tuple[float, float, str]] = []
+    if manual_cues:
+        logger.info("Using %d exact hand-synced visual cues (movie + UHD object cutaways) — skipping slow CPU Whisper!", len(manual_cues))
+        segs = [(float(s), float(e), str(kw)) for s, e, kw in manual_cues]
+    else:
+        lang_hint = str(spec.get("default_language", "en"))
+        segs = _transcribe_with_whisper(polished_voice, lang_hint=lang_hint)
+        if segs:
+            voice_dur, segs = _trim_prep_intro_if_detected(polished_voice, segs)
 
     # 2. Pre-generate UHD FLUX object cutaway images (cached once per concept so radio/cloud/tree/butterfly/clock look crisp!)
     obj_img_cache: dict[str, Path] = {}
