@@ -51,7 +51,7 @@ jobs:
       - name: Install Python dependencies
         run: |
           pip install -r requirements.txt
-          pip install --quiet gdown edge-tts requests
+          pip install --quiet gdown edge-tts requests faster-whisper
 
       - name: Restore YouTube OAuth token
         env:
