@@ -6322,6 +6322,65 @@
       "completed_at": "2026-12-31T21:04:38.352319+00:00",
       "output_dir": "output/2026-12-31_doorway_effect_memory_reset",
       "youtube_url": "https://youtube.com/shorts/aViVRGEYH80"
+    },
+    {
+      "id": "item_104",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "ikea_effect_effort_value_trap",
+      "topic": "The IKEA Effect: Why Effort Makes You Love Things More (Older Days vs. Today)",
+      "psych_principle": "The IKEA Effect",
+      "title_variants": [
+        "Why Cheap Things You Build Yourself Feel Priceless (The IKEA Effect)",
+        "Why Instant Convenience Quietly Steals Your Joy (The IKEA Effect)",
+        "The Harvard Origami Trick That Explains Why Effort Feels Good"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You spend two sweaty hours assembling a cheap bookshelf, lose two screws... and somehow end up weirdly proud of it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Yet the nicer, pre-built table right next to it feels like... just furniture. Why does struggle create affection?",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In a Harvard study, people folded clumsy paper frogs... and valued their lumpy creations five times higher than outsiders did, matching expert origami.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "In older days, surviving meant crafting everything yourself, wiring effort into pride. Today, one-tap convenience removes the struggle... and quietly dulls the joy.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the IKEA Effect. Your brain attaches deep value to anything you personally put effort into creating.",
+          "definition_title": "THE IKEA EFFECT",
+          "definition_text": "We place much higher value on things we personally build or put effort into creating.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "So when life feels flat, try building one small thing from scratch. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2027-01-01T11:21:56.362923+00:00",
+      "output_dir": "output/2027-01-01_ikea_effect_effort_value_trap",
+      "youtube_url": "https://youtube.com/shorts/IdFmJMCF5vg"
     }
   ]
 }
