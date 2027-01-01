@@ -1480,15 +1480,26 @@ MOVIE_DETECTION_RULES: list[tuple[tuple[str, ...], tuple[str, ...]]] = [
 
 
 def _transcribe_with_whisper(audio_wav: Path, lang_hint: str = "en") -> list[tuple[float, float, str]]:
-    """Run fast local CPU faster-whisper to get exact (start, end, text) timestamps for visual sync."""
+    """Run fast local CPU faster-whisper using a 16kHz float32 numpy array (bypasses PyAV metadata_errors bug 100%)."""
     try:
+        import wave
+        import numpy as np
         from faster_whisper import WhisperModel
+
+        wav16 = audio_wav.parent / "whisper_16k_mono.wav"
+        subprocess.run(
+            ["ffmpeg", "-y", "-i", str(audio_wav), "-ar", "16000", "-ac", "1", "-c:a", "pcm_s16le", str(wav16)],
+            check=True, capture_output=True, timeout=120,
+        )
+        with wave.open(str(wav16), "rb") as wf:
+            pcm = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+
         model_name = "base" if lang_hint == "en" else "small"
-        logger.info("Running faster-whisper (%s, lang=%s) for exact voice-to-visual timestamp sync...", model_name, lang_hint)
+        logger.info("Running faster-whisper (%s, lang=%s, %.1fs PCM) for exact voice-to-visual timestamp sync...", model_name, lang_hint, len(pcm) / 16000.0)
         model = WhisperModel(model_name, device="cpu", compute_type="int8")
-        segs_iter, _ = model.transcribe(str(audio_wav), beam_size=1, vad_filter=True)
+        segs_iter, _ = model.transcribe(pcm, beam_size=1, vad_filter=True)
         out = [(float(s.start), float(s.end), str(s.text or "").strip()) for s in segs_iter if str(s.text or "").strip()]
-        logger.info("Whisper transcribed %d timestamped speech segments.", len(out))
+        logger.info("Whisper transcribed %d timestamped speech segments! First 3: %s", len(out), [(round(s, 1), round(e, 1), t[:45]) for s, e, t in out[:3]])
         return out
     except Exception as exc:
         logger.warning("Whisper transcription skipped (%s) — falling back to proportional timeline.", str(exc)[:140])
