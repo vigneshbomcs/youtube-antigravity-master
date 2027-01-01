@@ -1427,13 +1427,110 @@ def _polish_human_voice(src_audio: Path, out_wav: Path, keep_segments: list[tupl
     return final_d
 
 
+OBJECT_CUTAWAY_RULES: list[tuple[str, tuple[str, ...], str]] = [
+    (
+        "radio",
+        ("radio", "frequency", "signal", "fm", "broadcast", "walkie", "ரேடியோ", "சிக்னல்"),
+        "ultra HD 8k cinematic close-up still, vintage glowing warm amber FM radio tuner dial with luminous blue frequency waves pulsing in misty dark night room, mysterious sci-fi atmosphere, 35mm film grain, no text",
+    ),
+    (
+        "sky_cloud",
+        ("cloud", "clouds", "sky", "skies", "vaanam", "kodaikanal", "fog", "mist", "வானம்", "பனி", "மேகம்"),
+        "ultra HD 8k breathtaking cinematic wide still, dramatic split twin skies above misty Kodaikanal mountain clouds, twilight golden sunlight on left merging into starry indigo night clouds on right, poetic cinema mood, no text",
+    ),
+    (
+        "tree_sapling",
+        ("sapling", "plant", "tree", "trees", "seed", "மரம்", "செடி"),
+        "ultra HD 8k poetic cinematic still, small glowing green sapling planted in dark forest soil transitioning into a massive ancient sunlit tree surrounded by misty hills, emotional time-passage symbolism, no text",
+    ),
+    (
+        "butterfly",
+        ("butterfly", "ripple", "ripples", "tiny", "tiniest", "பட்டாம்பூச்சி"),
+        "ultra HD 8k dramatic macro cinema still, luminous golden butterfly hovering above dark mirror-still rain water sending glowing concentric ripples outward in slow motion, butterfly effect symbolism, no text",
+    ),
+    (
+        "clock_fixed",
+        ("clock", "watch", "novikov", "fixed", "destiny", "fate", "24", "கடிகாரம்", "விதி"),
+        "ultra HD 8k moody neo-noir macro still, intricate antique brass pocket watch frozen inside cracked translucent dark ice with glowing golden clockwork gears beneath, fixed timeline symbolism, 70mm film, no text",
+    ),
+    (
+        "branch_multiverse",
+        ("branch", "branching", "parallel", "many worlds", "many-worlds", "multiverse", "loki", "endgame", "பேரலல்"),
+        "ultra HD 8k epic cosmic sci-fi still, luminous golden river of time splitting into multiple glowing parallel starry timeline branches across deep dark space, multiverse branching visualization, IMAX look, no text",
+    ),
+    (
+        "block_brain",
+        ("block universe", "block", "frame", "frames", "brain", "mind", "மூளை", "ஃப்ரேம்"),
+        "ultra HD 8k surreal cinematic still, glowing transparent cinema film frames showing past 2017 present 2022 and future floating side by side inside a dark atmospheric hall, block universe concept, no text",
+    ),
+    (
+        "lake_letter",
+        ("lake house", "lake", "letter", "letters", "mailbox", "லெட்டர்"),
+        "ultra HD 8k atmospheric romantic drama still, solitary glowing glass house beside a misty twilight lake with a weathered wooden mailbox on a rain-wet pier, melancholic timeless romance mood, no text",
+    ),
+]
+
+MOVIE_DETECTION_RULES: list[tuple[tuple[str, ...], tuple[str, ...]]] = [
+    (("time traveler", "time traveller", "traveler's wife", "traveller's wife", "henry", "wife"), ("time traveler", "wife")),
+    (("dark", "netflix", "winden", "jonas", "டார்க்"), ("dark",)),
+    (("your name", "kimi no", "anime", "animated", "2016", "யுவர் நேம்"), ("your name",)),
+    (("interstellar", "love transcends", "tesseract", "இன்டர்ஸ்டெல்லர்"), ("interstellar",)),
+    (("irandu", "vaanam", "vanam", "jeeva", "kayal", "vishnu", "mamitha", "ramkumar", "ram kumar", "இரண்டு", "ஜீவா", "கயல்"), ("irandu", "vaanam")),
+]
+
+
+def _transcribe_with_whisper(audio_wav: Path, lang_hint: str = "en") -> list[tuple[float, float, str]]:
+    """Run fast local CPU faster-whisper to get exact (start, end, text) timestamps for visual sync."""
+    try:
+        from faster_whisper import WhisperModel
+        model_name = "base" if lang_hint == "en" else "small"
+        logger.info("Running faster-whisper (%s, lang=%s) for exact voice-to-visual timestamp sync...", model_name, lang_hint)
+        model = WhisperModel(model_name, device="cpu", compute_type="int8")
+        segs_iter, _ = model.transcribe(str(audio_wav), beam_size=1, vad_filter=True)
+        out = [(float(s.start), float(s.end), str(s.text or "").strip()) for s in segs_iter if str(s.text or "").strip()]
+        logger.info("Whisper transcribed %d timestamped speech segments.", len(out))
+        return out
+    except Exception as exc:
+        logger.warning("Whisper transcription skipped (%s) — falling back to proportional timeline.", str(exc)[:140])
+        return []
+
+
+def _trim_prep_intro_if_detected(polished_wav: Path, segs: list[tuple[float, float, str]]) -> tuple[float, list[tuple[float, float, str]]]:
+    """If speaker says prep phrases like 'ok i will start' / 'okay let me start' in first 18s, trim cleanly AFTER it!"""
+    prep_phrases = (
+        "i will start", "i'll start", "will start", "let's start", "let me start",
+        "start now", "start pannalam", "okay start", "ok start", "testing", "one two three",
+    )
+    trim_at = 0.0
+    for st, en, txt in segs:
+        if st > 18.0:
+            break
+        low = txt.lower()
+        if any(p in low for p in prep_phrases):
+            trim_at = max(trim_at, en + 0.05)
+            logger.info("Auto-trimming prep intro phrase [%.2fs-%.2fs]: '%s'", st, en, txt[:80])
+    if trim_at <= 0.1:
+        return _probe_duration(polished_wav), segs
+
+    trimmed_wav = polished_wav.parent / "human_voice_no_prep.wav"
+    subprocess.run(
+        ["ffmpeg", "-y", "-ss", f"{trim_at:.2f}", "-i", str(polished_wav), "-af", "afade=t=in:st=0:d=0.05", "-ar", "44100", "-ac", "2", str(trimmed_wav)],
+        check=True, capture_output=True, timeout=180,
+    )
+    shutil.move(str(trimmed_wav), str(polished_wav))
+    new_segs = [(max(0.0, s - trim_at), max(0.0, e - trim_at), t) for s, e, t in segs if e > trim_at + 0.1]
+    new_dur = _probe_duration(polished_wav)
+    logger.info("Trimmed %.2fs prep intro -> clean voice duration %.1fs", trim_at, new_dur)
+    return new_dur, new_segs
+
+
 def _build_continuous_real_cuts_video(
     polished_voice: Path, voice_dur: float, gd_clips: list[Path], spec: dict[str, Any], work: Path, final_mp4: Path
 ) -> tuple[Path, Path | None]:
-    """Assemble continuous back-to-back muted 3.6s Fair-Use movie cuts synced proportionally to the full human voiceover."""
+    """Whisper-synced Visual Director: switches to the EXACT movie mentioned + UHD FLUX object cutaways (radio, cloud, tree, butterfly, clock, etc.)!"""
     usable = [p for p in gd_clips if _probe_duration(p) >= 2.0]
     if not usable:
-        raise RuntimeError("No usable video clips found for continuous real-cuts human voice build.")
+        raise RuntimeError("No usable video clips found for human voice build.")
 
     def _find_clip(kws: tuple[str, ...]) -> Path:
         for kw in kws:
@@ -1442,50 +1539,109 @@ def _build_continuous_real_cuts_video(
                     return p
         return usable[0]
 
-    # Build proportional chapter sequence covering 100% of voice_dur with ~3.8s crisp cuts (zero boring static gaps!)
-    ch_kw_map: dict[int, list[tuple[str, ...]]] = spec.get("chapter_clip_sequence") or {}
-    chapters = spec["chapters"]
-    n_ch = max(1, len(chapters))
-    cut_target = 3.8
-    total_cuts = max(12, int(voice_dur / cut_target) + 1)
+    # 1. Transcribe voice with Whisper & auto-trim any "ok i will start" prep intro!
+    lang_hint = str(spec.get("default_language", "en"))
+    segs = _transcribe_with_whisper(polished_voice, lang_hint=lang_hint)
+    if segs:
+        voice_dur, segs = _trim_prep_intro_if_detected(polished_voice, segs)
 
-    seq_paths: list[Path] = []
-    for c_i in range(total_cuts):
-        ch_num = min(n_ch, int((c_i / float(total_cuts)) * n_ch) + 1)
-        kw_list = ch_kw_map.get(ch_num) or ch_kw_map.get(str(ch_num))
-        if kw_list:
-            kws = kw_list[c_i % len(kw_list)]
-            seq_paths.append(_find_clip(tuple(kws)))
+    # 2. Pre-generate UHD FLUX object cutaway images (cached once per concept so radio/cloud/tree/butterfly/clock look crisp!)
+    obj_img_cache: dict[str, Path] = {}
+    obj_dir = work / "obj_cutaways"
+    obj_dir.mkdir(parents=True, exist_ok=True)
+
+    def _get_object_image(obj_key: str, prompt: str) -> Path | None:
+        if obj_key in obj_img_cache:
+            return obj_img_cache[obj_key]
+        out_p = obj_dir / f"{obj_key}.png"
+        raw_b = _call_cf_flux_strict(prompt, steps=4)
+        if raw_b:
+            out_p.write_bytes(raw_b)
+            obj_img_cache[obj_key] = out_p
+            logger.info("Generated UHD object cutaway image for '%s'", obj_key)
+            return out_p
+        return None
+
+    # 3. Build exact second-by-second visual plan (~4.0s visual beats) guided by Whisper transcript!
+    beat_target = 4.0
+    n_beats = max(10, int(voice_dur / beat_target) + 1)
+    plan: list[tuple[str, Any, float]] = []  # ("movie", Path, dur) or ("object", (obj_key, prompt), dur)
+
+    active_movie: Path = _find_clip(("irandu", "vaanam"))
+    last_obj_key: str | None = None
+    rem = voice_dur
+    cur_t = 0.0
+
+    for b_i in range(n_beats):
+        if rem <= 0.25:
+            break
+        bdur = min(rem, beat_target)
+        win_end = cur_t + bdur
+        # Gather all spoken words overlapping this exact time window [cur_t, win_end]
+        win_text = " ".join(t for s, e, t in segs if e >= cur_t - 0.3 and s <= win_end + 0.3).lower()
+
+        # Check if speaker switched to a specific movie right here!
+        for trigger_kws, file_kws in MOVIE_DETECTION_RULES:
+            if any(tk in win_text for tk in trigger_kws):
+                active_movie = _find_clip(file_kws)
+                break
+
+        # Check if speaker mentioned a visual object/concept (radio, cloud, tree, butterfly, clock, parallel, brain, lake house)
+        matched_obj = None
+        for obj_key, obj_kws, obj_prompt in OBJECT_CUTAWAY_RULES:
+            if any(ok in win_text for ok in obj_kws):
+                if obj_key != last_obj_key:  # Avoid repeating same object back-to-back!
+                    matched_obj = (obj_key, obj_prompt)
+                break
+
+        if matched_obj is not None:
+            plan.append(("object", matched_obj, bdur))
+            last_obj_key = matched_obj[0]
         else:
-            seq_paths.append(usable[c_i % len(usable)])
+            plan.append(("movie", active_movie, bdur))
+            last_obj_key = None
 
-    # Count occurrences per clip so we sample evenly across the middle 76% of every trailer/movie
+        cur_t += bdur
+        rem -= bdur
+
+    # Count movie occurrences so we sample fresh timestamps across the middle 76% of each movie/trailer
     totals: dict[Path, int] = {}
-    for p in seq_paths:
-        totals[p] = totals.get(p, 0) + 1
+    for kind, item, _ in plan:
+        if kind == "movie":
+            totals[item] = totals.get(item, 0) + 1
     seen: dict[Path, int] = {}
 
     cut_dir = work / "voice_cuts"
     cut_dir.mkdir(parents=True, exist_ok=True)
     seg_files: list[Path] = []
     hero_thumb: Path | None = None
-    rem = voice_dur
+    obj_count = 0
 
-    for idx, cp in enumerate(seq_paths):
-        if rem <= 0.25:
-            break
+    for idx, (kind, item, seg_d) in enumerate(plan):
+        seg_p = cut_dir / f"seg_{idx:03d}.mp4"
+        if kind == "object":
+            obj_key, obj_prompt = item
+            img_p = _get_object_image(obj_key, obj_prompt)
+            if img_p and img_p.exists():
+                _render_ken_burns(img_p, seg_d, idx, seg_p)
+                seg_files.append(seg_p)
+                obj_count += 1
+                continue
+            # Fallback to active movie clip if FLUX unavailable
+            cp = active_movie
+        else:
+            cp = item
+
         cdur = _probe_duration(cp)
-        seg_d = min(rem, min(cut_target, max(2.2, cdur - 0.5)))
         occ = seen.get(cp, 0)
         seen[cp] = occ + 1
-        tot = max(1, totals[cp])
+        tot = max(1, totals.get(cp, 1))
         if cdur > 20.0:
             frac = 0.11 + (0.76 * (occ + 0.5) / float(tot))
             ss = round(min(cdur - seg_d - 0.4, max(2.5, cdur * frac)), 2)
         else:
             ss = round(min(max(0.0, cdur - seg_d - 0.1), (occ * 1.3) % max(0.2, cdur - seg_d)), 2)
 
-        seg_p = cut_dir / f"seg_{idx:03d}.mp4"
         vf = (
             "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,"
             "crop=1920:1080,fps=24,eq=contrast=1.05:saturation=1.06,format=yuv420p"
@@ -1499,12 +1655,11 @@ def _build_continuous_real_cuts_video(
             check=True, capture_output=True, timeout=90,
         )
         seg_files.append(seg_p)
-        if hero_thumb is None and idx == 1:
+        if hero_thumb is None and idx <= 2 and kind == "movie":
             tp = work / "img" / "hero_real_thumb.png"
             subprocess.run(["ffmpeg", "-y", "-ss", "1.0", "-i", str(seg_p), "-frames:v", "1", "-vf", "scale=1280:720", str(tp)], check=False, capture_output=True)
             if tp.exists() and tp.stat().st_size > 4000:
                 hero_thumb = tp
-        rem -= seg_d
 
     clist = work / "voice_cuts_list.txt"
     clist.write_text("\n".join(f"file '{p.resolve().as_posix()}'" for p in seg_files) + "\n", encoding="utf-8")
@@ -1515,7 +1670,6 @@ def _build_continuous_real_cuts_video(
     amb_wav = Path(bgm_name) if Path(bgm_name).exists() else Path("assets/dark_ambient_bg.wav")
     bgm_vol = float(spec.get("bgm_volume", 0.42))
     if amb_wav.exists():
-        # Audible curiosity BGM with dynamic sidechain ducking: music swells in pauses & tucks cleanly behind voice!
         fc = (
             f"[1:a]asplit=2[v_main][v_sc];"
             f"[2:a]aloop=loop=-1:size=2e+09,atrim=0:{voice_dur:.2f},volume={bgm_vol:.3f},"
@@ -1542,7 +1696,7 @@ def _build_continuous_real_cuts_video(
             ],
             check=True, capture_output=True, timeout=600,
         )
-    logger.info("Built continuous human-voice documentary: %d real cuts across %.1fs.", len(seg_files), voice_dur)
+    logger.info("Built Whisper-synced documentary: %d total segments (%d UHD object cutaways + %d matched movie cuts) across %.1fs.", len(seg_files), obj_count, len(seg_files) - obj_count, voice_dur)
     return final_mp4, hero_thumb
 
 
