@@ -6440,6 +6440,65 @@
       "completed_at": "2027-01-01T17:06:53.058191+00:00",
       "output_dir": "output/2027-01-01_hyperbolic_discounting_future_self_trap",
       "youtube_url": "https://youtube.com/shorts/mZynT-WaCfo"
+    },
+    {
+      "id": "item_106",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "frequency_illusion_yellow_car_trap",
+      "topic": "The Frequency Illusion: Why Things Appear Everywhere After You Notice Them (Older Days vs. Today)",
+      "psych_principle": "The Frequency Illusion (Baader-Meinhof Phenomenon)",
+      "title_variants": [
+        "Why You See Something Everywhere Once You Notice It (The Frequency Illusion)",
+        "Did Your Phone Listen to You\u2014Or Is It This Brain Glitch?",
+        "The Frequency Illusion: Why Everything Suddenly Appears Everywhere"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You decide you want a yellow car... and suddenly, every third car on the street is yellow.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Years ago, it felt like magic. Today, you blame your phone for listening to your microphone...",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Yet the number of yellow cars didn't change at all. Your brain's filter just unlocked.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Your eyes take in millions of signals every second, so your brain deletes most of them\u2014until you flag something as relevant, and it stops hiding it.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Frequency Illusion. Once your brain flags something new, selective attention makes it feel like it's suddenly everywhere.",
+          "definition_title": "THE FREQUENCY ILLUSION",
+          "definition_text": "When selective attention makes a newly noticed thing feel like it's suddenly everywhere.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Next time something seems to pop up nonstop, ask if the world changed\u2014or just your focus. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2027-01-01T21:24:38.890784+00:00",
+      "output_dir": "output/2027-01-01_frequency_illusion_yellow_car_trap",
+      "youtube_url": "https://youtube.com/shorts/SO57VhjeP3Y"
     }
   ]
 }
