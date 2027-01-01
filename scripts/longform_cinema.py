@@ -1494,7 +1494,7 @@ def _transcribe_with_whisper(audio_wav: Path, lang_hint: str = "en") -> list[tup
         with wave.open(str(wav16), "rb") as wf:
             pcm = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
 
-        model_name = "base" if lang_hint == "en" else "small"
+        model_name = "base"  # Fast ~15-30s on GitHub Actions CPU for both English and Tamil!
         logger.info("Running faster-whisper (%s, lang=%s, %.1fs PCM) for exact voice-to-visual timestamp sync...", model_name, lang_hint, len(pcm) / 16000.0)
         model = WhisperModel(model_name, device="cpu", compute_type="int8")
         segs_iter, _ = model.transcribe(pcm, beam_size=1, vad_filter=True)
@@ -1510,7 +1510,7 @@ def _trim_prep_intro_if_detected(polished_wav: Path, segs: list[tuple[float, flo
     """If speaker says prep phrases like 'ok i will start' / 'okay let me start' in first 18s, trim cleanly AFTER it!"""
     prep_phrases = (
         "i will start", "i'll start", "will start", "let's start", "let me start",
-        "start now", "start pannalam", "okay start", "ok start", "testing", "one two three",
+        "start now", "start pannalam", "okay start", "ok start", "testing", "one two three", "you can take it", "here after", "hereafter", "how this will go",
     )
     trim_at = 0.0
     for st, en, txt in segs:
