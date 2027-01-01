@@ -6381,6 +6381,65 @@
       "completed_at": "2027-01-01T11:21:56.362923+00:00",
       "output_dir": "output/2027-01-01_ikea_effect_effort_value_trap",
       "youtube_url": "https://youtube.com/shorts/IdFmJMCF5vg"
+    },
+    {
+      "id": "item_105",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "hyperbolic_discounting_future_self_trap",
+      "topic": "Hyperbolic Discounting: Why Your Brain Picks Instant Comfort Over Future Goals (Older Days vs. Today)",
+      "psych_principle": "Hyperbolic Discounting",
+      "title_variants": [
+        "Why You Pick Cheap Comfort Now Over Future Goals (Hyperbolic Discounting)",
+        "Why Your Brain Treats Your Future Self Like A Stranger",
+        "The Hidden Bias That Ruins Your Monday Goals (Hyperbolic Discounting)"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "On Sunday night, you swear you'll eat clean and save money... by Monday night, you're ordering takeout at 1 AM.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "It feels like weak willpower... but it's ancient wiring. In the older days, tomorrow wasn't guaranteed\u2014grabbing a reward right now kept you alive.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "So your brain treats future-you like a total stranger. Brain scans even show picturing yourself ten years ahead looks just like picturing a celebrity.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Today, one-tap apps hijack that wiring\u2014handing you effortless comfort now while dumping the cost on a stranger.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called Hyperbolic Discounting\u2014choosing a tiny reward now over a bigger reward later. Beat it by automating good choices before temptation hits.",
+          "definition_title": "HYPERBOLIC DISCOUNTING",
+          "definition_text": "Valuing a smaller reward right now much more than a bigger reward later.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Future-you is still you. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2027-01-01T17:06:53.058191+00:00",
+      "output_dir": "output/2027-01-01_hyperbolic_discounting_future_self_trap",
+      "youtube_url": "https://youtube.com/shorts/mZynT-WaCfo"
     }
   ]
 }
