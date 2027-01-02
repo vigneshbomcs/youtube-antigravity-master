@@ -6499,6 +6499,65 @@
       "completed_at": "2027-01-01T21:24:38.890784+00:00",
       "output_dir": "output/2027-01-01_frequency_illusion_yellow_car_trap",
       "youtube_url": "https://youtube.com/shorts/SO57VhjeP3Y"
+    },
+    {
+      "id": "item_107",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "barnum_effect_horoscope_trap",
+      "topic": "The Barnum Effect: Why Horoscopes And Online Quizzes Feel So Personal",
+      "psych_principle": "The Barnum Effect (Forer Effect)",
+      "title_variants": [
+        "Why Horoscopes and Online Quizzes Feel So Accurate (The Barnum Effect)",
+        "The 1948 Psychology Trick Every Horoscope App Uses",
+        "Why Vague Compliments Fool Your Brain Every Time"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "You're scrolling at night, read a post about your zodiac sign, and think... how does it know me so well?",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "It says you're loyal, secretly overthink things, and still have untapped potential... and suddenly you feel completely understood.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "In 1948, psychologist Bertram Forer gave his class a personality test... then handed every single student the exact same paragraph.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Even though the text was identical, almost everyone rated it scary-accurate... because our brains fill in vague words with personal memories.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called The Barnum Effect... when you mistake broad, flattering statements for a personal portrait. Spot the trick before an algorithm hooks you.",
+          "definition_title": "THE BARNUM EFFECT",
+          "definition_text": "Mistaking broad, flattering statements meant for anyone as uniquely personal to you.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "Your brain loves feeling seen, even by a template. Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2027-01-02T10:38:47.116847+00:00",
+      "output_dir": "output/2027-01-02_barnum_effect_horoscope_trap",
+      "youtube_url": "https://youtube.com/shorts/aedHq0Zr4g8"
     }
   ]
 }
