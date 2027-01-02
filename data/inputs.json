@@ -6558,6 +6558,65 @@
       "completed_at": "2027-01-02T10:38:47.116847+00:00",
       "output_dir": "output/2027-01-02_barnum_effect_horoscope_trap",
       "youtube_url": "https://youtube.com/shorts/aedHq0Zr4g8"
+    },
+    {
+      "id": "item_108",
+      "mode": "auto_discover",
+      "format": "short",
+      "slug": "ben_franklin_effect_favor_trick",
+      "topic": "The Ben Franklin Effect: Why Asking For A Favor Makes People Like You",
+      "psych_principle": "The Ben Franklin Effect",
+      "title_variants": [
+        "Why Asking For A Small Favor Makes People Like You (The Ben Franklin Effect)",
+        "The Strange 1736 Book Trick That Turns Rivals Into Friends",
+        "Stop Trying To Impress People\u2014Ask For This Tiny Thing Instead"
+      ],
+      "scenes": [
+        {
+          "id": "hook",
+          "phase": "STORY",
+          "narration": "Picture someone who clearly can't stand you... and instead of avoiding them, you ask them for a small favor.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_1",
+          "phase": "BUILDUP",
+          "narration": "Sounds crazy, right? ... In 1736, Benjamin Franklin had a stubborn rival who couldn't stand him.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_2",
+          "phase": "TWIST",
+          "narration": "Instead of flattering him, Franklin politely asked to borrow a rare book from his library. ... A week later, he returned it with a thank-you note... and his enemy became a lifelong friend.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fact_3",
+          "phase": "INSIGHT",
+          "narration": "Psychologists later proved why... Helping someone you dislike feels awkward, so your brain quietly flips your feelings to match your kindness.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "fix",
+          "phase": "DEFINITION",
+          "narration": "This is called the Ben Franklin Effect\u2014when doing someone a favor tricks your brain into liking them more.",
+          "definition_title": "THE BEN FRANKLIN EFFECT",
+          "definition_text": "Doing someone a small favor shifts your brain into liking them more to justify your kindness.",
+          "highlight_color": "#FFD646"
+        },
+        {
+          "id": "cta",
+          "phase": "DOPAMINE & DIGITAL",
+          "narration": "So next time a relationship feels cold, ask for a tiny piece of advice. ... Follow Dopamine and Digital for tomorrow's brain secret.",
+          "highlight_color": "#FFD646"
+        }
+      ],
+      "voice": "en-US-BrianNeural",
+      "rate": "+0%",
+      "status": "completed",
+      "completed_at": "2027-01-02T15:56:49.245653+00:00",
+      "output_dir": "output/2027-01-02_ben_franklin_effect_favor_trick",
+      "youtube_url": "https://youtube.com/shorts/mjZZ9Ug0reI"
     }
   ]
 }
